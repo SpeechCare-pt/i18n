@@ -223,13 +223,8 @@
     "settledNote": "Cobros cerrados este mes, por el importe total",
     "partOnOpen": "Pagado en parte",
     "partOnOpenNote": "En cobros que siguen abiertos",
-    "documentsIssued": "Documentos emitidos",
-    "documentsNote": "Facturas-recibo y recibos emitidos este mes",
     "explainSettled": "Cobrado cuenta cada cobro cerrado este mes por su importe total, con la misma regla que Indicadores y la exportación para la contabilidad. Incluye lo que recepción marcó como cobrado en el mostrador.",
     "explainPart": "Pagado en parte suma los pagos de este mes en cobros que siguen abiertos. Cuando uno se cierra, sale de esta línea y pasa a contar en Cobrado del mes en que se cerró, así que este importe puede bajar en un mes ya terminado.",
-    "undocumented": "Cobrado sin documento: {{amount}}",
-    "overDocumented": "Documentos por encima de lo cobrado: {{amount}}",
-    "even": "Lo cobrado y los documentos cuadran.",
     "truncated": "Este mes tiene más movimientos de los que esta pantalla puede leer, así que los importes son un mínimo."
   },
   "review": {
@@ -250,7 +245,8 @@
     "errors": {
       "invalidNumber": "Escribe el número del documento, hasta 40 caracteres.",
       "notReviewable": "Este documento ya no está retenido ni pendiente de confirmar. Alguien ya lo resolvió.",
-      "notFailed": "Este documento ya no figura como fallido. Alguien ya lo resolvió."
+      "notFailed": "Este documento ya no figura como fallido. Alguien ya lo resolvió.",
+      "notHandleable": "Con facturas y recibos por separado, este documento no se marca como resuelto aquí. Resuelve el cobro entero en Moloni."
     },
     "truncated": "Hay más documentos por revisar de los que aparecen aquí."
   },
@@ -304,11 +300,11 @@
       "invoiceNotIssued": "El recibo espera una factura que todavía no se ha emitido.",
       "originalNotIssued": "La nota de crédito espera un documento que todavía no se ha emitido.",
       "error": "Algo falló antes de llegar a Moloni, y no se envió nada.",
-      "errorReview": "Algo falló durante la emisión. Antes que nada, mira en Moloni si el documento quedó emitido.",
-      "insertUnreachable": "Moloni no respondió al emitir. Antes que nada, mira en Moloni si el documento quedó emitido.",
-      "insertUnreadable": "No se pudo leer la respuesta de Moloni al emitir. Antes que nada, mira en Moloni si el documento quedó emitido.",
-      "insert": "Moloni dio un error al emitir. Antes que nada, mira en Moloni si el documento quedó emitido.",
-      "lapsed": "La emisión se quedó a medias. Antes que nada, mira en Moloni si el documento quedó emitido.",
+      "errorReview": "Algo falló durante la emisión. Mira primero en Moloni si el documento llegó a emitirse.",
+      "insertUnreachable": "Moloni no respondió al emitir. Mira primero en Moloni si el documento llegó a emitirse.",
+      "insertUnreadable": "No se pudo leer la respuesta de Moloni al emitir. Mira primero en Moloni si el documento llegó a emitirse.",
+      "insert": "Moloni dio un error al emitir. Mira primero en Moloni si el documento llegó a emitirse.",
+      "lapsed": "La emisión se quedó a medias. Mira primero en Moloni si el documento llegó a emitirse.",
       "other": "No se pudo emitir este documento."
     }
   }
