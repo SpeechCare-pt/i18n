@@ -227,8 +227,8 @@
     "explainPart": "Pago em parte é a parte do que entrou este mês que foi para cobranças que continuam em aberto. Quando uma delas fecha, sai desta linha e passa a contar nas Cobranças fechadas do mês em que fechou, por isso este valor pode descer num mês já terminado.",
     "truncated": "Este mês tem mais movimentos do que este ecrã consegue ler, por isso os valores são um mínimo.",
     "cashIn": "Entrou este mês",
-    "cashInNote": "Todos os pagamentos com data deste mês",
-    "explainCash": "Entrou este mês soma todos os pagamentos com data deste mês, quer a cobrança tenha fechado quer continue em aberto. Uma cobrança que o sistema antigo deu como paga veio sem pagamento registado, por isso conta pelo valor total no mês em que foi paga."
+    "cashInNote": "Pagamentos deste mês e cobranças marcadas como recebidas",
+    "explainCash": "Entrou este mês soma os pagamentos com data deste mês, quer a cobrança tenha fechado quer continue em aberto. Uma cobrança fechada com «Marcar recebido», ou que o sistema antigo deu como paga, não tem pagamento registado, por isso conta o que faltava pagar no mês em que fechou."
   },
   "review": {
     "title": "Faturas por rever",

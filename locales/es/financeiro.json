@@ -227,8 +227,8 @@
     "explainPart": "Pagado en parte es la parte de lo que entró este mes que fue a cobros que siguen abiertos. Cuando uno se cierra, sale de esta línea y pasa a contar en Cobros cerrados del mes en que se cerró, así que este importe puede bajar en un mes ya terminado.",
     "truncated": "Este mes tiene más movimientos de los que esta pantalla puede leer, así que los importes son un mínimo.",
     "cashIn": "Entró este mes",
-    "cashInNote": "Todos los pagos con fecha de este mes",
-    "explainCash": "Entró este mes suma todos los pagos con fecha de este mes, tanto si el cobro se cerró como si sigue abierto. Un cobro que el sistema antiguo dio por pagado llegó sin pago registrado, así que cuenta por su importe total en el mes en que se pagó."
+    "cashInNote": "Pagos de este mes y cobros marcados como cobrados",
+    "explainCash": "Entró este mes suma los pagos con fecha de este mes, tanto si el cobro se cerró como si sigue abierto. Un cobro cerrado con «Marcar cobrado», o que el sistema antiguo dio por pagado, no tiene pago registrado, así que cuenta lo que faltaba por pagar en el mes en que se cerró."
   },
   "review": {
     "title": "Facturas por revisar",
