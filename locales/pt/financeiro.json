@@ -222,7 +222,7 @@
     "settled": "Recebido",
     "settledNote": "Cobranças fechadas neste mês, pelo valor total, mesmo a parte paga em meses anteriores",
     "partOnOpen": "Pago em parte",
-    "partOnOpenNote": "Em cobranças que ainda estão em aberto",
+    "partOnOpenNote": "Pagamentos deste mês em cobranças ainda em aberto",
     "explainSettled": "Recebido conta cada cobrança fechada neste mês pelo valor total, com a mesma regra dos Indicadores e da exportação para a contabilidade. Inclui o que a receção marcou como recebido ao balcão.",
     "explainPart": "Pago em parte soma os pagamentos deste mês em cobranças que continuam em aberto. Quando uma delas fecha, sai desta linha e passa a contar no Recebido do mês em que fechou, por isso este valor pode descer num mês já terminado.",
     "truncated": "Este mês tem mais movimentos do que este ecrã consegue ler, por isso os valores são um mínimo."
@@ -296,11 +296,11 @@
       "invoiceNotIssued": "O recibo espera por uma fatura que ainda não foi emitida. Vê no Moloni se o recibo já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez» depois de a fatura sair.",
       "originalNotIssued": "A nota de crédito espera por um documento que ainda não foi emitido. Vê no Moloni se a nota já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez» depois de o documento sair.",
       "error": "Algo falhou antes de chegar ao Moloni, e nada foi enviado. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez».",
-      "errorReview": "Algo falhou durante a emissão. Vê primeiro no Moloni se o documento chegou a sair.",
-      "insertUnreachable": "O Moloni não respondeu ao emitir. Vê primeiro no Moloni se o documento chegou a sair.",
-      "insertUnreadable": "Não deu para ler a resposta do Moloni ao emitir. Vê primeiro no Moloni se o documento chegou a sair.",
-      "insert": "O Moloni deu um erro ao emitir. Vê primeiro no Moloni se o documento chegou a sair.",
-      "lapsed": "A emissão ficou a meio. Vê primeiro no Moloni se o documento chegou a sair.",
+      "errorReview": "Algo falhou durante a emissão. Vê primeiro no Moloni se o documento chegou a sair. Se saiu, guarda o número com «Tratei no Moloni». Se não, emite-o no Moloni e guarda o número da mesma forma.",
+      "insertUnreachable": "O Moloni não respondeu ao emitir. Vê primeiro no Moloni se o documento chegou a sair. Se saiu, guarda o número com «Tratei no Moloni». Se não, emite-o no Moloni e guarda o número da mesma forma.",
+      "insertUnreadable": "Não deu para ler a resposta do Moloni ao emitir. Vê primeiro no Moloni se o documento chegou a sair. Se saiu, guarda o número com «Tratei no Moloni». Se não, emite-o no Moloni e guarda o número da mesma forma.",
+      "insert": "O Moloni deu um erro ao emitir. Vê primeiro no Moloni se o documento chegou a sair. Se saiu, guarda o número com «Tratei no Moloni». Se não, emite-o no Moloni e guarda o número da mesma forma.",
+      "lapsed": "A emissão ficou a meio. Vê primeiro no Moloni se o documento chegou a sair. Se saiu, guarda o número com «Tratei no Moloni». Se não, emite-o no Moloni e guarda o número da mesma forma.",
       "other": "Não foi possível emitir este documento."
     },
     "chargeLine": {

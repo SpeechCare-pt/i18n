@@ -106,6 +106,7 @@
   "partPaid": "de {{amount}}, {{paid}} pagos",
   "owed": {
     "arrears": "Em atraso {{amount}}",
-    "thisMonth": "Deste mês {{amount}}"
+    "thisMonth": "Deste mês {{amount}}",
+    "institutions": "A instituições {{amount}}"
   }
 }
