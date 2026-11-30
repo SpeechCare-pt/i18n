@@ -103,5 +103,9 @@
     "amountMustBePositive": "Escreve um valor maior do que zero.",
     "chargeNotOpen": "Esta cobrança já está fechada."
   },
-  "partPaid": "de {{amount}}, {{paid}} pagos"
+  "partPaid": "de {{amount}}, {{paid}} pagos",
+  "owed": {
+    "arrears": "Em atraso {{amount}}",
+    "thisMonth": "Deste mês {{amount}}"
+  }
 }

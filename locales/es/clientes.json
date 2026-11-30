@@ -1037,5 +1037,10 @@
     "change": "Cambiar de unidad",
     "saved": "Unidad cambiada.",
     "required": "Elige la unidad de este paciente."
+  },
+  "fiscal": {
+    "title": "Documentos fiscales",
+    "empty": "Todavía no hay documentos fiscales.",
+    "truncated": "Estás viendo los 60 cobros más recientes."
   }
 }
