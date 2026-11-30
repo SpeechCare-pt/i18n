@@ -219,13 +219,16 @@
   },
   "monthMoney": {
     "title": "Dinero del mes",
-    "settled": "Cobrado",
-    "settledNote": "Cobros cerrados este mes, por el importe total, incluida la parte pagada en meses anteriores",
+    "settled": "Cobros cerrados",
+    "settledNote": "Por el importe total, incluida la parte pagada antes. Es el «Recibido» de Indicadores",
     "partOnOpen": "Pagado en parte",
-    "partOnOpenNote": "Pagos de este mes en cobros que siguen abiertos",
-    "explainSettled": "Cobrado cuenta cada cobro cerrado este mes por su importe total, con la misma regla que Indicadores y la exportación para la contabilidad. Incluye lo que recepción marcó como cobrado en el mostrador.",
-    "explainPart": "Pagado en parte suma los pagos de este mes en cobros que siguen abiertos. Cuando uno se cierra, sale de esta línea y pasa a contar en Cobrado del mes en que se cerró, así que este importe puede bajar en un mes ya terminado.",
-    "truncated": "Este mes tiene más movimientos de los que esta pantalla puede leer, así que los importes son un mínimo."
+    "partOnOpenNote": "De lo que entró, lo que fue a cobros que siguen abiertos",
+    "explainSettled": "Cobros cerrados cuenta cada cobro cerrado este mes por su importe total. Es la regla de Indicadores y de la exportación para la contabilidad, donde se llama «Recibido». Si parte de un cobro se pagó en un mes anterior, esa parte entró en ese mes y vuelve a contar aquí cuando el cobro se cierra.",
+    "explainPart": "Pagado en parte es la parte de lo que entró este mes que fue a cobros que siguen abiertos. Cuando uno se cierra, sale de esta línea y pasa a contar en Cobros cerrados del mes en que se cerró, así que este importe puede bajar en un mes ya terminado.",
+    "truncated": "Este mes tiene más movimientos de los que esta pantalla puede leer, así que los importes son un mínimo.",
+    "cashIn": "Entró este mes",
+    "cashInNote": "Todos los pagos con fecha de este mes",
+    "explainCash": "Entró este mes suma todos los pagos con fecha de este mes, tanto si el cobro se cerró como si sigue abierto. Un cobro que el sistema antiguo dio por pagado llegó sin pago registrado, así que cuenta por su importe total en el mes en que se pagó."
   },
   "review": {
     "title": "Facturas por revisar",

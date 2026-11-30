@@ -219,13 +219,16 @@
   },
   "monthMoney": {
     "title": "Dinheiro do mês",
-    "settled": "Recebido",
-    "settledNote": "Cobranças fechadas neste mês, pelo valor total, mesmo a parte paga em meses anteriores",
+    "settled": "Cobranças fechadas",
+    "settledNote": "Pelo valor total, mesmo a parte paga antes. É o «Recebido» dos Indicadores",
     "partOnOpen": "Pago em parte",
-    "partOnOpenNote": "Pagamentos deste mês em cobranças ainda em aberto",
-    "explainSettled": "Recebido conta cada cobrança fechada neste mês pelo valor total, com a mesma regra dos Indicadores e da exportação para a contabilidade. Inclui o que a receção marcou como recebido ao balcão.",
-    "explainPart": "Pago em parte soma os pagamentos deste mês em cobranças que continuam em aberto. Quando uma delas fecha, sai desta linha e passa a contar no Recebido do mês em que fechou, por isso este valor pode descer num mês já terminado.",
-    "truncated": "Este mês tem mais movimentos do que este ecrã consegue ler, por isso os valores são um mínimo."
+    "partOnOpenNote": "Do que entrou, o que foi para cobranças ainda em aberto",
+    "explainSettled": "Cobranças fechadas conta cada cobrança fechada neste mês pelo valor total. É a regra dos Indicadores e da exportação para a contabilidade, onde se chama «Recebido». Se parte de uma cobrança foi paga num mês anterior, essa parte entrou nesse mês e volta a contar aqui quando a cobrança fecha.",
+    "explainPart": "Pago em parte é a parte do que entrou este mês que foi para cobranças que continuam em aberto. Quando uma delas fecha, sai desta linha e passa a contar nas Cobranças fechadas do mês em que fechou, por isso este valor pode descer num mês já terminado.",
+    "truncated": "Este mês tem mais movimentos do que este ecrã consegue ler, por isso os valores são um mínimo.",
+    "cashIn": "Entrou este mês",
+    "cashInNote": "Todos os pagamentos com data deste mês",
+    "explainCash": "Entrou este mês soma todos os pagamentos com data deste mês, quer a cobrança tenha fechado quer continue em aberto. Uma cobrança que o sistema antigo deu como paga veio sem pagamento registado, por isso conta pelo valor total no mês em que foi paga."
   },
   "review": {
     "title": "Faturas por rever",
