@@ -1041,6 +1041,7 @@
   "fiscal": {
     "title": "Documentos fiscales",
     "empty": "Todavía no hay documentos fiscales.",
+    "charge": "Cobro de {{amount}}, emitido el {{on}}",
     "truncated": "Estás viendo los 60 cobros más recientes."
   }
 }
