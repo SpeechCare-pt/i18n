@@ -244,7 +244,8 @@
       "notFailed": "Este documento já não está como falhado. Alguém já o tratou.",
       "notHandleable": "Com faturas e recibos em separado, este documento não se marca como tratado aqui. Trata a cobrança inteira no Moloni."
     },
-    "truncated": "Há mais documentos por rever do que os que aparecem aqui."
+    "truncated": "Há mais documentos por rever do que os que aparecem aqui.",
+    "requested": "pedido a {{on}}"
   },
   "fiscal": {
     "kind": {
@@ -272,7 +273,7 @@
     },
     "legacy": {
       "cancelled": "Anulada",
-      "cancelledBy": "pela NC {{nc}} · Sistema antigo",
+      "cancelledBy": "pela nota de crédito {{nc}} · Sistema antigo",
       "old": "Sistema antigo"
     },
     "reason": {
@@ -290,7 +291,7 @@
       "customerInsert": "O Moloni não criou o cliente. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez».",
       "noFinalConsumer": "O NIF na ficha é o de consumidor final, que daqui não se usa. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, põe o NIF de quem paga na ficha e carrega em «Tentar outra vez».",
       "noPayerName": "Falta o nome de quem paga. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, põe o nome na ficha e carrega em «Tentar outra vez».",
-      "refused": "O Moloni recusou o documento, e nada ficou emitido. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez».",
+      "refused": "O Moloni recusou o documento, e daqui não saiu nada. Se alguém já o emitiu à mão no Moloni, guarda o número com «Tratei no Moloni». Se não, corrige o que faltar e carrega em «Tentar outra vez».",
       "missing": "Faltam dados da cobrança ou do paciente. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, completa a ficha e carrega em «Tentar outra vez».",
       "orgMismatch": "A ligação ao Moloni é de outra organização. Vê no Moloni se o documento já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, corrige a ligação e carrega em «Tentar outra vez».",
       "invoiceNotIssued": "O recibo espera por uma fatura que ainda não foi emitida. Vê no Moloni se o recibo já lá está. Se estiver, guarda o número com «Tratei no Moloni». Se não, carrega em «Tentar outra vez» depois de a fatura sair.",
