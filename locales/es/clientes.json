@@ -780,7 +780,8 @@
     "paidOn": "pagado el {{on}}",
     "partPaid": "de {{amount}}, {{paid}} pagados",
     "partPaidNote": "Este cobro está pagado en parte. Se cierra solo cuando entre el resto.",
-    "reportLine": "Informe: {{amount}}"
+    "reportLine": "Informe: {{amount}}",
+    "issuedReport": "emitido el {{on}}"
   },
   "anulacoes": {
     "title": "Anulaciones",
@@ -1037,5 +1038,10 @@
     "change": "Cambiar de unidad",
     "saved": "Unidad cambiada.",
     "required": "Elige la unidad de este paciente."
+  },
+  "fiscal": {
+    "title": "Documentos fiscales",
+    "empty": "Todavía no hay documentos fiscales.",
+    "truncated": "Estás viendo los 60 cobros más recientes."
   }
 }

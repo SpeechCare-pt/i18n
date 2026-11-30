@@ -759,7 +759,7 @@
     "arrearsNoTotal_one": "{{count}} cobrança de um mês anterior",
     "arrearsNoTotal_other": "{{count}} cobranças de meses anteriores",
     "since": "a mais antiga desde {{on}}",
-    "issued": "emitida a {{on}}",
+    "issued": "levantada a {{on}}",
     "noTotal": "As cobranças estão em moedas diferentes, por isso não há um total.",
     "truncated": "Esta família tem mais cobranças do que este ecrã consegue ler, por isso o total é um mínimo.",
     "toCobranca": "Ver na Cobrança",
@@ -780,7 +780,8 @@
     "paidOn": "pago a {{on}}",
     "partPaid": "de {{amount}}, {{paid}} pagos",
     "partPaidNote": "Esta cobrança está paga em parte. Fecha sozinha quando o resto entrar.",
-    "reportLine": "Relatório: {{amount}}"
+    "reportLine": "Relatório: {{amount}}",
+    "issuedReport": "levantado a {{on}}"
   },
   "anulacoes": {
     "title": "Anulações",
@@ -1037,5 +1038,10 @@
     "change": "Mudar de unidade",
     "saved": "Unidade alterada.",
     "required": "Escolhe a unidade deste paciente."
+  },
+  "fiscal": {
+    "title": "Documentos fiscais",
+    "empty": "Ainda não há documentos fiscais.",
+    "truncated": "Estás a ver as 60 cobranças mais recentes."
   }
 }

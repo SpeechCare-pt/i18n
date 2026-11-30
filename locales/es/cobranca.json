@@ -103,5 +103,10 @@
     "amountMustBePositive": "Escribe un importe mayor que cero.",
     "chargeNotOpen": "Este cobro ya está cerrado."
   },
-  "partPaid": "de {{amount}}, {{paid}} pagados"
+  "partPaid": "de {{amount}}, {{paid}} pagados",
+  "owed": {
+    "arrears": "Atrasado {{amount}}",
+    "thisMonth": "De este mes {{amount}}",
+    "institutions": "De instituciones {{amount}}"
+  }
 }
