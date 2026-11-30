@@ -220,7 +220,7 @@
   "monthMoney": {
     "title": "Dinero del mes",
     "settled": "Cobrado",
-    "settledNote": "Cobros cerrados este mes, por el importe total",
+    "settledNote": "Cobros cerrados este mes, por el importe total, incluida la parte pagada en meses anteriores",
     "partOnOpen": "Pagado en parte",
     "partOnOpenNote": "En cobros que siguen abiertos",
     "explainSettled": "Cobrado cuenta cada cobro cerrado este mes por su importe total, con la misma regla que Indicadores y la exportación para la contabilidad. Incluye lo que recepción marcó como cobrado en el mostrador.",
@@ -231,7 +231,6 @@
     "title": "Facturas por revisar",
     "hint": "Documentos que no salieron solos hacia Moloni. Los retenidos y los pendientes de confirmar se resuelven en Moloni, y aquí queda el número con el que quedaron allí, para que la misma factura no salga dos veces. Con los que fallaron, mira primero en Moloni: si el documento está, guarda su número; si no, inténtalo otra vez.",
     "empty": "Nada por revisar.",
-    "ofCharge": "de un cobro de {{amount}}",
     "retry": "Intentar otra vez",
     "handled": "Lo resolví en Moloni",
     "numberLabel": "Número en Moloni",
@@ -272,9 +271,9 @@
       "notAllowed": "No tienes acceso a los documentos de esta familia."
     },
     "legacy": {
-      "pair": "Sistema anterior: FR {{fr}}, anulada por la NC {{nc}}",
-      "fr": "Sistema anterior: FR {{number}}",
-      "nc": "Sistema anterior: NC {{number}}"
+      "cancelled": "Anulada",
+      "cancelledBy": "por la NC {{nc}} · Sistema antiguo",
+      "old": "Sistema antiguo"
     },
     "reason": {
       "institutionPayer": "El cobro está a nombre de una institución, y esas facturas no salen desde aquí. Emítela en Moloni.",
@@ -303,6 +302,12 @@
       "insert": "Moloni dio un error al emitir. Mira primero en Moloni si el documento llegó a emitirse.",
       "lapsed": "La emisión se quedó a medias. Mira primero en Moloni si el documento llegó a emitirse.",
       "other": "No se pudo emitir este documento."
-    }
+    },
+    "chargeLine": {
+      "plain": "Cobro de {{amount}}, emitido el {{on}}",
+      "report": "Informe de {{amount}}, emitido el {{on}}",
+      "month": "Cobro de {{month}}, {{amount}}, emitido el {{on}}"
+    },
+    "byDirection": "La dirección se ocupa de este documento en Moloni."
   }
 }

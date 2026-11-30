@@ -220,7 +220,7 @@
   "monthMoney": {
     "title": "Dinheiro do mês",
     "settled": "Recebido",
-    "settledNote": "Cobranças fechadas neste mês, pelo valor total",
+    "settledNote": "Cobranças fechadas neste mês, pelo valor total, mesmo a parte paga em meses anteriores",
     "partOnOpen": "Pago em parte",
     "partOnOpenNote": "Em cobranças que ainda estão em aberto",
     "explainSettled": "Recebido conta cada cobrança fechada neste mês pelo valor total, com a mesma regra dos Indicadores e da exportação para a contabilidade. Inclui o que a receção marcou como recebido ao balcão.",
@@ -231,7 +231,6 @@
     "title": "Faturas por rever",
     "hint": "Documentos que não saíram sozinhos para o Moloni. Os retidos e os por confirmar tratam-se no Moloni, e aqui fica o número com que lá ficaram, para não sair a mesma fatura duas vezes. Nos que falharam, vê primeiro no Moloni: se o documento lá estiver, guarda o número; se não, tenta outra vez.",
     "empty": "Nada por rever.",
-    "ofCharge": "de uma cobrança de {{amount}}",
     "retry": "Tentar outra vez",
     "handled": "Tratei no Moloni",
     "numberLabel": "Número no Moloni",
@@ -272,9 +271,9 @@
       "notAllowed": "Não tens acesso aos documentos desta família."
     },
     "legacy": {
-      "pair": "Sistema antigo: FR {{fr}}, anulada pela NC {{nc}}",
-      "fr": "Sistema antigo: FR {{number}}",
-      "nc": "Sistema antigo: NC {{number}}"
+      "cancelled": "Anulada",
+      "cancelledBy": "pela NC {{nc}} · Sistema antigo",
+      "old": "Sistema antigo"
     },
     "reason": {
       "institutionPayer": "A cobrança está em nome de uma instituição, e essas faturas não saem daqui. Emite-a no Moloni.",
@@ -303,6 +302,12 @@
       "insert": "O Moloni deu um erro ao emitir. Vê primeiro no Moloni se o documento chegou a sair.",
       "lapsed": "A emissão ficou a meio. Vê primeiro no Moloni se o documento chegou a sair.",
       "other": "Não foi possível emitir este documento."
-    }
+    },
+    "chargeLine": {
+      "plain": "Cobrança de {{amount}}, levantada a {{on}}",
+      "report": "Relatório de {{amount}}, levantado a {{on}}",
+      "month": "Cobrança de {{month}}, {{amount}}, levantada a {{on}}"
+    },
+    "byDirection": "A direção trata deste documento no Moloni."
   }
 }
