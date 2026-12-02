@@ -305,13 +305,18 @@
       "insertUnreadable": "No se pudo leer la respuesta de Moloni al emitir. Mira primero en Moloni si el documento llegó a emitirse. Si se emitió, guarda el número con «Lo resolví en Moloni». Si no, emítelo en Moloni y guarda el número igual.",
       "insert": "Moloni dio un error al emitir. Mira primero en Moloni si el documento llegó a emitirse. Si se emitió, guarda el número con «Lo resolví en Moloni». Si no, emítelo en Moloni y guarda el número igual.",
       "lapsed": "La emisión se quedó a medias. Mira primero en Moloni si el documento llegó a emitirse. Si se emitió, guarda el número con «Lo resolví en Moloni». Si no, emítelo en Moloni y guarda el número igual.",
-      "other": "No se pudo emitir este documento."
+      "other": "No se pudo emitir este documento.",
+      "priceChanged": "El precio de la sesión cambió después de facturarla (el pack no se pagó antes del día 8). SINAIA no emite nada por la diferencia ni el recibo: gestiónalos en Moloni.",
+      "beforeIssueFrom": "Este cobro tiene sesiones de antes del paso a SINAIA, que el sistema antiguo ya facturó. Gestiona el recibo en Moloni."
     },
     "chargeLine": {
       "plain": "Cobro de {{amount}}, emitido el {{on}}",
       "report": "Informe de {{amount}}, emitido el {{on}}",
-      "month": "Cobro de {{month}}, {{amount}}, emitido el {{on}}"
+      "month": "Cobro de {{month}}, {{amount}}, emitido el {{on}}",
+      "session": "Sesión del {{on}}, aún sin cobro"
     },
-    "byDirection": "La dirección se ocupa de este documento en Moloni."
+    "byDirection": "La dirección se ocupa de este documento en Moloni.",
+    "awaitingReceipt": "Realizada, por pagar",
+    "awaitingReceiptNote": "El recibo sale cuando la familia pague."
   }
 }
