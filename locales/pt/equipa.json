@@ -110,7 +110,29 @@
     "save": "Guardar",
     "saved": "Guardado"
   },
+  "secondFactor": {
+    "label": "Exigir a verificação em dois passos à direção, à administração e ao responsável clínico",
+    "help": "Quem tiver um destes papéis e ainda não a tiver ativado só volta a trabalhar depois de a ativar. Ativa a tua primeiro.",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "missing": "Sem verificação em dois passos"
+  },
+  "reset": {
+    "open": "Repor a verificação em dois passos",
+    "title": "Repor a verificação em dois passos de {{name}}",
+    "body": "A verificação e a palavra-passe da pessoa deixam de valer e todas as suas sessões terminam. Recebe um email para escolher uma palavra-passe nova e, ao entrar, volta a ativar a verificação. Usa isto quando perdeu ou trocou o telemóvel.",
+    "reason": "Porquê (fica no registo de acessos)",
+    "submit": "Repor",
+    "cancel": "Cancelar",
+    "busy": "A repor…",
+    "done": "Reposto. {{name}} recebe um email para escolher uma palavra-passe nova e volta a ativar a verificação ao entrar."
+  },
   "errors": {
+    "secondFactorFirst": "Ativa primeiro a tua verificação em dois passos, em Segurança da conta.",
+    "notEnrolled": "Esta pessoa não tem a verificação em dois passos ativa.",
+    "reasonRequired": "Escreve porquê, entre 3 e 500 caracteres.",
+    "notActive": "Esta pessoa já não tem acesso ativo nesta organização.",
+    "memberElsewhere": "Esta pessoa também trabalha noutra organização. Só se repõe a verificação de quem trabalha apenas nesta.",
     "outranks": "Esta pessoa tem um papel acima do teu.",
     "lastRole": "É o último papel desta pessoa. Retira-lhe o acesso.",
     "lastAdmin": "A organização precisa de pelo menos uma pessoa ativa com direção ou admin.",
