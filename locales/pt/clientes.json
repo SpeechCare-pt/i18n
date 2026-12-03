@@ -273,6 +273,9 @@
       "requesterSelf": "Pediu o próprio paciente",
       "checkedOn": "Identidade verificada a {{date}} por {{name}}",
       "verifiedOn": "identidade verificada a {{date}}",
+      "checkNote": "O que foi visto: {{note}}",
+      "awaiting": "Por confirmar",
+      "confirmedOn": "Confirmado a {{date}} por {{name}}",
       "state": {
         "open": "Aberto",
         "overdue": "Em atraso",
@@ -308,6 +311,9 @@
         "closeNoteLength": "A nota é demasiado longa.",
         "exportTooLarge": "O ficheiro é grande demais para ser gerado de uma vez. Fala com quem faz a manutenção.",
         "exportIncomplete": "Há um episódio com demasiados registos para sair completo. Fala com quem faz a manutenção.",
+        "selfConfirm": "Quem registou o pedido não o pode confirmar. Tem de ser outra pessoa da direção ou da administração.",
+        "alreadyConfirmed": "Este pedido já foi confirmado.",
+        "notConfirmed": "Ainda ninguém confirmou este pedido. O ficheiro só se gera depois de outra pessoa da direção ou da administração confirmar.",
         "generic": "Não foi possível. Tenta outra vez."
       },
       "page": {
@@ -322,6 +328,14 @@
           "on": "Fechado a",
           "note": "Nota (opcional)",
           "submit": "Fechar pedido"
+        },
+        "confirm": {
+          "title": "Confirmação",
+          "body": "O ficheiro leva o processo todo da criança. Antes de se gerar, outra pessoa da direção ou da administração lê a verificação de identidade e confirma o pedido.",
+          "button": "Confirmar pedido",
+          "confirming": "A confirmar…",
+          "waitsForOther": "Registaste este pedido, por isso a confirmação tem de vir de outra pessoa da direção ou da administração. Quem pode confirmar vê-o em Painéis, nos pedidos de acesso em aberto.",
+          "nobodyElse": "Só tu tens conta de direção ou administração nesta clínica, por isso ninguém pode confirmar este pedido e o ficheiro não se gera. Para responder, dá a mais alguém uma conta de direção ou administração em Equipa."
         },
         "generate": "Gerar ficheiro",
         "generating": "A reunir o processo…",
@@ -593,6 +607,7 @@
           "evolutionReport": "Relatório de evolução",
           "expired": "expirada",
           "export": "exportou",
+          "exportConfirm": "confirmou o pedido de cópia",
           "externalConditions": "condições externas",
           "failed": "falhada",
           "false": "não",

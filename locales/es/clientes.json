@@ -273,6 +273,9 @@
       "requesterSelf": "Lo pidió el propio paciente",
       "checkedOn": "Identidad verificada el {{date}} por {{name}}",
       "verifiedOn": "identidad verificada el {{date}}",
+      "checkNote": "Qué se vio: {{note}}",
+      "awaiting": "Por confirmar",
+      "confirmedOn": "Confirmada el {{date}} por {{name}}",
       "state": {
         "open": "Abierta",
         "overdue": "Vencida",
@@ -308,6 +311,9 @@
         "closeNoteLength": "La nota es demasiado larga.",
         "exportTooLarge": "El archivo es demasiado grande para generarse de una vez. Habla con quien hace el mantenimiento.",
         "exportIncomplete": "Hay un episodio con demasiados registros para salir completo. Habla con quien hace el mantenimiento.",
+        "selfConfirm": "Quien registró la solicitud no puede confirmarla. Tiene que ser otra persona de la dirección o de la administración.",
+        "alreadyConfirmed": "Esta solicitud ya está confirmada.",
+        "notConfirmed": "Nadie ha confirmado todavía esta solicitud. El archivo solo se genera cuando otra persona de la dirección o de la administración la confirma.",
         "generic": "No se pudo. Inténtalo de nuevo."
       },
       "page": {
@@ -322,6 +328,14 @@
           "on": "Cerrada el",
           "note": "Nota (opcional)",
           "submit": "Cerrar solicitud"
+        },
+        "confirm": {
+          "title": "Confirmación",
+          "body": "El archivo lleva todo el expediente del niño. Antes de generarlo, otra persona de la dirección o de la administración lee la verificación de identidad y confirma la solicitud.",
+          "button": "Confirmar solicitud",
+          "confirming": "Confirmando…",
+          "waitsForOther": "Registraste esta solicitud, así que la confirmación tiene que venir de otra persona de la dirección o de la administración. Quien puede confirmarla la ve en Paneles, en las solicitudes de acceso abiertas.",
+          "nobodyElse": "Solo tú tienes cuenta de dirección o administración en esta clínica, así que nadie puede confirmar esta solicitud y el archivo no se genera. Para responder, da a alguien más una cuenta de dirección o administración en Equipo."
         },
         "generate": "Generar archivo",
         "generating": "Reuniendo el expediente…",
@@ -593,6 +607,7 @@
           "evolutionReport": "Informe de evolución",
           "expired": "expirada",
           "export": "exportó",
+          "exportConfirm": "confirmó la solicitud de copia",
           "externalConditions": "condiciones externas",
           "failed": "fallida",
           "false": "no",
