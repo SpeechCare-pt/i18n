@@ -120,17 +120,19 @@
   "reset": {
     "open": "Restablecer la verificación en dos pasos",
     "title": "Restablecer la verificación en dos pasos de {{name}}",
-    "body": "Ya no se le pide el código al entrar y todas sus sesiones se cierran. Entra con la contraseña y vuelve a activar la verificación. Úsalo cuando ha perdido o cambiado el móvil.",
+    "body": "Su verificación y su contraseña dejan de valer y todas sus sesiones se cierran. Recibe un email para elegir una contraseña nueva y, al entrar, vuelve a activar la verificación. Úsalo cuando ha perdido o cambiado el móvil.",
     "reason": "Por qué (queda en el registro de accesos)",
     "submit": "Restablecer",
     "cancel": "Cancelar",
     "busy": "Restableciendo…",
-    "done": "Restablecido. {{name}} vuelve a activar la verificación al entrar."
+    "done": "Restablecido. {{name}} recibe un email para elegir una contraseña nueva y vuelve a activar la verificación al entrar."
   },
   "errors": {
     "secondFactorFirst": "Activa primero tu verificación en dos pasos, en Seguridad de la cuenta.",
     "notEnrolled": "Esta persona no tiene activa la verificación en dos pasos.",
     "reasonRequired": "Escribe por qué, entre 3 y 500 caracteres.",
+    "notActive": "Esta persona ya no tiene acceso activo en esta organización.",
+    "memberElsewhere": "Esta persona también trabaja en otra organización. Solo se restablece la verificación de quien trabaja únicamente en esta.",
     "outranks": "Esta persona tiene un rol por encima del tuyo.",
     "lastRole": "Es el último rol de esta persona. Da de baja su acceso.",
     "lastAdmin": "La organización necesita al menos una persona activa con dirección o admin.",
