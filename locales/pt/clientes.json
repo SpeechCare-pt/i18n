@@ -314,6 +314,7 @@
         "selfConfirm": "Quem registou o pedido não o pode confirmar. Tem de ser outra pessoa da direção ou da administração.",
         "alreadyConfirmed": "Este pedido já foi confirmado.",
         "notConfirmed": "Ainda ninguém confirmou este pedido. O ficheiro só se gera depois de outra pessoa da direção ou da administração confirmar.",
+        "confirmerGone": "Quem confirmou este pedido já não está na direção nem na administração. Outra pessoa tem de o confirmar de novo antes de gerares o ficheiro.",
         "generic": "Não foi possível. Tenta outra vez."
       },
       "page": {

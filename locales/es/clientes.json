@@ -314,6 +314,7 @@
         "selfConfirm": "Quien registró la solicitud no puede confirmarla. Tiene que ser otra persona de la dirección o de la administración.",
         "alreadyConfirmed": "Esta solicitud ya está confirmada.",
         "notConfirmed": "Nadie ha confirmado todavía esta solicitud. El archivo solo se genera cuando otra persona de la dirección o de la administración la confirma.",
+        "confirmerGone": "Quien confirmó esta solicitud ya no está en la dirección ni en la administración. Otra persona tiene que volver a confirmarla antes de generar el archivo.",
         "generic": "No se pudo. Inténtalo de nuevo."
       },
       "page": {
