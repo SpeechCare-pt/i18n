@@ -59,6 +59,7 @@
       "settle": "Regularizó",
       "delete": "Borró",
       "export": "Exportó",
+      "exportConfirm": "Confirmó una solicitud de acceso",
       "share": "Dio acceso a la ficha",
       "consentGrant": "Registró consentimiento",
       "consentRevoke": "Revocó un consentimiento",
@@ -118,7 +119,8 @@
     "pending": {
       "title": "Solicitudes de acceso abiertas",
       "empty": "Ninguna solicitud de acceso abierta.",
-      "received": "Recibida el {{date}}"
+      "received": "Recibida el {{date}}",
+      "waitsForYou": "Espera tu confirmación"
     }
   },
   "pending": {
