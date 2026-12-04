@@ -1,6 +1,7 @@
 node_modules
 *.log
 .DS_Store
+.ship/
 
 # The package ships raw locale JSON consumed via subpath imports, so there's no build output.
 dist

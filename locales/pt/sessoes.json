@@ -1,0 +1,68 @@
+{
+  "title": "Sessões",
+  "subtitle": "{{date}}. Só a tua agenda.",
+  "loading": "A carregar o teu dia…",
+  "empty": "Não tens consultas marcadas para hoje.",
+  "truncated": "O dia tem mais consultas do que a lista mostra.",
+  "failed": "Não deu para carregar o teu dia. Recarrega a página.",
+  "row": {
+    "age": "{{age}}, {{room}}",
+    "arrived": "Chegou {{time}}, à espera",
+    "handoverLeft": "Indicações de {{name}} na sessão de {{date}}",
+    "notesLine_one": "{{count}} nota nova da equipa",
+    "notesLine_other": "{{count}} notas novas da equipa",
+    "forMe": "Para ti"
+  },
+  "next": {
+    "forThisSession": "Para esta sessão",
+    "prepare": "Material a preparar",
+    "leftOn": "Deixado na sessão de {{date}}",
+    "notesTitle": "Novo da equipa",
+    "noteFrom": "De {{name}}, {{date}}",
+    "noteForMe": "Para ti, de {{name}}, {{date}}"
+  },
+  "actions": {
+    "startSession": "Começar sessão",
+    "startConsult": "Começar consulta",
+    "open": "Abrir sessão",
+    "finish": "Terminar",
+    "register": "Registar consulta",
+    "registerSession": "Registar sessão",
+    "openFile": "Abrir ficha",
+    "failed": "Não deu para mudar a sessão. Tenta outra vez."
+  },
+  "toRegister": {
+    "title": "Por registar",
+    "hint": "Sessões dadas que ainda não têm nota.",
+    "hintDoctor": "Consultas que já deste e ainda não têm nota.",
+    "empty": "Está tudo registado.",
+    "more": "E mais {{count}}."
+  },
+  "doctor": {
+    "today_one": "{{count}} consulta",
+    "today_other": "{{count}} consultas",
+    "todayTitle": "Hoje",
+    "upNext": "A seguir",
+    "followUp": "seguimento",
+    "firstVisit": "primeira consulta",
+    "born": "{{age}}, nasceu a {{date}}. Consulta, {{slot}}.",
+    "sns": "Nº de utente",
+    "lastWithYou": "Última consulta contigo",
+    "never": "Primeira consulta contigo",
+    "arrival": "Chegada",
+    "waiting": "à espera",
+    "notArrived": "Ainda não chegou",
+    "since": "Desde a última consulta",
+    "sinceEmpty": "Nada escrito desde a última consulta.",
+    "unreachable": "Não tens acesso ao registo clínico desta criança.",
+    "teamNote": "Nota de {{name}}",
+    "recadoToMe": "Recado de {{name}} para ti",
+    "readMore": "Ver nota completa",
+    "slipTitle": "Recado para a equipa",
+    "wholeTeam": "Toda a equipa",
+    "slipPlaceholder": "Escreve um recado para a equipa…",
+    "slipTo": "Para",
+    "slipTie": "Ligar à consulta de {{date}}",
+    "slipSubmit": "Enviar recado"
+  }
+}
