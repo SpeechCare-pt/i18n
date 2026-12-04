@@ -1,6 +1,6 @@
 {
   "title": "Sessões",
-  "subtitle": "{{date}}. Só as tuas consultas.",
+  "subtitle": "{{date}}. Só a tua agenda.",
   "loading": "A carregar o teu dia…",
   "empty": "Não tens consultas marcadas para hoje.",
   "truncated": "O dia tem mais consultas do que a lista mostra.",
@@ -8,7 +8,7 @@
   "row": {
     "age": "{{age}}, {{room}}",
     "arrived": "Chegou {{time}}, à espera",
-    "handoverLeft": "Há indicações da última sessão",
+    "handoverLeft": "Indicações de {{name}} na sessão de {{date}}",
     "notesLine_one": "{{count}} nota nova da equipa",
     "notesLine_other": "{{count}} notas novas da equipa",
     "forMe": "Para ti"
@@ -27,6 +27,7 @@
     "open": "Abrir sessão",
     "finish": "Terminar",
     "register": "Registar consulta",
+    "registerSession": "Registar sessão",
     "openFile": "Abrir ficha",
     "failed": "Não deu para mudar a sessão. Tenta outra vez."
   },
@@ -58,6 +59,10 @@
     "recadoToMe": "Recado de {{name}} para ti",
     "readMore": "Ver nota completa",
     "slipTitle": "Recado para a equipa",
-    "wholeTeam": "Toda a equipa"
+    "wholeTeam": "Toda a equipa",
+    "slipPlaceholder": "Escreve um recado para a equipa…",
+    "slipTo": "Para",
+    "slipTie": "Ligar à consulta de {{date}}",
+    "slipSubmit": "Enviar recado"
   }
 }

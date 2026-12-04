@@ -1,6 +1,6 @@
 {
   "title": "Sesiones",
-  "subtitle": "{{date}}. Solo tus consultas.",
+  "subtitle": "{{date}}. Solo tu agenda.",
   "loading": "Cargando tu día…",
   "empty": "No tienes consultas para hoy.",
   "truncated": "El día tiene más consultas de las que muestra la lista.",
@@ -8,7 +8,7 @@
   "row": {
     "age": "{{age}}, {{room}}",
     "arrived": "Llegó {{time}}, esperando",
-    "handoverLeft": "Hay indicaciones de la última sesión",
+    "handoverLeft": "Indicaciones de {{name}} en la sesión del {{date}}",
     "notesLine_one": "{{count}} nota nueva del equipo",
     "notesLine_other": "{{count}} notas nuevas del equipo",
     "forMe": "Para ti"
@@ -27,6 +27,7 @@
     "open": "Abrir sesión",
     "finish": "Terminar",
     "register": "Registrar consulta",
+    "registerSession": "Registrar sesión",
     "openFile": "Abrir ficha",
     "failed": "No se pudo cambiar la sesión. Inténtalo de nuevo."
   },
@@ -58,6 +59,10 @@
     "recadoToMe": "Mensaje de {{name}} para ti",
     "readMore": "Ver nota completa",
     "slipTitle": "Mensaje para el equipo",
-    "wholeTeam": "Todo el equipo"
+    "wholeTeam": "Todo el equipo",
+    "slipPlaceholder": "Escribe un mensaje para el equipo…",
+    "slipTo": "Para",
+    "slipTie": "Vincular a la consulta del {{date}}",
+    "slipSubmit": "Enviar mensaje"
   }
 }
