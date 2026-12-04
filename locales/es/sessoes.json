@@ -1,0 +1,63 @@
+{
+  "title": "Sesiones",
+  "subtitle": "{{date}}. Solo tus consultas.",
+  "loading": "Cargando tu día…",
+  "empty": "No tienes consultas para hoy.",
+  "truncated": "El día tiene más consultas de las que muestra la lista.",
+  "failed": "No se pudo cargar tu día. Recarga la página.",
+  "row": {
+    "age": "{{age}}, {{room}}",
+    "arrived": "Llegó {{time}}, esperando",
+    "handoverLeft": "Hay indicaciones de la última sesión",
+    "notesLine_one": "{{count}} nota nueva del equipo",
+    "notesLine_other": "{{count}} notas nuevas del equipo",
+    "forMe": "Para ti"
+  },
+  "next": {
+    "forThisSession": "Para esta sesión",
+    "prepare": "Material a preparar",
+    "leftOn": "Dejado en la sesión del {{date}}",
+    "notesTitle": "Nuevo del equipo",
+    "noteFrom": "De {{name}}, {{date}}",
+    "noteForMe": "Para ti, de {{name}}, {{date}}"
+  },
+  "actions": {
+    "startSession": "Empezar sesión",
+    "startConsult": "Empezar consulta",
+    "open": "Abrir sesión",
+    "finish": "Terminar",
+    "register": "Registrar consulta",
+    "openFile": "Abrir ficha",
+    "failed": "No se pudo cambiar la sesión. Inténtalo de nuevo."
+  },
+  "toRegister": {
+    "title": "Por registrar",
+    "hint": "Sesiones dadas que aún no tienen nota.",
+    "hintDoctor": "Consultas que ya diste y aún no tienen nota.",
+    "empty": "Está todo registrado.",
+    "more": "Y {{count}} más."
+  },
+  "doctor": {
+    "today_one": "{{count}} consulta",
+    "today_other": "{{count}} consultas",
+    "todayTitle": "Hoy",
+    "upNext": "A continuación",
+    "followUp": "seguimiento",
+    "firstVisit": "primera consulta",
+    "born": "{{age}}, nació el {{date}}. Consulta, {{slot}}.",
+    "sns": "Nº de usuario del SNS",
+    "lastWithYou": "Última consulta contigo",
+    "never": "Primera consulta contigo",
+    "arrival": "Llegada",
+    "waiting": "esperando",
+    "notArrived": "Aún no ha llegado",
+    "since": "Desde la última consulta",
+    "sinceEmpty": "Nada escrito desde la última consulta.",
+    "unreachable": "No tienes acceso al registro clínico de este niño.",
+    "teamNote": "Nota de {{name}}",
+    "recadoToMe": "Mensaje de {{name}} para ti",
+    "readMore": "Ver nota completa",
+    "slipTitle": "Mensaje para el equipo",
+    "wholeTeam": "Todo el equipo"
+  }
+}
