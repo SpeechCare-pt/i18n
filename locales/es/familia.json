@@ -1,0 +1,27 @@
+{
+  "tabs": {
+    "inicio": "Inicio",
+    "agenda": "Agenda",
+    "mensagens": "Mensajes",
+    "pagamentos": "Pagos",
+    "perfil": "Perfil"
+  },
+  "entrar": {
+    "subtitle": "Usa el email y la contraseña que te envió la clínica."
+  },
+  "inicio": {
+    "empty": "Cuando haya una cita programada, aparecerá aquí."
+  },
+  "agenda": {
+    "empty": "Todavía no hay citas para mostrar."
+  },
+  "mensagens": {
+    "empty": "Todavía no hay conversaciones con la clínica."
+  },
+  "pagamentos": {
+    "empty": "No tienes pagos pendientes."
+  },
+  "perfil": {
+    "signedInAs": "Has entrado como {{email}}."
+  }
+}

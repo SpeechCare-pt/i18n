@@ -1,0 +1,27 @@
+{
+  "tabs": {
+    "inicio": "Início",
+    "agenda": "Agenda",
+    "mensagens": "Mensagens",
+    "pagamentos": "Pagamentos",
+    "perfil": "Perfil"
+  },
+  "entrar": {
+    "subtitle": "Usa o email e a palavra-passe que a clínica te enviou."
+  },
+  "inicio": {
+    "empty": "Quando houver uma consulta marcada, aparece aqui."
+  },
+  "agenda": {
+    "empty": "Ainda não há consultas para mostrar."
+  },
+  "mensagens": {
+    "empty": "Ainda não há conversas com a clínica."
+  },
+  "pagamentos": {
+    "empty": "Não tens pagamentos em aberto."
+  },
+  "perfil": {
+    "signedInAs": "Entraste como {{email}}."
+  }
+}
