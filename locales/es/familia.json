@@ -255,7 +255,13 @@
     "downloadInvoice": "Descargar factura",
     "downloadReceipt": "Descargar recibo",
     "downloadError": "No se ha podido descargar. Inténtalo de nuevo.",
-    "error": "No se han podido cargar los pagos. Inténtalo de nuevo."
+    "error": "No se han podido cargar los pagos. Inténtalo de nuevo.",
+    "notPayer": "Los pagos de esta familia están en la cuenta de otro tutor.",
+    "truncated": "Mostramos solo los importes más recientes. Para verlo todo, habla con recepción.",
+    "legacyNote": "Documentos del sistema anterior. Pide una copia en recepción.",
+    "howToPayReception": "Puedes pagar en recepción.",
+    "lineCancellationFee": "Cancelación tardía, {{child}}",
+    "documentLine": "{{number}}, {{amount}}"
   },
   "mensagens": {
     "empty": "Todavía no hay conversaciones con la clínica.",
