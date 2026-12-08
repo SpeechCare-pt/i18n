@@ -206,7 +206,13 @@
     "leaveUnsavedTitle": "Não foi possível guardar",
     "leaveWithoutSaving": "Sair sem guardar",
     "title": "Questionário",
-    "howItWorks": "Uma pergunta de cada vez. Guardamos à medida que respondes."
+    "howItWorks": "Uma pergunta de cada vez. Guardamos à medida que respondes.",
+    "sentByYou": "Enviaste a {{date}}.",
+    "sentBy": "Enviado por {{name}} a {{date}}.",
+    "sentByPractice": "Registado pela clínica a {{date}}.",
+    "readOnly": "Já não dá para mudar as respostas. Se algo mudou, diz à clínica por mensagem.",
+    "noAnswer": "Sem resposta",
+    "fileSent": "Ficheiro enviado"
   },
   "autorizacoes": {
     "recording": "Autorização para gravar as sessões",
@@ -308,7 +314,18 @@
     "readOnly_female": "{{name}} já não faz parte da equipa da {{child}}. Para escrever à clínica, usa a conversa com a receção.",
     "writeReception": "Escrever à receção",
     "audio": "Áudio",
-    "audioOpen": "Ouvir áudio"
+    "audioOpen": "Ouvir áudio",
+    "record": "Gravar mensagem de voz",
+    "recording": "A gravar",
+    "recordCancel": "Apagar gravação",
+    "recordSend": "Enviar mensagem de voz",
+    "recordLimit": "Chegaste aos 5 minutos. Envia ou apaga.",
+    "micDenied": "Sem acesso ao microfone. Para gravar mensagens de voz, liga-o nas definições do telemóvel.",
+    "voiceNote": "Mensagem de voz",
+    "voicePlay": "Ouvir mensagem de voz",
+    "voicePlayLength": "Ouvir mensagem de voz, {{duration}}",
+    "voicePause": "Pausar mensagem de voz",
+    "voiceProgress": "{{elapsed}} de {{total}}"
   },
   "anexar": {
     "title": "Enviar a {{name}}",
@@ -326,7 +343,7 @@
     "titlePlaceholder": "Por exemplo, leitura em casa",
     "uploading": "A enviar, {{percent}}%",
     "sent": "Enviado",
-    "consentMissing": "Para enviar fotografias ou vídeos, assina primeiro a autorização para gravar as sessões. Está em Pendentes.",
+    "consentMissing": "Para enviar fotografias, vídeos ou mensagens de voz, assina primeiro a autorização para gravar as sessões. Está em Pendentes.",
     "badFileType": "Este tipo de ficheiro não é aceite. Envia um PDF, uma fotografia ou um vídeo.",
     "fileTooLarge": "O ficheiro é grande demais. O máximo são {{max}}.",
     "cameraDenied": "Sem acesso à câmara. Podes ligá-lo nas definições do telemóvel.",
@@ -442,7 +459,9 @@
     "lockFingerprint": "Bloquear com impressão digital",
     "lockPasscode": "Bloquear com o código do telemóvel",
     "lockHint": "Pedimos ao abrir a app e ao voltares depois de 5 minutos.",
-    "privacy": "Política de privacidade"
+    "privacy": "Política de privacidade",
+    "payments": "Pagamentos",
+    "paymentsHint": "Quando há um valor novo por pagar"
   },
   "comum": {
     "loading": "A carregar…",
@@ -520,5 +539,25 @@
     "submit": "Guardar e entrar",
     "saving": "A guardar…",
     "savedSignIn": "A palavra-passe nova ficou guardada. Volta atrás e entra com ela."
+  },
+  "respondidos": {
+    "title": "Questionários respondidos",
+    "empty": "Ainda não há questionários respondidos. Quando enviares um, fica aqui para o releres.",
+    "emptyChild": "Ainda não há questionários respondidos de {{child}}.",
+    "sentOn": "Enviado a {{date}}",
+    "error": "Não foi possível carregar os questionários. Tenta outra vez."
+  },
+  "notificacoes": {
+    "title": "Notificações",
+    "bell": "Notificações",
+    "bellUnread_one": "Notificações, {{count}} por ler",
+    "bellUnread_other": "Notificações, {{count}} por ler",
+    "unread_one": "{{count}} por ler",
+    "unread_other": "{{count}} por ler",
+    "allRead": "Já viste tudo.",
+    "markAll": "Marcar tudo como lido",
+    "unreadA11y": "Por ler",
+    "empty": "Ainda não recebeste notificações. Quando a clínica mudar uma sessão, te escrever ou te pedir alguma coisa, aparece aqui.",
+    "error": "Não foi possível carregar as notificações. Tenta outra vez."
   }
 }
