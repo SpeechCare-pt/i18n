@@ -173,7 +173,9 @@
     "fillForm": "Rellenar ficha",
     "readAndSign": "Leer y firmar",
     "done": "Ya hecho",
-    "error": "No se han podido cargar los pendientes. Inténtalo de nuevo."
+    "error": "No se han podido cargar los pendientes. Inténtalo de nuevo.",
+    "progress_zero": "Has respondido a las {{total}} preguntas.",
+    "dueOn": "hasta el {{date}}"
   },
   "formulario": {
     "questionOf": "Pregunta {{current}} de {{total}}",
@@ -195,7 +197,13 @@
     "no": "No",
     "editionChanged": "Este formulario ha cambiado. Revisa las respuestas antes de enviar.",
     "error": "No se ha podido cargar el formulario. Inténtalo de nuevo.",
-    "submitError": "No se han podido enviar las respuestas. Inténtalo de nuevo."
+    "submitError": "No se han podido enviar las respuestas. Inténtalo de nuevo.",
+    "saving": "Guardando…",
+    "savedShort": "Guardado",
+    "outOfRange": "Elige un valor entre {{min}} y {{max}}.",
+    "alreadySubmitted": "Este formulario ya se ha enviado.",
+    "formRetired": "Este formulario ya no está disponible. Habla con recepción.",
+    "fileNotHere": "Esta pregunta pide un archivo. Envíalo a recepción por mensaje."
   },
   "autorizacoes": {
     "recording": "Autorización para grabar las sesiones",
@@ -219,7 +227,9 @@
     "revoked": "Autorización retirada",
     "editionChanged": "El texto de esta autorización ha cambiado. Lee la versión nueva antes de firmar.",
     "error": "No se ha podido cargar la autorización. Inténtalo de nuevo.",
-    "signError": "No se ha podido firmar. Inténtalo de nuevo."
+    "signError": "No se ha podido firmar. Inténtalo de nuevo.",
+    "noText": "La clínica te enviará el texto de esta autorización para que lo leas antes de firmar.",
+    "notSigner": "Esta autorización la tiene que firmar otro tutor."
   },
   "pagamentos": {
     "empty": "No tienes pagos pendientes.",

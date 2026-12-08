@@ -173,7 +173,9 @@
     "fillForm": "Preencher ficha",
     "readAndSign": "Ler e assinar",
     "done": "Já feito",
-    "error": "Não foi possível carregar os pendentes. Tenta outra vez."
+    "error": "Não foi possível carregar os pendentes. Tenta outra vez.",
+    "progress_zero": "Respondeste a todas as {{total}} perguntas.",
+    "dueOn": "até {{date}}"
   },
   "formulario": {
     "questionOf": "Pergunta {{current}} de {{total}}",
@@ -195,7 +197,13 @@
     "no": "Não",
     "editionChanged": "Este formulário mudou entretanto. Revê as respostas antes de enviar.",
     "error": "Não foi possível carregar o formulário. Tenta outra vez.",
-    "submitError": "Não foi possível enviar as respostas. Tenta outra vez."
+    "submitError": "Não foi possível enviar as respostas. Tenta outra vez.",
+    "saving": "A guardar…",
+    "savedShort": "Guardado",
+    "outOfRange": "Escolhe um valor entre {{min}} e {{max}}.",
+    "alreadySubmitted": "Este formulário já foi enviado.",
+    "formRetired": "Este formulário já não está disponível. Fala com a receção.",
+    "fileNotHere": "Esta pergunta pede um ficheiro. Envia-o à receção por mensagem."
   },
   "autorizacoes": {
     "recording": "Autorização para gravar as sessões",
@@ -219,7 +227,9 @@
     "revoked": "Autorização retirada",
     "editionChanged": "O texto desta autorização mudou. Lê a versão nova antes de assinar.",
     "error": "Não foi possível carregar a autorização. Tenta outra vez.",
-    "signError": "Não foi possível assinar. Tenta outra vez."
+    "signError": "Não foi possível assinar. Tenta outra vez.",
+    "noText": "A clínica vai enviar-te o texto desta autorização para o leres antes de assinar.",
+    "notSigner": "Esta autorização tem de ser assinada por outro encarregado de educação."
   },
   "pagamentos": {
     "empty": "Não tens pagamentos em aberto.",
