@@ -18,7 +18,7 @@
     "submit": "Entrar",
     "submitting": "Entrando…",
     "codeButton": "Recibir un código por email",
-    "codeHint": "Te enviamos un código para entrar sin contraseña.",
+    "codeHint": "Entras sin contraseña, con un código de 6 dígitos.",
     "forgot": "He olvidado la contraseña",
     "noAccess": "¿Todavía no tienes acceso? SpeechCare te envía la invitación por email cuando el niño empieza las sesiones.",
     "emailRequired": "Escribe tu email.",
@@ -26,11 +26,7 @@
     "passwordRequired": "Escribe la contraseña.",
     "wrongCredentials": "El email o la contraseña no son correctos.",
     "tooManyAttempts": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
-    "error": "No se ha podido entrar. Inténtalo de nuevo.",
-    "forgotTitle": "Recuperar la contraseña",
-    "forgotBody": "Escribe tu email. Te enviamos un enlace para crear una contraseña nueva.",
-    "forgotSubmit": "Enviar enlace",
-    "forgotSent": "Si este email tiene cuenta, recibirás el enlace en pocos minutos."
+    "error": "No se ha podido entrar. Inténtalo de nuevo."
   },
   "codigo": {
     "title": "Entrar con un código",
@@ -80,10 +76,10 @@
     "homePlan": "En casa esta semana, con {{child}}",
     "homePlan_male": "En casa esta semana, con {{child}}",
     "homePlan_female": "En casa esta semana, con {{child}}",
-    "error": "No se ha podido cargar el inicio. Inténtalo de nuevo."
+    "error": "No se ha podido cargar el inicio. Inténtalo de nuevo.",
+    "seePending": "Ver todos los pendientes"
   },
   "agenda": {
-    "empty": "Todavía no hay sesiones para mostrar.",
     "title": "Agenda",
     "segmentLabel": "Sesiones",
     "upcoming": "Próximas",
@@ -105,7 +101,12 @@
     "dayToday_one": "{{date}}, hoy, una sesión",
     "dayToday_other": "{{date}}, hoy, {{count}} sesiones",
     "exportRow": "Añadir estas sesiones al calendario del móvil",
-    "error": "No se ha podido cargar la agenda. Inténtalo de nuevo."
+    "error": "No se ha podido cargar la agenda. Inténtalo de nuevo.",
+    "noSessions": "No hay sesiones programadas.",
+    "noSessionsHint": "Para reservar una sesión, habla con recepción.",
+    "messageReception": "Escribir a recepción",
+    "callClinic": "Llamar a la clínica",
+    "emailClinic": "Enviar un email a la clínica"
   },
   "sessao": {
     "titleToday": "{{child}}, hoy a las {{time}}",
@@ -175,7 +176,8 @@
     "done": "Ya hecho",
     "error": "No se han podido cargar los pendientes. Inténtalo de nuevo.",
     "progress_zero": "Has respondido a las {{total}} preguntas.",
-    "dueOn": "hasta el {{date}}"
+    "dueOn": "hasta el {{date}}",
+    "nextHint": "Hazlos de uno en uno. Lo que respondes queda guardado."
   },
   "formulario": {
     "questionOf": "Pregunta {{current}} de {{total}}",
@@ -186,9 +188,6 @@
     "sent": "Respuestas enviadas",
     "saveAndExit": "Guardar y salir",
     "saved": "Hemos guardado tus respuestas. Puedes seguir más tarde.",
-    "leaveTitle": "¿Salir del cuestionario?",
-    "leaveBody": "Guardamos lo que ya has respondido.",
-    "leaveYes": "Salir",
     "leaveNo": "Seguir respondiendo",
     "optional": "(opcional)",
     "required": "Responde a esta pregunta para continuar.",
@@ -203,7 +202,11 @@
     "outOfRange": "Elige un valor entre {{min}} y {{max}}.",
     "alreadySubmitted": "Este formulario ya se ha enviado.",
     "formRetired": "Este formulario ya no está disponible. Habla con recepción.",
-    "fileNotHere": "Esta pregunta pide un archivo. Envíalo a recepción por mensaje."
+    "fileNotHere": "Esta pregunta pide un archivo. Envíalo a recepción por mensaje.",
+    "leaveUnsavedTitle": "No se ha podido guardar",
+    "leaveWithoutSaving": "Salir sin guardar",
+    "title": "Cuestionario",
+    "howItWorks": "Una pregunta cada vez. Guardamos a medida que respondes."
   },
   "autorizacoes": {
     "recording": "Autorización para grabar las sesiones",
@@ -229,7 +232,10 @@
     "error": "No se ha podido cargar la autorización. Inténtalo de nuevo.",
     "signError": "No se ha podido firmar. Inténtalo de nuevo.",
     "noText": "La clínica te enviará el texto de esta autorización para que lo leas antes de firmar.",
-    "notSigner": "Esta autorización la tiene que firmar otro tutor."
+    "notSigner": "Esta autorización la tiene que firmar otro tutor.",
+    "title": "Autorización",
+    "howToSign": "Lee el texto hasta el final, marca la casilla y toca Firmar.",
+    "noTextSigned": "El texto que firmaste todavía no está en la app. Si quieres verlo, pídeselo a recepción."
   },
   "pagamentos": {
     "empty": "No tienes pagos pendientes.",
@@ -261,7 +267,13 @@
     "legacyNote": "Documentos del sistema anterior. Pide una copia en recepción.",
     "howToPayReception": "Puedes pagar en recepción.",
     "lineCancellationFee": "Cancelación tardía, {{child}}",
-    "documentLine": "{{number}}, {{amount}}"
+    "documentLine": "{{number}}, {{amount}}",
+    "credit": "Tienes {{amount}} de crédito en la clínica.",
+    "paid": "Pagos realizados",
+    "paidLine": "{{amount}}, pagado el {{date}}",
+    "paidLineNoDate": "{{amount}}, pagado",
+    "noMonth": "Sin fecha",
+    "legacyHeading": "Sistema antiguo"
   },
   "mensagens": {
     "empty": "Todavía no hay conversaciones con la clínica.",
@@ -285,7 +297,18 @@
     "video_other": "Ver vídeo {{title}}, {{count}} segundos",
     "photo": "Ver foto",
     "document": "Abrir documento {{name}}",
-    "error": "No se han podido cargar los mensajes. Inténtalo de nuevo."
+    "error": "No se han podido cargar los mensajes. Inténtalo de nuevo.",
+    "removeFile": "Quitar {{name}}",
+    "filePhoto": "foto",
+    "fileVideo": "vídeo",
+    "fileDocument": "documento",
+    "retrySend": "Volver a enviar",
+    "readOnly": "{{name}} ya no forma parte del equipo de {{child}}. Para escribir a la clínica, usa la conversación con recepción.",
+    "readOnly_male": "{{name}} ya no forma parte del equipo de {{child}}. Para escribir a la clínica, usa la conversación con recepción.",
+    "readOnly_female": "{{name}} ya no forma parte del equipo de {{child}}. Para escribir a la clínica, usa la conversación con recepción.",
+    "writeReception": "Escribir a recepción",
+    "audio": "Audio",
+    "audioOpen": "Escuchar audio"
   },
   "anexar": {
     "title": "Enviar a {{name}}",
@@ -303,12 +326,14 @@
     "titlePlaceholder": "Por ejemplo, lectura en casa",
     "uploading": "Enviando, {{percent}}%",
     "sent": "Enviado",
-    "consentMissing": "Para enviar vídeos, firma primero la autorización para grabar las sesiones. Está en Pendientes.",
+    "consentMissing": "Para enviar fotos o vídeos, firma primero la autorización para grabar las sesiones. Está en Pendientes.",
     "badFileType": "Este tipo de archivo no se admite. Envía un PDF, una foto o un vídeo.",
     "fileTooLarge": "El archivo es demasiado grande. El máximo es {{max}}.",
     "cameraDenied": "Sin acceso a la cámara. Puedes activarlo en los ajustes del móvil.",
     "galleryDenied": "Sin acceso a las fotos. Puedes activarlo en los ajustes del móvil.",
-    "error": "No se ha podido enviar. Inténtalo de nuevo."
+    "error": "No se ha podido enviar. Inténtalo de nuevo.",
+    "takePhoto": "Hacer una foto",
+    "takePhotoHint": "Con la cámara del móvil"
   },
   "diario": {
     "title": "Diario de {{child}}",
@@ -328,16 +353,15 @@
     "anchorHigh": "extremadamente grave",
     "note": "Nota",
     "notePlaceholder": "Lo que has notado hoy (opcional)",
-    "visibleTo": "{{therapist}} ve lo que registres aquí.",
-    "dayRequired": "Elige cuánta tartamudez hubo hoy.",
+    "dayRequired": "Elige cuánta tartamudez hubo.",
     "save": "Guardar",
     "saving": "Guardando…",
     "saved": "Registro guardado",
-    "chartTitle": "Tartamudez en los últimos 14 días",
+    "chartTitle": "Tartamudez en los últimos {{count}} días",
     "lowerIsBetter": "Más bajo es mejor",
-    "trendDown": "Ha bajado de {{from}} a {{to}} en estas dos semanas.",
-    "trendUp": "Ha subido de {{from}} a {{to}} en estas dos semanas.",
-    "trendFlat": "Se ha mantenido en {{value}} en estas dos semanas.",
+    "trendDown": "Ha bajado de {{from}} a {{to}} en estos {{count}} días.",
+    "trendUp": "Ha subido de {{from}} a {{to}} en estos {{count}} días.",
+    "trendFlat": "Se ha mantenido en {{value}} en estos {{count}} días.",
     "trendTooFew": "Todavía hay pocos registros para ver cómo va.",
     "chartLabel": "Tartamudez de 0 a 9 por día, más bajo es mejor, del {{from}} al {{to}}: {{values}}.",
     "chartTodayMissing": "Hoy todavía sin registro.",
@@ -345,7 +369,29 @@
     "axisToday": "hoy",
     "diaryOff": "Este diario ya no está activo.",
     "error": "No se ha podido cargar el diario. Inténtalo de nuevo.",
-    "saveError": "No se ha podido guardar. Inténtalo de nuevo."
+    "saveError": "No se ha podido guardar. Inténtalo de nuevo.",
+    "chartPracticeTitle": "Tartamudez en la lectura en los últimos {{count}} días",
+    "chartMetric": "Qué mostrar",
+    "metricDay": "A lo largo del día",
+    "metricReading": "En la lectura",
+    "chartPeriod": "Periodo",
+    "periodDays": "{{count}} días",
+    "chartPracticeLabel": "Tartamudez en la lectura de 0 a 9 por día, más bajo es mejor, del {{from}} al {{to}}: {{values}}.",
+    "dayChooser": "Día del registro",
+    "dayChooserHint": "Registra hoy o uno de los últimos 7 días.",
+    "dayToday": "Hoy",
+    "dayChipDone": "{{date}}, ya registrado",
+    "dayPending": "{{date}}. Todavía sin registrar.",
+    "dayDone": "{{date}}. Ya registrado.",
+    "dayQuestionPast": "¿Cuánta tartamudez hubo ese día?",
+    "share": "Compartir con el equipo",
+    "shareOn": "{{therapist}} ve este registro.",
+    "shareOnGeneric": "El equipo que le acompaña ve este registro.",
+    "shareOff": "Queda solo para la familia. El equipo no lo ve.",
+    "doneDay": "A lo largo del día: {{value}}",
+    "doneReading": "En la lectura: {{value}}",
+    "edit": "Editar",
+    "doneNext": "Vuelve mañana para registrar el día siguiente."
   },
   "perfil": {
     "signedInAs": "Has entrado como {{email}}.",
@@ -371,7 +417,32 @@
     "sessionChanges": "Cambios en las sesiones",
     "sessionChangesHint": "Cuando una sesión cambia o se cancela",
     "clinicMessages": "Mensajes de la clínica",
-    "toSign": "Autorizaciones para firmar"
+    "toSign": "Autorizaciones para firmar",
+    "contact": "Contactar con la clínica",
+    "contactPhone": "Teléfono",
+    "contactEmail": "Email",
+    "contactMessage": "Enviar un mensaje a recepción",
+    "callHint": "Llama a la clínica",
+    "mailHint": "Abre un email para la clínica",
+    "security": "Seguridad",
+    "changePassword": "Cambiar la contraseña",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Contraseña nueva",
+    "confirmPassword": "Repite la contraseña nueva",
+    "passwordNeedsCurrent": "Para cambiarla necesitas la actual. Si no la sabes, sal y toca «He olvidado la contraseña» en la pantalla de entrada.",
+    "passwordChanged": "Contraseña cambiada",
+    "passwordWrong": "La contraseña actual no es correcta.",
+    "passwordTooShort": "La contraseña nueva necesita al menos {{min}} caracteres.",
+    "passwordTooLong": "La contraseña nueva es demasiado larga.",
+    "passwordMismatch": "Las dos contraseñas nuevas no coinciden.",
+    "passwordNone": "Esta cuenta aún no tiene contraseña. Para crear una, sal y toca «He olvidado la contraseña» en la pantalla de entrada.",
+    "passwordError": "No se ha podido cambiar la contraseña. Inténtalo de nuevo.",
+    "lockFaceId": "Bloquear con Face ID",
+    "lockFace": "Bloquear con reconocimiento facial",
+    "lockFingerprint": "Bloquear con huella digital",
+    "lockPasscode": "Bloquear con el código del móvil",
+    "lockHint": "Lo pedimos al abrir la app y al volver después de 5 minutos.",
+    "privacy": "Política de privacidad"
   },
   "comum": {
     "loading": "Cargando…",
@@ -431,6 +502,23 @@
       "teamSharing": "Compartir con el equipo",
       "schoolSharing": "Compartir con el colegio",
       "imageUse": "Autorización para grabar las sesiones"
-    }
+    },
+    "sessionA11y": "Sesión de {{child}} a las {{time}}, {{day}}",
+    "sessionA11yHint": "Abre los detalles de la sesión."
+  },
+  "bloqueio": {
+    "body": "La app está bloqueada.",
+    "unlock": "Desbloquear",
+    "prompt": "Desbloquear SINAIA Família"
+  },
+  "recuperar": {
+    "title": "Nueva contraseña",
+    "body": "Escribe tu email. Te enviamos un código de 6 dígitos para crear una contraseña nueva.",
+    "sent": "Te hemos enviado un código a {{email}}. Escríbelo y elige la contraseña nueva.",
+    "passwordHint_one": "Al menos {{count}} carácter.",
+    "passwordHint_other": "Al menos {{count}} caracteres.",
+    "submit": "Guardar y entrar",
+    "saving": "Guardando…",
+    "savedSignIn": "La contraseña nueva se ha guardado. Vuelve atrás y entra con ella."
   }
 }
