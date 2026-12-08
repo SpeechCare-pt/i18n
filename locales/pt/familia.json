@@ -255,7 +255,13 @@
     "downloadInvoice": "Descarregar fatura",
     "downloadReceipt": "Descarregar recibo",
     "downloadError": "Não foi possível descarregar. Tenta outra vez.",
-    "error": "Não foi possível carregar os pagamentos. Tenta outra vez."
+    "error": "Não foi possível carregar os pagamentos. Tenta outra vez.",
+    "notPayer": "Os pagamentos desta família estão na conta de outro encarregado de educação.",
+    "truncated": "Mostramos só os valores mais recentes. Para ver tudo, fala com a receção.",
+    "legacyNote": "Documentos do sistema antigo. Pede uma cópia à receção.",
+    "howToPayReception": "Podes pagar na receção.",
+    "lineCancellationFee": "Cancelamento tardio, {{child}}",
+    "documentLine": "{{number}}, {{amount}}"
   },
   "mensagens": {
     "empty": "Ainda não há conversas com a clínica.",
