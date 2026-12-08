@@ -138,7 +138,12 @@
     "alreadyCancelled": "Esta sesión ya se ha cancelado.",
     "sessionPast": "Esta sesión ya ha pasado.",
     "rescheduleAlreadyRequested": "Ya has pedido otro horario para esta sesión. Recepción te responde por mensaje.",
-    "error": "No se ha podido cargar la sesión. Inténtalo de nuevo."
+    "error": "No se ha podido cargar la sesión. Inténtalo de nuevo.",
+    "feeCharged": "Cancelar ahora cuesta {{amount}}, porque faltan menos de {{hours}} horas. Con {{hours}} horas de aviso no tiene coste.",
+    "feeWithinNotice": "Cancelar ahora no tiene coste. Con menos de {{hours}} horas de aviso, puede tener coste.",
+    "feeCourtesy": "Cancelar ahora no tiene coste: todavía tienes cancelaciones sin coste este mes.",
+    "feeNone": "Cancelar esta sesión no tiene coste.",
+    "alreadyHeld": "Esta sesión ya se ha realizado."
   },
   "pendentes": {
     "title": "Pendientes",
@@ -390,13 +395,22 @@
       "added_one": "Sesión añadida al calendario",
       "added_other": "{{count}} sesiones añadidas al calendario",
       "eventTitle": "{{service}}, {{child}}",
-      "error": "No se ha podido añadir al calendario. Inténtalo de nuevo."
+      "error": "No se ha podido añadir al calendario. Inténtalo de nuevo.",
+      "eventTitleNoService": "Sesión de {{child}}"
     },
     "push": {
       "title": "¿Quieres recibir avisos?",
       "body": "Te avisamos el día antes de cada sesión, cuando una terapeuta te escribe y cuando hay un importe por pagar.",
       "allow": "Recibir avisos",
       "denied": "Las notificaciones están desactivadas. Puedes activarlas en los ajustes del móvil."
+    },
+    "notYourChild": "No tienes acceso a esta información. Habla con recepción.",
+    "consentKinds": {
+      "careProvision": "Prestación de cuidados",
+      "dataProcessing": "Tratamiento de datos de salud",
+      "teamSharing": "Compartir con el equipo",
+      "schoolSharing": "Compartir con el colegio",
+      "imageUse": "Autorización para grabar las sesiones"
     }
   }
 }
