@@ -367,7 +367,11 @@
     "signOut": "Sair da conta",
     "signOutTitle": "Sair da conta neste telemóvel?",
     "signOutYes": "Sair",
-    "error": "Não foi possível carregar o perfil. Tenta outra vez."
+    "error": "Não foi possível carregar o perfil. Tenta outra vez.",
+    "sessionChanges": "Alterações às sessões",
+    "sessionChangesHint": "Quando uma sessão muda ou é cancelada",
+    "clinicMessages": "Mensagens da clínica",
+    "toSign": "Autorizações para assinar"
   },
   "comum": {
     "loading": "A carregar…",
@@ -416,7 +420,7 @@
     },
     "push": {
       "title": "Queres receber avisos?",
-      "body": "Avisamos-te na véspera de cada sessão, quando uma terapeuta te escreve e quando há um valor por pagar.",
+      "body": "Avisamos-te quando uma sessão muda ou é cancelada, quando a clínica te escreve e quando há uma autorização para assinar.",
       "allow": "Receber avisos",
       "denied": "As notificações estão desligadas. Podes ligá-las nas definições do telemóvel."
     },

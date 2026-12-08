@@ -367,7 +367,11 @@
     "signOut": "Cerrar sesión",
     "signOutTitle": "¿Cerrar sesión en este móvil?",
     "signOutYes": "Cerrar sesión",
-    "error": "No se ha podido cargar el perfil. Inténtalo de nuevo."
+    "error": "No se ha podido cargar el perfil. Inténtalo de nuevo.",
+    "sessionChanges": "Cambios en las sesiones",
+    "sessionChangesHint": "Cuando una sesión cambia o se cancela",
+    "clinicMessages": "Mensajes de la clínica",
+    "toSign": "Autorizaciones para firmar"
   },
   "comum": {
     "loading": "Cargando…",
@@ -416,7 +420,7 @@
     },
     "push": {
       "title": "¿Quieres recibir avisos?",
-      "body": "Te avisamos el día antes de cada sesión, cuando una terapeuta te escribe y cuando hay un importe por pagar.",
+      "body": "Te avisamos cuando una sesión cambia o se cancela, cuando la clínica te escribe y cuando hay una autorización para firmar.",
       "allow": "Recibir avisos",
       "denied": "Las notificaciones están desactivadas. Puedes activarlas en los ajustes del móvil."
     },
