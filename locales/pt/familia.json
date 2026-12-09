@@ -77,7 +77,8 @@
     "homePlan_male": "Em casa esta semana, com o {{child}}",
     "homePlan_female": "Em casa esta semana, com a {{child}}",
     "error": "Não foi possível carregar o início. Tenta outra vez.",
-    "seePending": "Ver todos os pendentes"
+    "seePending": "Ver todos os pendentes",
+    "cantGo": "Não podemos ir"
   },
   "agenda": {
     "title": "Agenda",
@@ -144,7 +145,14 @@
     "feeWithinNotice": "Cancelar agora não tem custo. Com menos de {{hours}} horas de aviso, pode ter custo.",
     "feeCourtesy": "Cancelar agora não tem custo: ainda tens cancelamentos sem custo este mês.",
     "feeNone": "Cancelar esta sessão não tem custo.",
-    "alreadyHeld": "Esta sessão já foi realizada."
+    "alreadyHeld": "Esta sessão já foi realizada.",
+    "reasonLabel": "Porquê? (opcional)",
+    "reasons": {
+      "illness": "Doença",
+      "school": "Escola",
+      "transport": "Transporte",
+      "other": "Outro motivo"
+    }
   },
   "pendentes": {
     "title": "Pendentes",
@@ -212,7 +220,8 @@
     "sentByPractice": "Registado pela clínica a {{date}}.",
     "readOnly": "Já não dá para mudar as respostas. Se algo mudou, diz à clínica por mensagem.",
     "noAnswer": "Sem resposta",
-    "fileSent": "Ficheiro enviado"
+    "fileSent": "Ficheiro enviado",
+    "positionShort": "{{current}} de {{total}}"
   },
   "autorizacoes": {
     "recording": "Autorização para gravar as sessões",
@@ -279,7 +288,17 @@
     "paidLine": "{{amount}}, pago a {{date}}",
     "paidLineNoDate": "{{amount}}, pago",
     "noMonth": "Sem data",
-    "legacyHeading": "Sistema antigo"
+    "legacyHeading": "Sistema antigo",
+    "holder": "Titular",
+    "copyHolder": "Copiar titular",
+    "reference": "Descritivo",
+    "share": "Partilhar dados",
+    "shareHint": "Envia o titular, o IBAN, o descritivo e o valor a outra pessoa.",
+    "shareTitle": "Dados para a transferência:",
+    "shareHolder": "Titular: {{value}}",
+    "shareIban": "IBAN: {{value}}",
+    "shareDescriptor": "Descritivo: {{value}}",
+    "shareAmount": "Valor: {{value}}"
   },
   "mensagens": {
     "empty": "Ainda não há conversas com a clínica.",

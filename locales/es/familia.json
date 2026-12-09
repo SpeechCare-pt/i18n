@@ -77,7 +77,8 @@
     "homePlan_male": "En casa esta semana, con {{child}}",
     "homePlan_female": "En casa esta semana, con {{child}}",
     "error": "No se ha podido cargar el inicio. Inténtalo de nuevo.",
-    "seePending": "Ver todos los pendientes"
+    "seePending": "Ver todos los pendientes",
+    "cantGo": "No podemos ir"
   },
   "agenda": {
     "title": "Agenda",
@@ -144,7 +145,14 @@
     "feeWithinNotice": "Cancelar ahora no tiene coste. Con menos de {{hours}} horas de aviso, puede tener coste.",
     "feeCourtesy": "Cancelar ahora no tiene coste: todavía tienes cancelaciones sin coste este mes.",
     "feeNone": "Cancelar esta sesión no tiene coste.",
-    "alreadyHeld": "Esta sesión ya se ha realizado."
+    "alreadyHeld": "Esta sesión ya se ha realizado.",
+    "reasonLabel": "¿Por qué? (opcional)",
+    "reasons": {
+      "illness": "Enfermedad",
+      "school": "Colegio",
+      "transport": "Transporte",
+      "other": "Otro motivo"
+    }
   },
   "pendentes": {
     "title": "Pendientes",
@@ -212,7 +220,8 @@
     "sentByPractice": "Registrado por la clínica el {{date}}.",
     "readOnly": "Ya no se pueden cambiar las respuestas. Si algo ha cambiado, díselo a la clínica por mensaje.",
     "noAnswer": "Sin respuesta",
-    "fileSent": "Archivo enviado"
+    "fileSent": "Archivo enviado",
+    "positionShort": "{{current}} de {{total}}"
   },
   "autorizacoes": {
     "recording": "Autorización para grabar las sesiones",
@@ -279,7 +288,17 @@
     "paidLine": "{{amount}}, pagado el {{date}}",
     "paidLineNoDate": "{{amount}}, pagado",
     "noMonth": "Sin fecha",
-    "legacyHeading": "Sistema antiguo"
+    "legacyHeading": "Sistema antiguo",
+    "holder": "Titular",
+    "copyHolder": "Copiar titular",
+    "reference": "Concepto",
+    "share": "Compartir datos",
+    "shareHint": "Envía el titular, el IBAN, el concepto y el importe a otra persona.",
+    "shareTitle": "Datos para la transferencia:",
+    "shareHolder": "Titular: {{value}}",
+    "shareIban": "IBAN: {{value}}",
+    "shareDescriptor": "Concepto: {{value}}",
+    "shareAmount": "Importe: {{value}}"
   },
   "mensagens": {
     "empty": "Todavía no hay conversaciones con la clínica.",
