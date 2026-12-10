@@ -531,7 +531,8 @@
       "title": "¿Quieres recibir avisos?",
       "body": "Te avisamos cuando una sesión cambia o se cancela, cuando la clínica te escribe y cuando hay una autorización para firmar.",
       "allow": "Recibir avisos",
-      "denied": "Las notificaciones están desactivadas. Puedes activarlas en los ajustes del móvil."
+      "denied": "Las notificaciones están desactivadas. Puedes activarlas en los ajustes del móvil.",
+      "channel": "Avisos de la clínica"
     },
     "notYourChild": "No tienes acceso a esta información. Habla con recepción.",
     "consentKinds": {
@@ -578,5 +579,15 @@
     "unreadA11y": "Sin leer",
     "empty": "Todavía no has recibido notificaciones. Cuando la clínica cambie una sesión, te escriba o te pida algo, aparecerá aquí.",
     "error": "No se han podido cargar las notificaciones. Inténtalo de nuevo."
+  },
+  "naoEncontrado": {
+    "title": "Esta página no existe",
+    "body": "Puede que el enlace esté mal o que ya no funcione.",
+    "home": "Ir a Inicio"
+  },
+  "falha": {
+    "title": "Algo ha ido mal",
+    "body": "La app ha tenido un problema inesperado. Si vuelve a pasar, cierra la app y ábrela otra vez.",
+    "retry": "Intentar de nuevo"
   }
 }

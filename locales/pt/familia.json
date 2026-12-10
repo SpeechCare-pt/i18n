@@ -531,7 +531,8 @@
       "title": "Queres receber avisos?",
       "body": "Avisamos-te quando uma sessão muda ou é cancelada, quando a clínica te escreve e quando há uma autorização para assinar.",
       "allow": "Receber avisos",
-      "denied": "As notificações estão desligadas. Podes ligá-las nas definições do telemóvel."
+      "denied": "As notificações estão desligadas. Podes ligá-las nas definições do telemóvel.",
+      "channel": "Avisos da clínica"
     },
     "notYourChild": "Não tens acesso a esta informação. Fala com a receção.",
     "consentKinds": {
@@ -578,5 +579,15 @@
     "unreadA11y": "Por ler",
     "empty": "Ainda não recebeste notificações. Quando a clínica mudar uma sessão, te escrever ou te pedir alguma coisa, aparece aqui.",
     "error": "Não foi possível carregar as notificações. Tenta outra vez."
+  },
+  "naoEncontrado": {
+    "title": "Esta página não existe",
+    "body": "O link pode estar errado ou já não funcionar.",
+    "home": "Ir para o Início"
+  },
+  "falha": {
+    "title": "Algo correu mal",
+    "body": "A app teve um problema inesperado. Se voltar a acontecer, fecha a app e abre-a outra vez.",
+    "retry": "Tentar de novo"
   }
 }
