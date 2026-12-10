@@ -587,7 +587,6 @@
   },
   "falha": {
     "title": "Algo correu mal",
-    "body": "A app teve um problema inesperado. Se voltar a acontecer, fecha a app e abre-a outra vez.",
-    "retry": "Tentar de novo"
+    "body": "A app teve um problema inesperado. Se voltar a acontecer, fecha a app e abre-a outra vez."
   }
 }

@@ -587,7 +587,6 @@
   },
   "falha": {
     "title": "Algo ha ido mal",
-    "body": "La app ha tenido un problema inesperado. Si vuelve a pasar, cierra la app y ábrela otra vez.",
-    "retry": "Intentar de nuevo"
+    "body": "La app ha tenido un problema inesperado. Si vuelve a pasar, cierra la app y ábrela otra vez."
   }
 }
