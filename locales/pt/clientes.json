@@ -381,7 +381,7 @@
         },
         "notIncluded": "O que não vai neste ficheiro",
         "notExported": {
-          "enquiries": "Pedidos de contacto antes da inscrição",
+          "enquiries": "Leads antes da inscrição",
           "accessGrants": "Permissões internas de acesso à ficha",
           "teamNoteNotices": "Avisos internos da equipa",
           "servicePrices": "Preços acordados por serviço",
@@ -603,7 +603,7 @@
           "droppedOut": "desistência",
           "emailLink": "ligação por email",
           "emerging": "a emergir",
-          "enquiry": "pedido de contacto",
+          "enquiry": "lead",
           "episode": "episódio",
           "evolutionReport": "Relatório de evolução",
           "expired": "expirada",
@@ -717,7 +717,19 @@
       "notFound": "Este ficheiro já não está disponível para ti.",
       "failed": "Não foi possível descarregar. Tenta outra vez.",
       "truncated": "Mostram-se os primeiros {{count}} ficheiros."
-    }
+    },
+    "sections": {
+      "label": "Secções da ficha",
+      "registo": "Registo clínico",
+      "plano": "Plano",
+      "formularios": "Formulários",
+      "documentos": "Documentos",
+      "ficheiros": "Ficheiros",
+      "consentimentos": "Consentimentos",
+      "equipa": "Equipa",
+      "pagamento": "Pagamento"
+    },
+    "book": "Marcar sessão"
   },
   "gender": {
     "female": "Feminino",
@@ -868,8 +880,8 @@
       "phone": "mesmo telefone",
       "vat": "mesmo NIF"
     },
-    "openRequest": "Há um pedido em aberto desta família",
-    "openRequestLink": "Abrir pedido",
+    "openRequest": "Há um lead em aberto desta família",
+    "openRequestLink": "Abrir lead",
     "openRequestConfirm": "Registar mesmo assim"
   },
   "errors": {

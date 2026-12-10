@@ -17,6 +17,23 @@
     "days_other": "{{count}} dias",
     "and": "{{first}} e {{second}}"
   },
+  "nextVisit": {
+    "label": "Próxima",
+    "none": "Nada marcado",
+    "at": "{{date}}, às {{time}}"
+  },
+  "sessions": {
+    "label": "Sessões",
+    "held_zero": "{{value}} realizadas",
+    "held_one": "{{value}} realizada",
+    "held_other": "{{value}} realizadas",
+    "booked_zero": "{{value}} marcadas",
+    "booked_one": "{{value}} marcada",
+    "booked_other": "{{value}} marcadas",
+    "calledOff_zero": "{{value}} anuladas",
+    "calledOff_one": "{{value}} anulada",
+    "calledOff_other": "{{value}} anuladas"
+  },
   "compose": {
     "title": "Escrever consulta",
     "forSession": "Sessão de {{date}}, às {{time}}",
