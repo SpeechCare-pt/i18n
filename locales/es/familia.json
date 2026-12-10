@@ -353,7 +353,7 @@
     "audience_female": "{{therapist}} y el equipo de {{child}} ven lo que envías.",
     "audienceReception": "Solo recepción ve lo que envías.",
     "recordVideo": "Grabar vídeo",
-    "recordVideoHint": "Con la cámara del móvil",
+    "recordVideoHint": "Con la cámara",
     "gallery": "Elegir de la galería",
     "galleryHint": "Foto o vídeo",
     "document": "Enviar documento",
@@ -369,7 +369,7 @@
     "galleryDenied": "Sin acceso a las fotos. Puedes activarlo en los ajustes del móvil.",
     "error": "No se ha podido enviar. Inténtalo de nuevo.",
     "takePhoto": "Hacer una foto",
-    "takePhotoHint": "Con la cámara del móvil"
+    "takePhotoHint": "Con la cámara"
   },
   "diario": {
     "title": "Diario de {{child}}",

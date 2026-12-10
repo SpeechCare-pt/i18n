@@ -353,7 +353,7 @@
     "audience_female": "{{therapist}} e a equipa da {{child}} veem o que envias.",
     "audienceReception": "Só a receção vê o que envias.",
     "recordVideo": "Gravar vídeo",
-    "recordVideoHint": "Com a câmara do telemóvel",
+    "recordVideoHint": "Com a câmara",
     "gallery": "Escolher da galeria",
     "galleryHint": "Fotografia ou vídeo",
     "document": "Enviar documento",
@@ -369,7 +369,7 @@
     "galleryDenied": "Sem acesso às fotografias. Podes ligá-lo nas definições do telemóvel.",
     "error": "Não foi possível enviar. Tenta outra vez.",
     "takePhoto": "Tirar fotografia",
-    "takePhotoHint": "Com a câmara do telemóvel"
+    "takePhotoHint": "Com a câmara"
   },
   "diario": {
     "title": "Diário de {{child}}",
