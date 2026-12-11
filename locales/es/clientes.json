@@ -717,7 +717,19 @@
       "notFound": "Este archivo ya no está disponible para ti.",
       "failed": "No se ha podido descargar. Inténtalo otra vez.",
       "truncated": "Se muestran los primeros {{count}} archivos."
-    }
+    },
+    "sections": {
+      "label": "Secciones de la ficha",
+      "registo": "Registro clínico",
+      "plano": "Plan",
+      "formularios": "Formularios",
+      "documentos": "Documentos",
+      "ficheiros": "Archivos",
+      "consentimentos": "Consentimientos",
+      "equipa": "Equipo",
+      "pagamento": "Pago"
+    },
+    "book": "Reservar sesión"
   },
   "gender": {
     "female": "Femenino",

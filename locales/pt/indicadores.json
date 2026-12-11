@@ -286,7 +286,7 @@
     "inTime": "Dentro do prazo",
     "inTimeRate": "{{percent}} dos respondidos",
     "neverAnswered": "Sem resposta",
-    "onlyKept": "Só contam os pedidos ainda guardados: os que não avançaram apagam-se seis meses depois do último contacto.",
+    "onlyKept": "Só contam os leads ainda guardados: os que não avançaram apagam-se seis meses depois do último contacto.",
     "channels": {
       "phone": "Telefone",
       "whatsapp": "WhatsApp",
@@ -305,7 +305,7 @@
     "noServices": "Nenhum serviço está marcado como avaliação.",
     "noServicesLink": "Marcar serviços de avaliação no Catálogo",
     "empty": "Sem novos contactos neste período.",
-    "truncated": "O período tem mais pedidos do que a página lê, por isso os números são no mínimo estes."
+    "truncated": "O período tem mais leads do que a página lê, por isso os números são no mínimo estes."
   },
   "resources": {
     "title": "Recursos",
