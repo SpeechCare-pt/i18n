@@ -576,8 +576,6 @@
     "count_zero": "Nenhuma resposta",
     "count_one": "{{count}} resposta",
     "count_other": "{{count}} respostas",
-    "anchorLow": "1 insatisfatório",
-    "anchorHigh": "7 excelente",
     "latest": "Última: {{value}}",
     "average": "Média: {{value}}",
     "chartLabel": "{{question}}, de {{min}} a {{max}}, de {{from}} a {{to}}: {{values}}.",
