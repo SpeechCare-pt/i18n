@@ -31,6 +31,7 @@
     "used": "Esta invitación ya se usó o se canceló.",
     "expired": "Esta invitación ha caducado. Pide una nueva a la clínica.",
     "inviterGone": "Quien te invitó ya no puede dar esta invitación. Pide una nueva a la clínica.",
+    "reactivationNotAllowed": "Ya trabajaste en esta clínica y quien te invitó no puede volver a darte acceso. Pide una nueva invitación a la clínica.",
     "wrong_email": "Esta invitación es para otro correo. Entra con el correo en el que la recibiste."
   }
 }

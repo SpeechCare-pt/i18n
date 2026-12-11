@@ -3,6 +3,7 @@
   "lede": "Papéis e unidades de cada pessoa.",
   "loading": "A carregar…",
   "empty": "Ainda não há ninguém na equipa.",
+  "unnamed": "Sem nome nem email",
   "truncated": "A lista mostra só uma parte da equipa.",
   "tabs": {
     "people": "Pessoas"
