@@ -144,6 +144,7 @@
     "roleNotGrantable": "Esse papel não se pode dar aqui.",
     "siteNotAllowed": "Essa unidade está fora das tuas.",
     "idleTimeoutRange": "Indica um número inteiro entre 1 e 480.",
+    "badEmail": "Este email não parece válido. Confirma o endereço.",
     "failed": "Não foi possível concluir. Tenta novamente."
   },
   "units": {
