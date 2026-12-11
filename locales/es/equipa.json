@@ -3,6 +3,7 @@
   "lede": "Roles y unidades de cada persona.",
   "loading": "Cargando…",
   "empty": "Todavía no hay nadie en el equipo.",
+  "unnamed": "Sin nombre ni email",
   "truncated": "La lista muestra solo una parte del equipo.",
   "tabs": {
     "people": "Personas"
@@ -144,6 +145,7 @@
     "roleNotGrantable": "Ese rol no se puede dar aquí.",
     "siteNotAllowed": "Esa unidad queda fuera de las tuyas.",
     "idleTimeoutRange": "Indica un número entero entre 1 y 480.",
+    "badEmail": "Este email no parece válido. Revisa la dirección.",
     "failed": "No se pudo completar. Inténtalo de nuevo."
   },
   "units": {

@@ -365,6 +365,7 @@
     "consentMissing": "Para enviar fotografias, vídeos ou mensagens de voz, assina primeiro a autorização para gravar as sessões. Está em Pendentes.",
     "badFileType": "Este tipo de ficheiro não é aceite. Envia um PDF, uma fotografia ou um vídeo.",
     "fileTooLarge": "O ficheiro é grande demais. O máximo são {{max}}.",
+    "tooManyFiles": "Cada mensagem leva até {{max}} ficheiros. Envia estes primeiro.",
     "cameraDenied": "Sem acesso à câmara. Podes ligá-lo nas definições do telemóvel.",
     "galleryDenied": "Sem acesso às fotografias. Podes ligá-lo nas definições do telemóvel.",
     "error": "Não foi possível enviar. Tenta outra vez.",
