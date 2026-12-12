@@ -260,6 +260,7 @@
     "accepted": "Aceptó",
     "declined": "Rechazó",
     "slotOffered": "Este hueco ya está ofrecido a otra familia.",
+    "slotTaken": "Este hueco ya se dio a otra familia.",
     "alreadyOffered": "Esta familia ya tiene una oferta abierta.",
     "offerClosed": "Esta oferta ya está cerrada.",
     "recordFailed": "No se pudo registrar la oferta. Inténtalo de nuevo."
