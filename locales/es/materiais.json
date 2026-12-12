@@ -26,6 +26,7 @@
   "retire": "Quitar",
   "retiring": "Quitando…",
   "retireConfirm": "¿Quitar este material? Un archivo se borra del todo.",
+  "retireConfirmTeam": "¿Quitar «{{title}}»? Lo añadió otra persona y desaparece para todo el equipo.",
   "retireCancel": "Cancelar",
   "ageRange": "{{from}} a {{to}}",
   "ageFrom": "desde {{from}}",
