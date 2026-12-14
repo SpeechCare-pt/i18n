@@ -9,6 +9,12 @@
     "more": "Más acciones",
     "close": "Cerrar"
   },
+  "form": {
+    "required": "Rellena este campo.",
+    "choose": "Elige una opción.",
+    "tick": "Marca esto para continuar.",
+    "endAfterStart": "El final tiene que ser después del inicio."
+  },
   "language": {
     "label": "Idioma",
     "pt": "Português",
