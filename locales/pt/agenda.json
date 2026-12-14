@@ -67,6 +67,7 @@
     "price": {
       "nonBillable": "Não fatura",
       "unset": "Sem preço definido",
+      "packNoPrice": "Pack sem preço acordado para este serviço.",
       "origin": {
         "institution": "Acordo com instituição",
         "location": "Preço da unidade",
@@ -383,6 +384,10 @@
     "site": "Filtrar por local",
     "allSites": "Todos os locais",
     "clear": "Limpar filtros",
+    "hidden_one": "{{count}} sessão escondida pelo filtro.",
+    "hidden_other": "{{count}} sessões escondidas pelo filtro.",
+    "bookedHidden": "Marcação feita, mas o filtro atual não a mostra.",
+    "showIt": "Mostrar",
     "emptyBody": "Não há consultas neste local para este dia."
   },
   "view": {

@@ -67,6 +67,7 @@
     "price": {
       "nonBillable": "No factura",
       "unset": "Sin precio definido",
+      "packNoPrice": "Pack sin precio acordado para este servicio.",
       "origin": {
         "institution": "Acuerdo con institución",
         "location": "Precio de la unidad",
@@ -383,6 +384,10 @@
     "site": "Filtrar por centro",
     "allSites": "Todos los centros",
     "clear": "Quitar filtros",
+    "hidden_one": "{{count}} sesión oculta por el filtro.",
+    "hidden_other": "{{count}} sesiones ocultas por el filtro.",
+    "bookedHidden": "Cita reservada, pero el filtro actual no la muestra.",
+    "showIt": "Mostrar",
     "emptyBody": "No hay citas en este centro para este día."
   },
   "view": {
