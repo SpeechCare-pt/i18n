@@ -239,6 +239,7 @@
     "arrangement": {
       "label": "Modalidad de pago",
       "pack": "Pack (mes pagado por adelantado)",
+      "packFortnightly": "Pack quincenal (mes pagado por adelantado)",
       "perSession": "Por consulta (se paga sesión a sesión)",
       "unset": "Sin definir. Hasta entonces, se cobra por consulta.",
       "hint": "El pack paga el mes entero por adelantado, hasta el día 8. Pasado ese día, el mes pasa a precio de consulta suelta.",
@@ -258,6 +259,22 @@
       "unset": "Sin definir",
       "saved": "Periodicidad actualizada.",
       "failed": "No se ha podido guardar. Inténtalo de nuevo."
+    },
+    "sessions": {
+      "title": "Citas",
+      "upcoming": "Próximas",
+      "recent": "Recientes",
+      "noneUpcoming": "Ninguna cita reservada.",
+      "noneRecent": "Todavía no ha habido citas.",
+      "with": "con {{name}}",
+      "paid": "Pagada",
+      "unpaid": "Por pagar",
+      "unpaidStarted": "Falta cobrar"
+    },
+    "unpaid": {
+      "title": "Citas por cobrar",
+      "none": "Ninguna cita por cobrar.",
+      "row": "{{date}} a las {{time}}, con {{name}}"
     },
     "requestedSubject": "Especialidad solicitada",
     "accessRequest": {

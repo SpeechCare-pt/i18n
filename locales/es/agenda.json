@@ -13,6 +13,8 @@
   "unpaid": {
     "mark": "Por pagar",
     "title": "Sesión reservada y todavía sin pago.",
+    "markStarted": "Falta cobrar",
+    "titleStarted": "La sesión ya ha empezado y todavía no se ha pagado.",
     "truncated": "El día tiene más citas de las que se pueden comprobar. Las marcas «Por pagar» no aparecen."
   },
   "remote": "En línea",

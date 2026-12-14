@@ -239,6 +239,7 @@
     "arrangement": {
       "label": "Modalidade de pagamento",
       "pack": "Pack (mês pago adiantado)",
+      "packFortnightly": "Pack quinzenal (mês pago adiantado)",
       "perSession": "À consulta (pago sessão a sessão)",
       "unset": "Por definir. Até lá, cobra à consulta.",
       "hint": "O pack paga o mês inteiro adiantado, até ao dia 8. Passado esse dia, o mês passa a preço de consulta avulsa.",
@@ -258,6 +259,22 @@
       "unset": "Por definir",
       "saved": "Periodicidade atualizada.",
       "failed": "Não foi possível guardar. Tenta outra vez."
+    },
+    "sessions": {
+      "title": "Consultas",
+      "upcoming": "Próximas",
+      "recent": "Recentes",
+      "noneUpcoming": "Nenhuma consulta marcada.",
+      "noneRecent": "Ainda não houve consultas.",
+      "with": "com {{name}}",
+      "paid": "Paga",
+      "unpaid": "Por pagar",
+      "unpaidStarted": "Falta cobrar"
+    },
+    "unpaid": {
+      "title": "Consultas por cobrar",
+      "none": "Nenhuma consulta por cobrar.",
+      "row": "{{date}} às {{time}}, com {{name}}"
     },
     "requestedSubject": "Especialidade pedida",
     "accessRequest": {

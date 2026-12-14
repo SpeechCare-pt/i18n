@@ -34,6 +34,7 @@
     "for": "para {{name}}",
     "closedTills": "Caixas fechadas",
     "difference": "Diferença: {{note}}",
+    "unpaidNote": "Ficou por cobrar: {{note}}",
     "showTill": "Ver a caixa",
     "hideTill": "Fechar"
   },
@@ -89,7 +90,31 @@
     "tillClosed": "Esta caixa já está fechada.",
     "failed": "Não foi possível fechar. Tenta outra vez.",
     "countedTwice": "Cada método conta-se uma vez.",
-    "tooManyMovements": "Esta caixa tem mais movimentos do que um fecho consegue contar. Divide o turno."
+    "tooManyMovements": "Esta caixa tem mais movimentos do que um fecho consegue contar. Divide o turno.",
+    "unpaid": {
+      "title": "Consultas de hoje por cobrar",
+      "hint": "Cobra-as antes de fechar, ou escreve porque ficam por cobrar.",
+      "row": "{{time}}, {{name}}, com {{therapist}}",
+      "reason": "Porque ficam por cobrar",
+      "reasonPlaceholder": "Por exemplo, a família paga na próxima consulta",
+      "required": "Há consultas de hoje por cobrar. Escreve porque ficam por cobrar antes de fechar.",
+      "truncated": "O dia tem mais consultas do que dá para conferir. Escreve uma nota antes de fechar."
+    }
+  },
+  "charge": {
+    "action": "Cobrar",
+    "title": "Cobrar a consulta de {{date}} às {{time}}",
+    "amount": "Valor",
+    "method": "Método",
+    "till": "Caixa",
+    "submit": "Cobrar",
+    "cancel": "Cancelar",
+    "noPrice": "Esta consulta não tem preço definido. Escreve o valor.",
+    "noTill": "Não há caixa aberta nesta unidade, por isso não dá para cobrar aqui.",
+    "openTill": "Abrir a caixa",
+    "invalid": "Escreve um valor acima de zero.",
+    "tillClosed": "Essa caixa fechou entretanto. Escolhe outra ou abre uma nova.",
+    "failed": "Não foi possível cobrar. Tenta outra vez."
   },
   "deposit": {
     "title": "Depósitos no banco",

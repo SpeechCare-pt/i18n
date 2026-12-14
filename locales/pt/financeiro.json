@@ -133,6 +133,7 @@
     },
     "arrangement": {
       "pack": "Pack",
+      "packFortnightly": "Pack quinzenal",
       "perSession": "À consulta"
     },
     "lapsed": "Pack fora de prazo, ao preço de consulta avulsa",
