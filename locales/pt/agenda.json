@@ -92,6 +92,7 @@
     "tooManyOccurrences": "Uma série não pode ter mais de 52 consultas. Escolhe uma data final mais próxima.",
     "absent": "{{name}} está ausente a esta hora.",
     "absentConfirm": "Marcar mesmo assim",
+    "closureConfirm": "Marcar mesmo assim, com a clínica fechada",
     "estimate": {
       "title": "Estimativa",
       "hint": "O preço de cada consulta, com os acordos que já se aplicam a este paciente.",
@@ -150,7 +151,12 @@
     "weekly": "Todas as semanas",
     "fortnightly": "De duas em duas semanas",
     "until": "Até",
+    "endsBy": "Termina",
+    "endsOnDate": "Numa data",
+    "endsAfterCount": "Ao fim de um número de consultas",
+    "count": "Número de consultas",
     "tooFew": "Escolhe uma data final depois do dia da primeira consulta.",
+    "tooFewTicked": "Deixa pelo menos duas semanas marcadas.",
     "checking": "A ver as semanas…",
     "loading": "A carregar…",
     "summaryLabel": "Resumo da série",
@@ -185,7 +191,9 @@
       "moved_other": "{{count}} consultas passaram para o novo terapeuta."
     },
     "affectsNone": "Nada por realizar a partir desta data.",
-    "absentWeek": "O terapeuta está ausente nesta semana."
+    "absentWeek": "O terapeuta está ausente nesta semana.",
+    "closedWeek": "A clínica está fechada neste dia.",
+    "include": "Incluir {{when}}"
   },
   "chores": {
     "label": "Por tratar",

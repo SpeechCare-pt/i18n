@@ -180,6 +180,7 @@
     "join": "Unir al hogar de {{name}}",
     "joinNone": "Crear un hogar nuevo",
     "absent": "El terapeuta está ausente en ese horario. Reservar de todos modos",
+    "closed": "Ese día la clínica está cerrada. Reservar de todos modos",
     "submit": "Convertir y reservar",
     "saving": "Convirtiendo…",
     "cancel": "Cancelar",

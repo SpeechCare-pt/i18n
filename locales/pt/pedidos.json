@@ -180,6 +180,7 @@
     "join": "Juntar ao agregado de {{name}}",
     "joinNone": "Criar um agregado novo",
     "absent": "O terapeuta está ausente nesse horário. Marcar mesmo assim",
+    "closed": "Nesse dia a clínica está fechada. Marcar mesmo assim",
     "submit": "Converter e marcar",
     "saving": "A converter…",
     "cancel": "Cancelar",
