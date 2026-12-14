@@ -31,7 +31,7 @@
     "chegadas": "Chegadas",
     "equipa": "Equipa",
     "materiais": "Materiais",
-    "pedidos": "Leads",
+    "pedidos": "Avaliações",
     "prazos": "Prazos",
     "automacoes": "Automações"
   },
@@ -61,9 +61,9 @@
   "arrivalsBadge_zero": "Ninguém à espera",
   "arrivalsBadge_one": "{{count}} pessoa à espera",
   "arrivalsBadge_other": "{{count}} pessoas à espera",
-  "pedidosBadge_zero": "Nenhum lead atrasado",
-  "pedidosBadge_one": "{{count}} lead atrasado",
-  "pedidosBadge_other": "{{count}} leads atrasados",
+  "pedidosBadge_zero": "Nenhum pedido de avaliação atrasado",
+  "pedidosBadge_one": "{{count}} pedido de avaliação atrasado",
+  "pedidosBadge_other": "{{count}} pedidos de avaliação atrasados",
   "unit": {
     "label": "Unidade",
     "showing": "A mostrar: {{name}}",

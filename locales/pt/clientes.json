@@ -381,7 +381,7 @@
         },
         "notIncluded": "O que não vai neste ficheiro",
         "notExported": {
-          "enquiries": "Leads antes da inscrição",
+          "enquiries": "Pedidos de avaliação antes da inscrição",
           "accessGrants": "Permissões internas de acesso à ficha",
           "teamNoteNotices": "Avisos internos da equipa",
           "servicePrices": "Preços acordados por serviço",
@@ -603,7 +603,7 @@
           "droppedOut": "desistência",
           "emailLink": "ligação por email",
           "emerging": "a emergir",
-          "enquiry": "lead",
+          "enquiry": "pedido de avaliação",
           "episode": "episódio",
           "evolutionReport": "Relatório de evolução",
           "expired": "expirada",
@@ -889,8 +889,8 @@
       "phone": "mesmo telefone",
       "vat": "mesmo NIF"
     },
-    "openRequest": "Há um lead em aberto desta família",
-    "openRequestLink": "Abrir lead",
+    "openRequest": "Há um pedido de avaliação em aberto desta família",
+    "openRequestLink": "Abrir pedido",
     "openRequestConfirm": "Registar mesmo assim"
   },
   "errors": {

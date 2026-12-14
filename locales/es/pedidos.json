@@ -1,5 +1,5 @@
 {
-  "title": "Solicitudes",
+  "title": "Evaluaciones",
   "loading": "Cargando…",
   "tabs": {
     "queue": "Cola",
@@ -28,8 +28,8 @@
     "open": "Abrir"
   },
   "new": {
-    "open": "Nueva solicitud",
-    "title": "Nueva solicitud",
+    "open": "Nueva solicitud de evaluación",
+    "title": "Nueva solicitud de evaluación",
     "hint": "Solo lo que la familia dice por teléfono. No hay campo de texto libre, a propósito: lo que se dice sobre un niño es información de salud.",
     "close": "Cerrar",
     "location": "Unidad",
@@ -89,7 +89,7 @@
     "notProgressed": "No avanzó"
   },
   "match": {
-    "title": "Ya hay una solicitud o una familia conocida",
+    "title": "Ya hay una solicitud de evaluación o una familia conocida",
     "lead": "Solicitud de {{name}}, {{state}}",
     "sameChild": "parece el mismo niño",
     "sameContact": "mismo contacto",
@@ -101,7 +101,7 @@
     "confirm": "Es realmente otro niño"
   },
   "drawer": {
-    "title": "Solicitud de {{name}}",
+    "title": "Solicitud de evaluación de {{name}}",
     "close": "Cerrar",
     "born": "Año de nacimiento: {{year}}",
     "channel": "Llegó por {{channel}}",
@@ -212,7 +212,7 @@
   },
   "errors": {
     "failed": "No se pudo. Inténtalo de nuevo.",
-    "possibleDuplicate": "Esta familia puede tener ya una solicitud o una ficha.",
+    "possibleDuplicate": "Esta familia puede tener ya una solicitud de evaluación o una ficha.",
     "contactRequired": "Falta un nombre y un móvil o un email.",
     "badPhone": "El móvil no parece válido.",
     "badEmail": "El email no parece válido.",

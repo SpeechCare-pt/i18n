@@ -286,7 +286,7 @@
     "inTime": "Dentro de plazo",
     "inTimeRate": "{{percent}} de los respondidos",
     "neverAnswered": "Sin respuesta",
-    "onlyKept": "Solo cuentan las solicitudes que aún se guardan: las que no avanzaron se borran seis meses después del último contacto.",
+    "onlyKept": "Solo cuentan las solicitudes de evaluación que aún se guardan: las que no avanzaron se borran seis meses después del último contacto.",
     "channels": {
       "phone": "Teléfono",
       "whatsapp": "WhatsApp",
@@ -296,7 +296,7 @@
       "referral": "Derivación",
       "other": "Otro"
     },
-    "assessments": "Evaluaciones reservadas",
+    "assessments": "Sesiones de evaluación reservadas",
     "booked": "Por realizar",
     "held": "Realizadas",
     "cancelled": "Canceladas",
@@ -305,7 +305,7 @@
     "noServices": "Ningún servicio está marcado como evaluación.",
     "noServicesLink": "Marcar servicios de evaluación en el Catálogo",
     "empty": "Sin nuevos contactos en este periodo.",
-    "truncated": "El periodo tiene más solicitudes de las que la página lee, así que las cifras son como mínimo estas."
+    "truncated": "El periodo tiene más solicitudes de evaluación de las que la página lee, así que las cifras son como mínimo estas."
   },
   "resources": {
     "title": "Recursos",

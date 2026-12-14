@@ -381,7 +381,7 @@
         },
         "notIncluded": "Lo que no va en este archivo",
         "notExported": {
-          "enquiries": "Solicitudes de contacto antes de la inscripción",
+          "enquiries": "Solicitudes de evaluación antes de la inscripción",
           "accessGrants": "Permisos internos de acceso a la ficha",
           "teamNoteNotices": "Avisos internos del equipo",
           "servicePrices": "Precios acordados por servicio",
@@ -603,7 +603,7 @@
           "droppedOut": "abandono",
           "emailLink": "enlace por email",
           "emerging": "emergiendo",
-          "enquiry": "solicitud de contacto",
+          "enquiry": "solicitud de evaluación",
           "episode": "episodio",
           "evolutionReport": "Informe de evolución",
           "expired": "expirada",
@@ -889,7 +889,7 @@
       "phone": "mismo teléfono",
       "vat": "mismo NIF"
     },
-    "openRequest": "Hay una solicitud abierta de esta familia",
+    "openRequest": "Hay una solicitud de evaluación abierta de esta familia",
     "openRequestLink": "Abrir solicitud",
     "openRequestConfirm": "Registrar de todos modos"
   },
