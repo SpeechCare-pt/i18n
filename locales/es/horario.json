@@ -91,5 +91,38 @@
     "tooLong": "Una ausencia no puede durar más de un año.",
     "overlaps": "Ya hay una ausencia en este periodo.",
     "cannotDecideOwn": "No puedes aprobar tu propia solicitud."
+  },
+  "personalCalendar": {
+    "title": "Calendario personal",
+    "intro": "SINAIA lee de tu Google Calendar solo cuándo estás ocupado, nunca lo que tienes. Reservar en esas horas muestra un aviso; no lo impide.",
+    "introOther": "SINAIA lee del Google Calendar de esta persona solo cuándo está ocupada, nunca lo que tiene. Reservar en esas horas muestra un aviso; no lo impide.",
+    "step1": "En Google Calendar, comparte tu calendario con esta dirección y elige \"Ver solo disponible/ocupado (ocultar detalles)\":",
+    "step2": "Escribe aquí la dirección de tu calendario (normalmente tu email).",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "connect": "Conectar",
+    "connecting": "Conectando…",
+    "status": {
+      "connected": "Conectado",
+      "broken": "Sin acceso"
+    },
+    "syncedNow": "Sincronizado ahora mismo",
+    "syncedAgo_one": "Última sincronización hace {{count}} min",
+    "syncedAgo_other": "Última sincronización hace {{count}} min",
+    "neverSynced": "Aún sin sincronizar",
+    "syncNow": "Sincronizar ahora",
+    "syncing": "Sincronizando…",
+    "disconnect": "Desconectar",
+    "disconnectConfirm": "¿Desconectar el calendario personal? Las horas ocupadas dejarán de aparecer en la agenda.",
+    "broken": "Google ha dejado de compartir este calendario con SINAIA, así que las horas ocupadas ya no aparecen en la agenda. Vuelve a compartirlo con la dirección de abajo, en \"Ver solo disponible/ocupado\", y pulsa Sincronizar ahora.",
+    "notConfigured": "Google Calendar no está configurado en este entorno.",
+    "readOnly": "Solo la propia persona, la coordinación o la dirección conectan o desconectan este calendario.",
+    "error": {
+      "notShared": "Google no deja que SINAIA vea este calendario. Comprueba que lo has compartido con la dirección de arriba, en \"Ver solo disponible/ocupado\", e inténtalo de nuevo.",
+      "badCalendarId": "Esto no parece una dirección de calendario. Normalmente es un email.",
+      "tooSoon": "Se acaba de sincronizar. Inténtalo de nuevo dentro de un minuto.",
+      "googleUnavailable": "Google no ha respondido. Inténtalo de nuevo en un rato.",
+      "failed": "No ha sido posible. Inténtalo de nuevo."
+    }
   }
 }

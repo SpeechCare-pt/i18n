@@ -126,6 +126,7 @@
     "entryElsewhere": "{{start}}–{{end}}, noutra unidade",
     "outsideHours": "{{name}} não trabalha a esta hora.",
     "otherSite": "{{name}} trabalha noutra unidade a esta hora.",
+    "personalBusy": "O calendário pessoal de {{name}} está ocupado a esta hora. Podes marcar na mesma.",
     "absent": "{{name}} está ausente a esta hora.",
     "absentPending": "{{name}} tem uma ausência por aprovar a esta hora."
   },
@@ -420,6 +421,7 @@
   },
   "absent": "Ausente",
   "absentPending": "Ausência por aprovar",
+  "personalBusy": "Ocupado (calendário pessoal)",
   "unbookedSome": "Há terapeutas sem horário definido, por isso o espaço em branco pode não estar livre.",
   "timeTruncated": "Há demasiados horários para mostrar todos. Alguns terapeutas podem aparecer sem horário.",
   "absences": {
