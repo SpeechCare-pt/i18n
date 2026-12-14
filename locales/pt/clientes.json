@@ -838,6 +838,7 @@
     "birthdate": "Data de nascimento",
     "birthdateHint": "Se não souberes, deixa em branco.",
     "snsNumber": "Número de utente (opcional)",
+    "snsHint": "Pelo menos 9 dígitos.",
     "contact": {
       "title": "Pessoa de contacto",
       "firstName": "Nome próprio",
@@ -889,7 +890,7 @@
     "badPhone": "O telefone não é válido. Em Portugal tem 9 dígitos.",
     "badEmail": "O email não é válido.",
     "badVat": "O NIF não é válido.",
-    "badSns": "O número de utente não é válido.",
+    "badSns": "O número de utente tem de ter pelo menos 9 dígitos.",
     "badBirthdate": "A data de nascimento não é válida.",
     "nameRequired": "Falta o nome.",
     "possibleDuplicate": "Esta pessoa pode já estar registada. Confirma que é outra pessoa.",

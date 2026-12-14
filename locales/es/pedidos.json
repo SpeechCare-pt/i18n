@@ -233,7 +233,7 @@
     "siteNotAllowed": "Esta unidad está fuera de tu ámbito.",
     "nameRequired": "Falta el apellido.",
     "badBirthdate": "La fecha de nacimiento no es válida.",
-    "badSns": "El número de usuario no es válido.",
+    "badSns": "El número de usuario debe tener al menos 9 dígitos.",
     "guardianNotFound": "Ese hogar ya no existe.",
     "responsibleNotClinical": "Ese terapeuta no puede quedarse con el episodio.",
     "technicianAbsent": "El terapeuta está ausente en ese horario.",

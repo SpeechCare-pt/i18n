@@ -233,7 +233,7 @@
     "siteNotAllowed": "Esta unidade está fora do teu âmbito.",
     "nameRequired": "Falta o apelido.",
     "badBirthdate": "A data de nascimento não é válida.",
-    "badSns": "O número de utente não é válido.",
+    "badSns": "O número de utente tem de ter pelo menos 9 dígitos.",
     "guardianNotFound": "Esse agregado já não existe.",
     "responsibleNotClinical": "Esse terapeuta não pode ficar com o episódio.",
     "technicianAbsent": "O terapeuta está ausente nesse horário.",
