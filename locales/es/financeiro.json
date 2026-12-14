@@ -57,6 +57,8 @@
     "sessions_one": "{{count}} sesión",
     "sessions_other": "{{count}} sesiones",
     "since": "desde {{date}}",
+    "partlyPaid_one": "{{count}} pagada en parte en recepción",
+    "partlyPaid_other": "{{count}} pagadas en parte en recepción",
     "notBillable_one": "Quedó fuera {{count}} sesión que no factura (servicio no facturable o sesión ofrecida).",
     "notBillable_other": "Quedaron fuera {{count}} sesiones que no facturan (servicio no facturable o sesión ofrecida).",
     "empty": {
