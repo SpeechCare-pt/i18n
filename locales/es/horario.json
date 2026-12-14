@@ -13,6 +13,11 @@
     "end": "Hasta",
     "services": "Consultas",
     "servicesAll": "Todas las consultas",
+    "kind": "Tipo de bloque",
+    "kindHint": {
+      "evaluation": "Solo admite servicios de evaluación. Una consulta reservada aquí cuenta como fuera de horario.",
+      "sessionless": "No admite sesiones. Reservar aquí cuenta como fuera de horario."
+    },
     "save": "Guardar horario",
     "saveIdle": {
       "noChanges": "Todavía no has cambiado nada en el horario.",
@@ -30,6 +35,13 @@
     "tooManyHourRows": "Este horario tiene demasiados cambios para guardarlos de una vez. Habla con la dirección.",
     "offGrid": "Las horas tienen que ser de 5 en 5 minutos.",
     "failed": "No se pudo guardar. Inténtalo otra vez."
+  },
+  "kind": {
+    "consults": "Consultas",
+    "evaluation": "Evaluaciones",
+    "coordination": "Coordinación",
+    "indirect": "Tiempo indirecto",
+    "break": "Pausa"
   },
   "weekday": {
     "0": "Domingo",
