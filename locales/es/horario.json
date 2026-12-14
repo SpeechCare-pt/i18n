@@ -115,14 +115,16 @@
     "disconnect": "Desconectar",
     "disconnectConfirm": "¿Desconectar el calendario personal? Las horas ocupadas dejarán de aparecer en la agenda.",
     "broken": "Google ha dejado de compartir este calendario con SINAIA, así que las horas ocupadas ya no aparecen en la agenda. Vuelve a compartirlo con la dirección de abajo, en \"Ver solo disponible/ocupado\", y pulsa Sincronizar ahora.",
+    "lastError": "La última sincronización ha fallado, así que las horas ocupadas pueden no estar al día. SINAIA lo vuelve a intentar solo dentro de 15 minutos.",
     "notConfigured": "Google Calendar no está configurado en este entorno.",
     "readOnly": "Solo la propia persona, la coordinación o la dirección conectan o desconectan este calendario.",
     "error": {
       "notShared": "Google no deja que SINAIA vea este calendario. Comprueba que lo has compartido con la dirección de arriba, en \"Ver solo disponible/ocupado\", e inténtalo de nuevo.",
       "badCalendarId": "Esto no parece una dirección de calendario. Normalmente es un email.",
-      "tooSoon": "Se acaba de sincronizar. Inténtalo de nuevo dentro de un minuto.",
+      "tooSoon": "Lo has intentado hace menos de un minuto. Vuelve a intentarlo dentro de un minuto.",
       "googleUnavailable": "Google no ha respondido. Inténtalo de nuevo en un rato.",
-      "failed": "No ha sido posible. Inténtalo de nuevo."
+      "failed": "No ha sido posible. Inténtalo de nuevo.",
+      "alreadyLinked": "Otra persona ya ha vinculado este calendario a SINAIA. Comprueba la dirección."
     }
   }
 }
