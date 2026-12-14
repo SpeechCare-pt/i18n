@@ -616,8 +616,15 @@
     "mark": "Provisional",
     "title": "Provisional hasta {{when}}"
   },
+  "prepay": {
+    "label": "Pago por adelantado",
+    "hint": "Sesión online o sin el responsable que paga presente",
+    "online": "Los servicios online siempre se pagan antes.",
+    "mark": "Adelantado",
+    "title": "Se paga antes de la sesión. Si falta pagar 24 horas antes, se avisa a recepción y a quien paga."
+  },
   "paymentHold": {
     "mark": "Pago pendiente",
-    "title": "Sesión online sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
+    "title": "Sesión que se paga antes, sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
   }
 }

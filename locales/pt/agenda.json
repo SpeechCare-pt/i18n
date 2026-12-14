@@ -616,8 +616,15 @@
     "mark": "Provisória",
     "title": "Provisória até {{when}}"
   },
+  "prepay": {
+    "label": "Pagamento antecipado",
+    "hint": "Sessão online ou sem o responsável que paga presente",
+    "online": "Os serviços online são sempre pagos antes.",
+    "mark": "Antecipado",
+    "title": "Paga antes da sessão. Se faltar pagar 24 horas antes, a receção e quem paga são avisados."
+  },
   "paymentHold": {
     "mark": "Pagamento por receber",
-    "title": "Sessão online sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
+    "title": "Sessão a pagar antes, sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
   }
 }
