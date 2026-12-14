@@ -392,6 +392,11 @@
     "showIt": "Mostrar",
     "emptyBody": "Não há consultas neste local para este dia."
   },
+  "openLink": {
+    "gone": "Esta marcação já não está nesta agenda.",
+    "hidden": "A marcação que abriste está escondida pelo filtro atual.",
+    "voided": "Esta marcação já não vai acontecer ({{status}})."
+  },
   "view": {
     "label": "Vista",
     "day": "Dia",

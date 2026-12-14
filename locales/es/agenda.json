@@ -392,6 +392,11 @@
     "showIt": "Mostrar",
     "emptyBody": "No hay citas en este centro para este día."
   },
+  "openLink": {
+    "gone": "Esta cita ya no está en esta agenda.",
+    "hidden": "La cita que has abierto está oculta por el filtro actual.",
+    "voided": "Esta cita ya no se celebrará ({{status}})."
+  },
   "view": {
     "label": "Vista",
     "day": "Día",
