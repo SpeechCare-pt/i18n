@@ -1118,7 +1118,8 @@
         "fileMissing": "El PDF de este documento no se ha guardado.",
         "fileTooLarge": "Demasiado grande para descargarlo aquí (más de 100 MB)",
         "failed": "No se ha podido descargar. Inténtalo otra vez."
-      }
+      },
+      "related": "asociado a {{labels}}"
     }
   }
 }
