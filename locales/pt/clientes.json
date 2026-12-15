@@ -632,6 +632,7 @@
           "familyInitiative": "iniciativa da família",
           "familyRequest": "pedido da família",
           "firstName": "nome próprio",
+          "fiscalArchive": "documento fiscal antigo",
           "followUp": "acompanhamento",
           "formResponse": "formulário",
           "gender": "género",
@@ -1099,6 +1100,26 @@
   "fiscal": {
     "title": "Documentos fiscais",
     "empty": "Ainda não há documentos fiscais.",
-    "truncated": "Estás a ver as 60 cobranças mais recentes."
+    "truncated": "Estás a ver as 60 cobranças mais recentes.",
+    "archive": {
+      "title": "Histórico de faturação",
+      "empty": "Não há documentos do sistema antigo para esta família.",
+      "columns": {
+        "document": "Documento",
+        "date": "Data",
+        "value": "Valor"
+      },
+      "download": "Descarregar",
+      "downloading": "A preparar…",
+      "noPdf": "PDF indisponível",
+      "more": "Mostrar mais",
+      "errors": {
+        "notFound": "Este documento já não está disponível para ti.",
+        "fileMissing": "O PDF deste documento não foi guardado.",
+        "fileTooLarge": "Demasiado grande para descarregar aqui (mais de 100 MB)",
+        "failed": "Não foi possível descarregar. Tenta outra vez."
+      },
+      "related": "associado a {{labels}}"
+    }
   }
 }

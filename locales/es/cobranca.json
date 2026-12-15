@@ -108,5 +108,17 @@
     "arrears": "Atrasado {{amount}}",
     "thisMonth": "De este mes {{amount}}",
     "institutions": "De instituciones {{amount}}"
+  },
+  "archive": {
+    "title": "Buscar factura",
+    "hint": "número, NIF o nombre",
+    "none": "No se ha encontrado ningún documento para «{{term}}».",
+    "scopeHint": "La búsqueda solo muestra las familias de tu unidad.",
+    "columns": {
+      "document": "Documento",
+      "date": "Fecha",
+      "name": "Nombre",
+      "value": "Importe"
+    }
   }
 }
