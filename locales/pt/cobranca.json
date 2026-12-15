@@ -113,7 +113,7 @@
     "title": "Procurar fatura",
     "hint": "número, NIF ou nome",
     "none": "Nenhum documento encontrado para «{{term}}».",
-    "hiddenForScope": "Alguns resultados não são da tua unidade e não aparecem.",
+    "scopeHint": "A pesquisa só mostra as famílias da tua unidade.",
     "columns": {
       "document": "Documento",
       "date": "Data",
