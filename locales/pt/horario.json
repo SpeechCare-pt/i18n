@@ -13,6 +13,11 @@
     "end": "Às",
     "services": "Consultas",
     "servicesAll": "Todas as consultas",
+    "kind": "Tipo de bloco",
+    "kindHint": {
+      "evaluation": "Só recebe serviços de avaliação. Uma consulta marcada aqui conta como fora de horário.",
+      "sessionless": "Não recebe sessões. Marcar aqui conta como fora de horário."
+    },
     "save": "Guardar horário",
     "saveIdle": {
       "noChanges": "Ainda não mudaste nada no horário.",
@@ -30,6 +35,13 @@
     "tooManyHourRows": "Este horário tem demasiadas alterações para guardar de uma vez. Fala com a direção.",
     "offGrid": "As horas têm de ser de 5 em 5 minutos.",
     "failed": "Não foi possível guardar. Tenta outra vez."
+  },
+  "kind": {
+    "consults": "Consultas",
+    "evaluation": "Avaliações",
+    "coordination": "Coordenação",
+    "indirect": "Tempo indireto",
+    "break": "Pausa"
   },
   "weekday": {
     "0": "Domingo",
@@ -79,5 +91,40 @@
     "tooLong": "Uma ausência não pode ter mais de um ano.",
     "overlaps": "Já há uma ausência neste período.",
     "cannotDecideOwn": "Não podes aprovar o teu próprio pedido."
+  },
+  "personalCalendar": {
+    "title": "Calendário pessoal",
+    "intro": "O SINAIA lê do teu Google Calendar só quando estás ocupado, nunca o que lá tens. Marcar nessas horas mostra um aviso; não impede.",
+    "introOther": "O SINAIA lê do Google Calendar desta pessoa só quando está ocupada, nunca o que lá tem. Marcar nessas horas mostra um aviso; não impede.",
+    "step1": "No Google Calendar, partilha o teu calendário com este endereço e escolhe \"Ver apenas livre/ocupado (ocultar detalhes)\":",
+    "step2": "Escreve aqui o endereço do teu calendário (normalmente o teu email).",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "connect": "Ligar",
+    "connecting": "A ligar…",
+    "status": {
+      "connected": "Ligado",
+      "broken": "Sem acesso"
+    },
+    "syncedNow": "Sincronizado agora mesmo",
+    "syncedAgo_one": "Última sincronização há {{count}} min",
+    "syncedAgo_other": "Última sincronização há {{count}} min",
+    "neverSynced": "Ainda não sincronizado",
+    "syncNow": "Sincronizar agora",
+    "syncing": "A sincronizar…",
+    "disconnect": "Desligar",
+    "disconnectConfirm": "Desligar o calendário pessoal? As horas ocupadas deixam de aparecer na agenda.",
+    "broken": "O Google deixou de partilhar este calendário com o SINAIA, por isso as horas ocupadas já não aparecem na agenda. Volta a partilhá-lo com o endereço abaixo, em \"Ver apenas livre/ocupado\", e carrega em Sincronizar agora.",
+    "lastError": "A última sincronização falhou, por isso as horas ocupadas podem estar desatualizadas. O SINAIA tenta outra vez sozinho daqui a 15 minutos.",
+    "notConfigured": "O Google Calendar não está configurado neste ambiente.",
+    "readOnly": "Só a própria pessoa, a coordenação ou a direção ligam ou desligam este calendário.",
+    "error": {
+      "notShared": "O Google não deixa o SINAIA ver este calendário. Confirma que o partilhaste com o endereço acima, em \"Ver apenas livre/ocupado\", e tenta outra vez.",
+      "badCalendarId": "Isto não parece um endereço de calendário. Normalmente é um email.",
+      "tooSoon": "Tentaste há menos de um minuto. Tenta outra vez daqui a um minuto.",
+      "googleUnavailable": "O Google não respondeu. Tenta outra vez daqui a pouco.",
+      "failed": "Não foi possível. Tenta outra vez.",
+      "alreadyLinked": "Outra pessoa já ligou este calendário ao SINAIA. Confirma o endereço."
+    }
   }
 }

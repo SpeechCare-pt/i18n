@@ -44,8 +44,6 @@
     "specialty": "Especialidade",
     "noSpecialty": "Sem especialidade",
     "specialtyHint": "É por aqui que o consentimento decide quem pode ler.",
-    "restricted": "Marcar como restrito",
-    "restrictedHint": "Só quem tiver autorização explícita consegue ler.",
     "submit": "Guardar no registo",
     "saving": "A guardar…",
     "saved": "Consulta guardada no registo.",
@@ -58,6 +56,15 @@
     "counter": "{{count}} de {{limit}} caracteres",
     "unknownSession": "Essa sessão não existe ou não é deste paciente. Volta à agenda e tenta de novo."
   },
+  "sensitivity": {
+    "legend": "Quem pode ler",
+    "normal": "Normal",
+    "normalHint": "Quem acompanha o paciente, conforme o consentimento da família.",
+    "restricted": "Restrito",
+    "restrictedHint": "Só quem tiver autorização explícita consegue ler.",
+    "private": "Privado (só eu)",
+    "privateHint": "Só tu consegues ler. Nenhuma autorização o abre, nem a da direção. Entra na cópia do processo que a família pode pedir."
+  },
   "history": {
     "title": "Consultas anteriores",
     "previous": "Consulta anterior",
@@ -69,6 +76,7 @@
     "writtenLater": "escrito a {{date}}",
     "noSession": "Sem sessão associada",
     "restricted": "Restrito",
+    "private": "Privado",
     "by": "por {{name}}",
     "kind": {
       "note": "Nota",

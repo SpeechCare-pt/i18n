@@ -59,6 +59,7 @@
   },
   "errors": {
     "needsOneSource": "Escolhe um ficheiro ou escreve uma ligação, só um dos dois.",
+    "fileRequired": "Escolhe o ficheiro a enviar.",
     "badFileType": "Só se aceitam PDF, PNG, JPEG e WebP.",
     "fileTooLarge": "O ficheiro passa os 15 MB.",
     "fileMissing": "O envio não chegou ao fim. Tenta outra vez.",
@@ -70,6 +71,7 @@
     "cannotRetire": "Só quem o criou ou a coordenação pode remover este material.",
     "uploadFailed": "O envio do ficheiro falhou. Tenta outra vez.",
     "failed": "Não foi possível guardar. Tenta outra vez.",
+    "clinicalOnly": "Só a equipa clínica pode adicionar materiais.",
     "uploadNotRegistered": "O ficheiro não ficou registado. Escolhe-o outra vez.",
     "storageInUse": "Esse ficheiro já está em uso.",
     "uploadTooOld": "O envio demorou demasiado. Escolhe o ficheiro outra vez.",

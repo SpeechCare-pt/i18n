@@ -239,6 +239,7 @@
     "arrangement": {
       "label": "Modalidade de pagamento",
       "pack": "Pack (mês pago adiantado)",
+      "packFortnightly": "Pack quinzenal (mês pago adiantado)",
       "perSession": "À consulta (pago sessão a sessão)",
       "unset": "Por definir. Até lá, cobra à consulta.",
       "hint": "O pack paga o mês inteiro adiantado, até ao dia 8. Passado esse dia, o mês passa a preço de consulta avulsa.",
@@ -258,6 +259,22 @@
       "unset": "Por definir",
       "saved": "Periodicidade atualizada.",
       "failed": "Não foi possível guardar. Tenta outra vez."
+    },
+    "sessions": {
+      "title": "Consultas",
+      "upcoming": "Próximas",
+      "recent": "Recentes",
+      "noneUpcoming": "Nenhuma consulta marcada.",
+      "noneRecent": "Ainda não houve consultas.",
+      "with": "com {{name}}",
+      "paid": "Paga",
+      "unpaid": "Por pagar",
+      "unpaidStarted": "Falta cobrar"
+    },
+    "unpaid": {
+      "title": "Consultas por cobrar",
+      "none": "Nenhuma consulta por cobrar.",
+      "row": "{{date}} às {{time}}, com {{name}}"
     },
     "requestedSubject": "Especialidade pedida",
     "accessRequest": {
@@ -381,7 +398,7 @@
         },
         "notIncluded": "O que não vai neste ficheiro",
         "notExported": {
-          "enquiries": "Leads antes da inscrição",
+          "enquiries": "Pedidos de avaliação antes da inscrição",
           "accessGrants": "Permissões internas de acesso à ficha",
           "teamNoteNotices": "Avisos internos da equipa",
           "servicePrices": "Preços acordados por serviço",
@@ -603,7 +620,7 @@
           "droppedOut": "desistência",
           "emailLink": "ligação por email",
           "emerging": "a emergir",
-          "enquiry": "lead",
+          "enquiry": "pedido de avaliação",
           "episode": "episódio",
           "evolutionReport": "Relatório de evolução",
           "expired": "expirada",
@@ -832,12 +849,21 @@
   "register": {
     "open": "Nova ficha",
     "title": "Nova ficha",
-    "hint": "Só é preciso um nome, alguém para contactar e a especialidade pedida.",
+    "hint": "É preciso um nome, alguém para contactar, a especialidade pedida e o NIF e a morada de quem paga.",
     "firstName": "Nome próprio",
     "lastName": "Apelido",
     "birthdate": "Data de nascimento",
     "birthdateHint": "Se não souberes, deixa em branco.",
     "snsNumber": "Número de utente (opcional)",
+    "snsHint": "Pelo menos 9 dígitos.",
+    "billing": {
+      "title": "Faturação",
+      "hint": "O NIF e a morada de quem paga, como vão na fatura.",
+      "vatNumber": "NIF",
+      "street": "Morada",
+      "postcode": "Código postal",
+      "city": "Localidade"
+    },
     "contact": {
       "title": "Pessoa de contacto",
       "firstName": "Nome próprio",
@@ -880,8 +906,8 @@
       "phone": "mesmo telefone",
       "vat": "mesmo NIF"
     },
-    "openRequest": "Há um lead em aberto desta família",
-    "openRequestLink": "Abrir lead",
+    "openRequest": "Há um pedido de avaliação em aberto desta família",
+    "openRequestLink": "Abrir pedido",
     "openRequestConfirm": "Registar mesmo assim"
   },
   "errors": {
@@ -889,7 +915,9 @@
     "badPhone": "O telefone não é válido. Em Portugal tem 9 dígitos.",
     "badEmail": "O email não é válido.",
     "badVat": "O NIF não é válido.",
-    "badSns": "O número de utente não é válido.",
+    "vatRequired": "Falta o NIF de quem paga.",
+    "addressRequired": "Falta a morada de faturação: morada, código postal e localidade.",
+    "badSns": "O número de utente tem de ter pelo menos 9 dígitos.",
     "badBirthdate": "A data de nascimento não é válida.",
     "nameRequired": "Falta o nome.",
     "possibleDuplicate": "Esta pessoa pode já estar registada. Confirma que é outra pessoa.",
@@ -981,6 +1009,7 @@
       "insuranceName": "o seguro",
       "insuranceNumber": "o número do seguro",
       "vatNumber": "o NIF",
+      "billingAddress": "a morada de faturação",
       "memberPhone": "o telefone de um membro do agregado",
       "memberEmail": "o email de um membro do agregado",
       "memberFirstName": "o nome próprio de um membro do agregado",

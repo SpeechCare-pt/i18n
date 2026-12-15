@@ -34,6 +34,7 @@
     "for": "para {{name}}",
     "closedTills": "Cajas cerradas",
     "difference": "Diferencia: {{note}}",
+    "unpaidNote": "Quedó por cobrar: {{note}}",
     "showTill": "Ver la caja",
     "hideTill": "Cerrar"
   },
@@ -51,6 +52,7 @@
     "out": "Salida",
     "method": "Método",
     "amount": "Importe",
+    "amountRequired": "Escribe el importe, por ejemplo 12,50.",
     "patient": "Paciente",
     "patientPlaceholder": "Buscar por nombre",
     "clearPatient": "Cambiar",
@@ -81,6 +83,7 @@
     "title": "Cerrar caja",
     "hint": "Cuenta lo que hay en el cajón, método a método.",
     "counted": "Contado",
+    "countRequired": "Escribe lo que has contado, aunque sea 0.",
     "variance": "Justificación de la diferencia",
     "variancePlaceholder": "Qué explica la diferencia",
     "submit": "Cerrar",
@@ -89,7 +92,31 @@
     "tillClosed": "Esta caja ya está cerrada.",
     "failed": "No se pudo cerrar. Inténtalo otra vez.",
     "countedTwice": "Cada método se cuenta una vez.",
-    "tooManyMovements": "Esta caja tiene más movimientos de los que un cierre puede contar. Divide el turno."
+    "tooManyMovements": "Esta caja tiene más movimientos de los que un cierre puede contar. Divide el turno.",
+    "unpaid": {
+      "title": "Citas de hoy por cobrar",
+      "hint": "Cóbralas antes de cerrar, o escribe por qué quedan por cobrar.",
+      "row": "{{time}}, {{name}}, con {{therapist}}",
+      "reason": "Por qué quedan por cobrar",
+      "reasonPlaceholder": "Por ejemplo, la familia paga en la próxima cita",
+      "required": "Hay citas de hoy por cobrar. Escribe por qué quedan por cobrar antes de cerrar.",
+      "truncated": "El día tiene más citas de las que se pueden comprobar. Escribe una nota antes de cerrar."
+    }
+  },
+  "charge": {
+    "action": "Cobrar",
+    "title": "Cobrar la cita del {{date}} a las {{time}}",
+    "amount": "Importe",
+    "method": "Método",
+    "till": "Caja",
+    "submit": "Cobrar",
+    "cancel": "Cancelar",
+    "noPrice": "Esta cita no tiene precio definido. Escribe el importe.",
+    "noTill": "No hay ninguna caja abierta en esta unidad, así que no se puede cobrar aquí.",
+    "openTill": "Abrir la caja",
+    "invalid": "Escribe un importe mayor que cero.",
+    "tillClosed": "Esa caja se ha cerrado mientras tanto. Elige otra o abre una nueva.",
+    "failed": "No se pudo cobrar. Inténtalo otra vez."
   },
   "deposit": {
     "title": "Depósitos en el banco",
@@ -98,6 +125,7 @@
     "empty": "Todavía no hay depósitos en esta unidad.",
     "new": "Registrar depósito",
     "undeposited": "Cajas por depositar",
+    "tillsRequired": "Elige al menos una caja.",
     "noneUndeposited": "Todas las cajas cerradas ya se han depositado.",
     "tillOption": "{{closedAt}}, {{cash}} en efectivo",
     "date": "Fecha del depósito",

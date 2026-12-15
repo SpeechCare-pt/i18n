@@ -13,6 +13,8 @@
   "unpaid": {
     "mark": "Por pagar",
     "title": "Sessão marcada e ainda sem pagamento.",
+    "markStarted": "Falta cobrar",
+    "titleStarted": "A sessão já começou e ainda não foi paga.",
     "truncated": "O dia tem mais consultas do que dá para conferir. As marcas «Por pagar» não aparecem."
   },
   "remote": "Online",
@@ -67,6 +69,7 @@
     "price": {
       "nonBillable": "Não fatura",
       "unset": "Sem preço definido",
+      "packNoPrice": "Pack sem preço acordado para este serviço.",
       "origin": {
         "institution": "Acordo com instituição",
         "location": "Preço da unidade",
@@ -92,6 +95,7 @@
     "tooManyOccurrences": "Uma série não pode ter mais de 52 consultas. Escolhe uma data final mais próxima.",
     "absent": "{{name}} está ausente a esta hora.",
     "absentConfirm": "Marcar mesmo assim",
+    "closureConfirm": "Marcar mesmo assim, com a clínica fechada",
     "estimate": {
       "title": "Estimativa",
       "hint": "O preço de cada consulta, com os acordos que já se aplicam a este paciente.",
@@ -122,6 +126,7 @@
     "entryElsewhere": "{{start}}–{{end}}, noutra unidade",
     "outsideHours": "{{name}} não trabalha a esta hora.",
     "otherSite": "{{name}} trabalha noutra unidade a esta hora.",
+    "personalBusy": "O calendário pessoal de {{name}} está ocupado a esta hora. Podes marcar na mesma.",
     "absent": "{{name}} está ausente a esta hora.",
     "absentPending": "{{name}} tem uma ausência por aprovar a esta hora."
   },
@@ -150,7 +155,12 @@
     "weekly": "Todas as semanas",
     "fortnightly": "De duas em duas semanas",
     "until": "Até",
+    "endsBy": "Termina",
+    "endsOnDate": "Numa data",
+    "endsAfterCount": "Ao fim de um número de consultas",
+    "count": "Número de consultas",
     "tooFew": "Escolhe uma data final depois do dia da primeira consulta.",
+    "tooFewTicked": "Deixa pelo menos duas semanas marcadas.",
     "checking": "A ver as semanas…",
     "loading": "A carregar…",
     "summaryLabel": "Resumo da série",
@@ -185,7 +195,9 @@
       "moved_other": "{{count}} consultas passaram para o novo terapeuta."
     },
     "affectsNone": "Nada por realizar a partir desta data.",
-    "absentWeek": "O terapeuta está ausente nesta semana."
+    "absentWeek": "O terapeuta está ausente nesta semana.",
+    "closedWeek": "A clínica está fechada neste dia.",
+    "include": "Incluir {{when}}"
   },
   "chores": {
     "label": "Por tratar",
@@ -375,7 +387,16 @@
     "site": "Filtrar por local",
     "allSites": "Todos os locais",
     "clear": "Limpar filtros",
+    "hidden_one": "{{count}} sessão escondida pelo filtro.",
+    "hidden_other": "{{count}} sessões escondidas pelo filtro.",
+    "bookedHidden": "Marcação feita, mas o filtro atual não a mostra.",
+    "showIt": "Mostrar",
     "emptyBody": "Não há consultas neste local para este dia."
+  },
+  "openLink": {
+    "gone": "Esta marcação já não está nesta agenda.",
+    "hidden": "A marcação que abriste está escondida pelo filtro atual.",
+    "voided": "Esta marcação já não vai acontecer ({{status}})."
   },
   "view": {
     "label": "Vista",
@@ -400,6 +421,7 @@
   },
   "absent": "Ausente",
   "absentPending": "Ausência por aprovar",
+  "personalBusy": "Ocupado (calendário pessoal)",
   "unbookedSome": "Há terapeutas sem horário definido, por isso o espaço em branco pode não estar livre.",
   "timeTruncated": "Há demasiados horários para mostrar todos. Alguns terapeutas podem aparecer sem horário.",
   "absences": {
@@ -603,8 +625,15 @@
     "mark": "Provisória",
     "title": "Provisória até {{when}}"
   },
+  "prepay": {
+    "label": "Pagamento antecipado",
+    "hint": "Sessão online ou sem o responsável que paga presente",
+    "online": "Os serviços online são sempre pagos antes.",
+    "mark": "Antecipado",
+    "title": "Paga antes da sessão. Se faltar pagar 24 horas antes, a receção e quem paga são avisados."
+  },
   "paymentHold": {
     "mark": "Pagamento por receber",
-    "title": "Sessão online sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
+    "title": "Sessão a pagar antes, sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
   }
 }

@@ -57,6 +57,8 @@
     "sessions_one": "{{count}} sessão",
     "sessions_other": "{{count}} sessões",
     "since": "desde {{date}}",
+    "partlyPaid_one": "{{count}} paga em parte na receção",
+    "partlyPaid_other": "{{count}} pagas em parte na receção",
     "notBillable_one": "Ficou de fora {{count}} sessão que não fatura (serviço não faturável ou sessão oferecida).",
     "notBillable_other": "Ficaram de fora {{count}} sessões que não faturam (serviço não faturável ou sessão oferecida).",
     "empty": {
@@ -133,6 +135,7 @@
     },
     "arrangement": {
       "pack": "Pack",
+      "packFortnightly": "Pack quinzenal",
       "perSession": "À consulta"
     },
     "lapsed": "Pack fora de prazo, ao preço de consulta avulsa",

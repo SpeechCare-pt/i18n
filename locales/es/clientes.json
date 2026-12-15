@@ -239,6 +239,7 @@
     "arrangement": {
       "label": "Modalidad de pago",
       "pack": "Pack (mes pagado por adelantado)",
+      "packFortnightly": "Pack quincenal (mes pagado por adelantado)",
       "perSession": "Por consulta (se paga sesión a sesión)",
       "unset": "Sin definir. Hasta entonces, se cobra por consulta.",
       "hint": "El pack paga el mes entero por adelantado, hasta el día 8. Pasado ese día, el mes pasa a precio de consulta suelta.",
@@ -258,6 +259,22 @@
       "unset": "Sin definir",
       "saved": "Periodicidad actualizada.",
       "failed": "No se ha podido guardar. Inténtalo de nuevo."
+    },
+    "sessions": {
+      "title": "Citas",
+      "upcoming": "Próximas",
+      "recent": "Recientes",
+      "noneUpcoming": "Ninguna cita reservada.",
+      "noneRecent": "Todavía no ha habido citas.",
+      "with": "con {{name}}",
+      "paid": "Pagada",
+      "unpaid": "Por pagar",
+      "unpaidStarted": "Falta cobrar"
+    },
+    "unpaid": {
+      "title": "Citas por cobrar",
+      "none": "Ninguna cita por cobrar.",
+      "row": "{{date}} a las {{time}}, con {{name}}"
     },
     "requestedSubject": "Especialidad solicitada",
     "accessRequest": {
@@ -381,7 +398,7 @@
         },
         "notIncluded": "Lo que no va en este archivo",
         "notExported": {
-          "enquiries": "Solicitudes de contacto antes de la inscripción",
+          "enquiries": "Solicitudes de evaluación antes de la inscripción",
           "accessGrants": "Permisos internos de acceso a la ficha",
           "teamNoteNotices": "Avisos internos del equipo",
           "servicePrices": "Precios acordados por servicio",
@@ -603,7 +620,7 @@
           "droppedOut": "abandono",
           "emailLink": "enlace por email",
           "emerging": "emergiendo",
-          "enquiry": "solicitud de contacto",
+          "enquiry": "solicitud de evaluación",
           "episode": "episodio",
           "evolutionReport": "Informe de evolución",
           "expired": "expirada",
@@ -832,12 +849,21 @@
   "register": {
     "open": "Nueva ficha",
     "title": "Nueva ficha",
-    "hint": "Solo hace falta un nombre, alguien a quien contactar y la especialidad solicitada.",
+    "hint": "Hace falta un nombre, alguien a quien contactar, la especialidad solicitada y el NIF y la dirección de quien paga.",
     "firstName": "Nombre",
     "lastName": "Apellidos",
     "birthdate": "Fecha de nacimiento",
     "birthdateHint": "Si no la sabes, déjala en blanco.",
     "snsNumber": "Número de usuario (opcional)",
+    "snsHint": "Al menos 9 dígitos.",
+    "billing": {
+      "title": "Facturación",
+      "hint": "El NIF y la dirección de quien paga, tal como van en la factura.",
+      "vatNumber": "NIF",
+      "street": "Dirección",
+      "postcode": "Código postal",
+      "city": "Localidad"
+    },
     "contact": {
       "title": "Persona de contacto",
       "firstName": "Nombre",
@@ -880,7 +906,7 @@
       "phone": "mismo teléfono",
       "vat": "mismo NIF"
     },
-    "openRequest": "Hay una solicitud abierta de esta familia",
+    "openRequest": "Hay una solicitud de evaluación abierta de esta familia",
     "openRequestLink": "Abrir solicitud",
     "openRequestConfirm": "Registrar de todos modos"
   },
@@ -889,7 +915,9 @@
     "badPhone": "El teléfono no es válido. En Portugal tiene 9 dígitos.",
     "badEmail": "El email no es válido.",
     "badVat": "El NIF no es válido.",
-    "badSns": "El número de usuario no es válido.",
+    "vatRequired": "Falta el NIF de quien paga.",
+    "addressRequired": "Falta la dirección de facturación: dirección, código postal y localidad.",
+    "badSns": "El número de usuario debe tener al menos 9 dígitos.",
     "badBirthdate": "La fecha de nacimiento no es válida.",
     "nameRequired": "Falta el nombre.",
     "possibleDuplicate": "Esta persona puede estar ya registrada. Confirma que es otra persona.",
@@ -981,6 +1009,7 @@
       "insuranceName": "el seguro",
       "insuranceNumber": "el número del seguro",
       "vatNumber": "el NIF",
+      "billingAddress": "la dirección de facturación",
       "memberPhone": "el teléfono de un miembro del hogar",
       "memberEmail": "el email de un miembro del hogar",
       "memberFirstName": "el nombre de un miembro del hogar",

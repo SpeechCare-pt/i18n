@@ -59,6 +59,7 @@
   },
   "errors": {
     "needsOneSource": "Elige un archivo o escribe un enlace, solo uno de los dos.",
+    "fileRequired": "Elige el archivo que quieres subir.",
     "badFileType": "Solo se aceptan PDF, PNG, JPEG y WebP.",
     "fileTooLarge": "El archivo supera los 15 MB.",
     "fileMissing": "La subida no terminó. Inténtalo de nuevo.",
@@ -70,6 +71,7 @@
     "cannotRetire": "Solo quien lo creó o la coordinación puede quitar este material.",
     "uploadFailed": "Falló la subida del archivo. Inténtalo de nuevo.",
     "failed": "No se pudo guardar. Inténtalo de nuevo.",
+    "clinicalOnly": "Solo el equipo clínico puede añadir materiales.",
     "uploadNotRegistered": "El archivo no quedó registrado. Elígelo otra vez.",
     "storageInUse": "Ese archivo ya está en uso.",
     "uploadTooOld": "El envío tardó demasiado. Elige el archivo otra vez.",

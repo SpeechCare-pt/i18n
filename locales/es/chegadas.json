@@ -32,6 +32,8 @@
     "longWait": "Espera larga",
     "unpaid": "Por pagar",
     "unpaidTitle": "Sesión reservada y todavía sin pago.",
+    "unpaidStarted": "Falta cobrar",
+    "unpaidStartedTitle": "La sesión ya ha empezado y todavía no se ha pagado.",
     "room": "Sala",
     "noRoom": "Sin sala"
   },
@@ -41,6 +43,7 @@
     "callIn": "Marcar atendido",
     "checkIn": "Hacer check-in",
     "reopen": "Reabrir",
+    "charge": "Cobrar",
     "skipRoom": "Sin sala"
   },
   "summary": {

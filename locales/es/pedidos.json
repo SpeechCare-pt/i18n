@@ -1,5 +1,5 @@
 {
-  "title": "Solicitudes",
+  "title": "Evaluaciones",
   "loading": "Cargando…",
   "tabs": {
     "queue": "Cola",
@@ -28,8 +28,8 @@
     "open": "Abrir"
   },
   "new": {
-    "open": "Nueva solicitud",
-    "title": "Nueva solicitud",
+    "open": "Nueva solicitud de evaluación",
+    "title": "Nueva solicitud de evaluación",
     "hint": "Solo lo que la familia dice por teléfono. No hay campo de texto libre, a propósito: lo que se dice sobre un niño es información de salud.",
     "close": "Cerrar",
     "location": "Unidad",
@@ -89,7 +89,7 @@
     "notProgressed": "No avanzó"
   },
   "match": {
-    "title": "Ya hay una solicitud o una familia conocida",
+    "title": "Ya hay una solicitud de evaluación o una familia conocida",
     "lead": "Solicitud de {{name}}, {{state}}",
     "sameChild": "parece el mismo niño",
     "sameContact": "mismo contacto",
@@ -101,7 +101,7 @@
     "confirm": "Es realmente otro niño"
   },
   "drawer": {
-    "title": "Solicitud de {{name}}",
+    "title": "Solicitud de evaluación de {{name}}",
     "close": "Cerrar",
     "born": "Año de nacimiento: {{year}}",
     "channel": "Llegó por {{channel}}",
@@ -180,6 +180,7 @@
     "join": "Unir al hogar de {{name}}",
     "joinNone": "Crear un hogar nuevo",
     "absent": "El terapeuta está ausente en ese horario. Reservar de todos modos",
+    "closed": "Ese día la clínica está cerrada. Reservar de todos modos",
     "submit": "Convertir y reservar",
     "saving": "Convirtiendo…",
     "cancel": "Cancelar",
@@ -212,7 +213,7 @@
   },
   "errors": {
     "failed": "No se pudo. Inténtalo de nuevo.",
-    "possibleDuplicate": "Esta familia puede tener ya una solicitud o una ficha.",
+    "possibleDuplicate": "Esta familia puede tener ya una solicitud de evaluación o una ficha.",
     "contactRequired": "Falta un nombre y un móvil o un email.",
     "badPhone": "El móvil no parece válido.",
     "badEmail": "El email no parece válido.",
@@ -233,7 +234,10 @@
     "siteNotAllowed": "Esta unidad está fuera de tu ámbito.",
     "nameRequired": "Falta el apellido.",
     "badBirthdate": "La fecha de nacimiento no es válida.",
-    "badSns": "El número de usuario no es válido.",
+    "badSns": "El número de usuario debe tener al menos 9 dígitos.",
+    "vatRequired": "Falta el NIF de quien paga.",
+    "badVat": "El NIF no es válido.",
+    "addressRequired": "Falta la dirección de facturación: dirección, código postal y localidad.",
     "guardianNotFound": "Ese hogar ya no existe.",
     "responsibleNotClinical": "Ese terapeuta no puede quedarse con el episodio.",
     "technicianAbsent": "El terapeuta está ausente en ese horario.",
