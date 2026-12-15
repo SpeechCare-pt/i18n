@@ -108,5 +108,17 @@
     "arrears": "Em atraso {{amount}}",
     "thisMonth": "Deste mês {{amount}}",
     "institutions": "A instituições {{amount}}"
+  },
+  "archive": {
+    "title": "Procurar fatura",
+    "hint": "número, NIF ou nome",
+    "none": "Nenhum documento encontrado para «{{term}}».",
+    "hiddenForScope": "Alguns resultados não são da tua unidade e não aparecem.",
+    "columns": {
+      "document": "Documento",
+      "date": "Data",
+      "name": "Nome",
+      "value": "Valor"
+    }
   }
 }
