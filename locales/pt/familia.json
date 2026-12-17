@@ -547,7 +547,7 @@
       "imageUse": "Autorização para gravar as sessões"
     },
     "sessionA11y": "Sessão de {{child}} às {{time}}, {{day}}",
-    "sessionA11yHint": "Abre os detalhes da sessão."
+    "sessionA11yHint": "Abra os detalhes da sessão."
   },
   "bloqueio": {
     "body": "A app está bloqueada.",
