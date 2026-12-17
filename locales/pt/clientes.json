@@ -269,12 +269,14 @@
       "with": "com {{name}}",
       "paid": "Paga",
       "unpaid": "Por pagar",
-      "unpaidStarted": "Falta cobrar"
+      "unpaidStarted": "Falta cobrar",
+      "partial": "Parcialmente paga"
     },
     "unpaid": {
       "title": "Consultas por cobrar",
       "none": "Nenhuma consulta por cobrar.",
-      "row": "{{date}} às {{time}}, com {{name}}"
+      "row": "{{date}} às {{time}}, com {{name}}",
+      "owed": "Falta {{amount}}"
     },
     "requestedSubject": "Especialidade pedida",
     "accessRequest": {
@@ -804,6 +806,8 @@
     "arrears_other": "{{count}} cobranças de meses anteriores, {{amount}}",
     "arrearsNoTotal_one": "{{count}} cobrança de um mês anterior",
     "arrearsNoTotal_other": "{{count}} cobranças de meses anteriores",
+    "deskOwed_one": "{{count}} consulta paga em parte: falta {{amount}}",
+    "deskOwed_other": "{{count}} consultas pagas em parte: falta {{amount}}",
     "since": "a mais antiga desde {{on}}",
     "issued": "levantada a {{on}}",
     "noTotal": "As cobranças estão em moedas diferentes, por isso não há um total.",

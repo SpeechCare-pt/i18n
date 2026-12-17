@@ -34,6 +34,8 @@
     "unpaidTitle": "Sesión reservada y todavía sin pago.",
     "unpaidStarted": "Falta cobrar",
     "unpaidStartedTitle": "La sesión ya ha empezado y todavía no se ha pagado.",
+    "partial": "Pagada en parte",
+    "partialTitle": "Falta {{amount}}",
     "room": "Sala",
     "noRoom": "Sin sala"
   },
