@@ -55,7 +55,7 @@
   "history": {
     "noVat": "Sin NIF no se pueden encontrar las facturas de esta institución.",
     "empty": "No hay facturas con este NIF.",
-    "orgWideOnly": "Las facturas de las instituciones solo las ve quien tiene acceso a todos los centros."
+    "orgWideOnly": "Las facturas de las instituciones solo las ve quien tiene acceso a todas las unidades."
   },
   "consolidation": {
     "title": "Consolidación",
