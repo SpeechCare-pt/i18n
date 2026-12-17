@@ -26,7 +26,8 @@
     "contractTerm": "Vigencia del contrato",
     "contractStartsAt": "Inicio",
     "contractEndsAt": "Fin",
-    "locations": "Unidades"
+    "locations": "Unidades",
+    "vat": "NIF"
   },
   "hints": {
     "contractRef": "Lo que citas cuando hablas del acuerdo. Los precios no viven aquí.",
@@ -48,6 +49,16 @@
   "needsName": "La institución necesita un nombre.",
   "termInverted": "El contrato no puede acabar antes de empezar.",
   "readOnly": "Solo la coordinación y la dirección cambian las instituciones.",
+  "badVat": "El NIF no es válido.",
+  "vatTaken": "Otra institución ya tiene este NIF.",
+  "invoices": "Facturas",
+  "invoicesTitle": "Facturas · {{name}}",
+  "history": {
+    "noVat": "Sin NIF no se pueden encontrar las facturas de esta institución.",
+    "empty": "No hay facturas con este NIF.",
+    "orgWideOnly": "Las facturas de las instituciones solo las ve quien tiene acceso a todas las unidades.",
+    "addVat": "Añadir NIF"
+  },
   "consolidation": {
     "title": "Consolidación",
     "hint": "Lo que cada institución aportó en el mes: cuántos niños, cuántas sesiones y cuánto se le cobró.",
