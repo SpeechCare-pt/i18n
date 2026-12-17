@@ -15,6 +15,8 @@
     "title": "Sessão marcada e ainda sem pagamento.",
     "markStarted": "Falta cobrar",
     "titleStarted": "A sessão já começou e ainda não foi paga.",
+    "markPartial": "Parcialmente paga",
+    "titlePartial": "Falta {{amount}}",
     "truncated": "O dia tem mais consultas do que dá para conferir. As marcas «Por pagar» não aparecem."
   },
   "remote": "Online",
