@@ -321,5 +321,26 @@
     "byDirection": "La dirección se ocupa de este documento en Moloni.",
     "awaitingReceipt": "Realizada, por pagar",
     "awaitingReceiptNote": "El recibo sale cuando la familia pague."
+  },
+  "pending": {
+    "title": "Pagos pendientes",
+    "site": "Unidad",
+    "allSites": "Todas las unidades",
+    "columns": {
+      "patient": "Paciente",
+      "session": "Cita",
+      "reason": "Motivo",
+      "by": "Registrado por",
+      "status": "Estado"
+    },
+    "when": "{{date}}, {{time}}",
+    "byOn": "{{name}}, {{date}}",
+    "stillUnpaid": "Por pagar",
+    "paidSince": "Pagada después",
+    "empty": {
+      "title": "Nada pendiente.",
+      "body": "Ninguna caja se cerró con citas por pagar."
+    },
+    "loadMore": "Ver más"
   }
 }

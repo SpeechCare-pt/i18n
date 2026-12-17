@@ -291,7 +291,8 @@
       "clinicInitiative": "Iniciativa da clínica",
       "bookingError": "Erro de marcação",
       "externalConditions": "Condições externas",
-      "provisionalExpired": "Provisória expirada"
+      "provisionalExpired": "Provisória expirada",
+      "prepayUnpaid": "Não foi paga a tempo"
     },
     "noticeDate": "A família avisou a",
     "noticeTime": "às",
@@ -502,7 +503,8 @@
     "unlinked": "{{who}} deixou de a marcar como reposição",
     "billedOn": "{{who}} passou a cobrar esta reposição",
     "billedOff": "{{who}} deixou de cobrar esta reposição",
-    "provisionalExpired": "A marcação provisória expirou e foi cancelada sozinha, sem taxa"
+    "provisionalExpired": "A marcação provisória expirou e foi cancelada sozinha, sem taxa",
+    "prepayUnpaid": "A consulta online não foi paga a tempo e foi cancelada sozinha, sem taxa"
   },
   "move": {
     "title": "Mover marcação",

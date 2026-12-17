@@ -150,7 +150,8 @@
       "noShowTechnician": "Ausencia del terapeuta",
       "clinicInitiative": "Canceló la clínica",
       "bookingError": "Error de reserva",
-      "externalConditions": "Condiciones externas"
+      "externalConditions": "Condiciones externas",
+      "prepayUnpaid": "No se pagó a tiempo"
     }
   }
 }
