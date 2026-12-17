@@ -1,19 +1,19 @@
 {
   "signIn": {
     "heading": "Aceitar convite",
-    "subheading": "Entra ou cria a tua conta para associares o convite."
+    "subheading": "Entre ou crie a sua conta para associar o convite."
   },
   "accept": {
     "title": "Aceitar convite",
-    "subtitle": "Confirma para associares esta conta ao convite.",
-    "invitedBy": "{{inviter}} convidou-te para a equipa de {{org}}.",
+    "subtitle": "Confirme para associar esta conta ao convite.",
+    "invitedBy": "{{inviter}} enviou-lhe um convite para a equipa de {{org}}.",
     "confirm": "Aceitar convite",
     "confirming": "A associar…"
   },
   "done": {
     "title": "Convite aceite",
-    "body": "A tua conta está associada. Já podes entrar na SINAIA Suite.",
-    "joined": "Entraste em {{org}} como {{roles}}.",
+    "body": "A sua conta está associada. Já pode entrar na SINAIA Suite.",
+    "joined": "Entrou em {{org}} como {{roles}}.",
     "units": "Unidades: {{units}}.",
     "allUnits": "todas as unidades"
   },
@@ -22,16 +22,16 @@
     "body": "Esta ligação de convite está incompleta. Falta o código."
   },
   "verify": {
-    "title": "Confirma o teu email",
-    "body": "Para aceitares o convite tens de confirmar o email. Enviámos-te uma ligação. Abre-a e volta a esta página."
+    "title": "Confirme o seu email",
+    "body": "Para aceitar o convite tem de confirmar o email. Enviámos-lhe uma ligação. Abra-a e volte a esta página."
   },
   "errors": {
-    "generic": "Não foi possível aceitar o convite. Tenta novamente ou contacta a clínica.",
+    "generic": "Não foi possível aceitar o convite. Tente novamente ou contacte a clínica.",
     "invalid": "Este convite não é válido.",
     "used": "Este convite já foi usado ou foi cancelado.",
-    "expired": "Este convite expirou. Pede um novo à clínica.",
-    "inviterGone": "Quem te convidou já não pode dar este convite. Pede um novo à clínica.",
-    "reactivationNotAllowed": "Já trabalhaste nesta clínica e quem te convidou não te pode voltar a dar acesso. Pede um novo convite à clínica.",
-    "wrong_email": "Este convite é para outro email. Entra com o email para onde o recebeste."
+    "expired": "Este convite expirou. Peça um novo à clínica.",
+    "inviterGone": "Quem lhe enviou este convite já não o pode dar. Peça um novo à clínica.",
+    "reactivationNotAllowed": "Já trabalhou nesta clínica e quem lhe enviou o convite não lhe pode voltar a dar acesso. Peça um novo convite à clínica.",
+    "wrong_email": "Este convite é para outro email. Entre com o email para onde o recebeu."
   }
 }

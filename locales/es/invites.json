@@ -1,19 +1,19 @@
 {
   "signIn": {
     "heading": "Aceptar invitación",
-    "subheading": "Entra o crea tu cuenta para asociar la invitación."
+    "subheading": "Entre o cree su cuenta para asociar la invitación."
   },
   "accept": {
     "title": "Aceptar invitación",
-    "subtitle": "Confirma para asociar esta cuenta a la invitación.",
-    "invitedBy": "{{inviter}} te ha invitado al equipo de {{org}}.",
+    "subtitle": "Confirme para asociar esta cuenta a la invitación.",
+    "invitedBy": "{{inviter}} le ha invitado al equipo de {{org}}.",
     "confirm": "Aceptar invitación",
     "confirming": "Asociando…"
   },
   "done": {
     "title": "Invitación aceptada",
-    "body": "Tu cuenta está asociada. Ya puedes entrar en SINAIA Suite.",
-    "joined": "Has entrado en {{org}} como {{roles}}.",
+    "body": "Su cuenta está asociada. Ya puede entrar en SINAIA Suite.",
+    "joined": "Ha entrado en {{org}} como {{roles}}.",
     "units": "Unidades: {{units}}.",
     "allUnits": "todas las unidades"
   },
@@ -22,16 +22,16 @@
     "body": "Este enlace de invitación está incompleto. Falta el código."
   },
   "verify": {
-    "title": "Confirma tu correo",
-    "body": "Para aceptar la invitación tienes que confirmar el correo. Te hemos enviado un enlace. Ábrelo y vuelve a esta página."
+    "title": "Confirme su correo",
+    "body": "Para aceptar la invitación tiene que confirmar el correo. Le hemos enviado un enlace. Ábralo y vuelva a esta página."
   },
   "errors": {
-    "generic": "No se pudo aceptar la invitación. Inténtalo de nuevo o contacta con la clínica.",
+    "generic": "No se pudo aceptar la invitación. Inténtelo de nuevo o contacte con la clínica.",
     "invalid": "Esta invitación no es válida.",
     "used": "Esta invitación ya se usó o se canceló.",
-    "expired": "Esta invitación ha caducado. Pide una nueva a la clínica.",
-    "inviterGone": "Quien te invitó ya no puede dar esta invitación. Pide una nueva a la clínica.",
-    "reactivationNotAllowed": "Ya trabajaste en esta clínica y quien te invitó no puede volver a darte acceso. Pide una nueva invitación a la clínica.",
-    "wrong_email": "Esta invitación es para otro correo. Entra con el correo en el que la recibiste."
+    "expired": "Esta invitación ha caducado. Pida una nueva a la clínica.",
+    "inviterGone": "Quien le invitó ya no puede dar esta invitación. Pida una nueva a la clínica.",
+    "reactivationNotAllowed": "Ya trabajó en esta clínica y quien le invitó no puede volver a darle acceso. Pida una nueva invitación a la clínica.",
+    "wrong_email": "Esta invitación es para otro correo. Entre con el correo en el que la recibió."
   }
 }

@@ -2,7 +2,7 @@
   "title": "Consentimento",
   "ready": {
     "greeting": "Olá, {{guardian}}.",
-    "intro": "A {{org}} pede o teu consentimento para prestar cuidados a {{child}}.",
+    "intro": "A {{org}} pede o seu consentimento para prestar cuidados a {{child}}.",
     "edition": "Edição {{version}}",
     "validUntil": "Esta ligação vale até {{date}}.",
     "readFull": "Ler o texto completo",
@@ -21,32 +21,32 @@
   "done": {
     "title": "Obrigado",
     "body": "O consentimento ficou registado.",
-    "close": "Podes fechar esta página."
+    "close": "Pode fechar esta página."
   },
   "declined": {
     "title": "Sem problema",
-    "body": "Perguntamos-te à chegada.",
-    "close": "Podes fechar esta página."
+    "body": "Perguntamos à chegada.",
+    "close": "Pode fechar esta página."
   },
   "closed": {
     "signed": "Esta ligação já foi usada e o consentimento está registado.",
-    "declined": "Esta ligação já foi usada. Perguntamos-te à chegada.",
-    "expired": "Esta ligação expirou. Fala com a receção para receberes outra.",
-    "replaced": "Esta ligação foi substituída por uma mais recente. Usa a do email mais recente ou fala com a receção.",
+    "declined": "Esta ligação já foi usada. Perguntamos à chegada.",
+    "expired": "Esta ligação expirou. Fale com a receção para receber outra.",
+    "replaced": "Esta ligação foi substituída por uma mais recente. Use a do email mais recente ou fale com a receção.",
     "alreadyStanding": "O consentimento já está registado. Não é preciso fazer mais nada.",
-    "editionChanged": "O texto mudou desde que a ligação foi enviada. Fala com a receção para receberes uma nova.",
-    "notFound": "Esta ligação não existe ou já não está ativa. Fala com a receção.",
-    "tooMany": "Demasiados pedidos. Espera um pouco e tenta outra vez.",
-    "noText": "Não conseguimos mostrar o texto desta edição, por isso não podes responder por aqui. Fala com a receção, que volta a enviar a ligação."
+    "editionChanged": "O texto mudou desde que a ligação foi enviada. Fale com a receção para receber uma nova.",
+    "notFound": "Esta ligação não existe ou já não está ativa. Fale com a receção.",
+    "tooMany": "Demasiados pedidos. Espere um pouco e tente novamente.",
+    "noText": "Não conseguimos mostrar o texto desta edição, por isso não pode responder por aqui. Fale com a receção, que volta a enviar a ligação."
   },
   "contact": {
     "heading": "Receção de {{clinic}}",
-    "phoneAndEmail": "Liga para {{phone}} ou escreve para {{email}}.",
-    "phone": "Liga para {{phone}}.",
-    "email": "Escreve para {{email}}."
+    "phoneAndEmail": "Ligue para {{phone}} ou escreva para {{email}}.",
+    "phone": "Ligue para {{phone}}.",
+    "email": "Escreva para {{email}}."
   },
   "network": {
-    "failed": "Não foi possível ligar ao servidor. Tenta outra vez.",
+    "failed": "Não foi possível ligar ao servidor. Tente novamente.",
     "retry": "Tentar outra vez"
   },
   "fullText": {
