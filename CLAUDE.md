@@ -17,8 +17,10 @@ context. Full working model: `../.claude/CLAUDE.md` and `../docs/guides/Workspac
 ## Rules
 
 - Every key exists in every language. `npm run check` enforces it — run it before tagging.
-- Portuguese is pt-PT, informal ("tu"). Spanish is es-ES, informal ("tú"). Keep technical terms in
-  English where that's the norm.
+- Portuguese is pt-PT and Spanish es-ES. Staff copy is informal ("tu"/"tú"). Everything a family
+  reads (`familia`, `assinar`, and the shared invite, sign-in and password screens) is formal
+  without naming the person: "Tem uma consulta amanhã", never "tu" and never "você"; es uses usted
+  verb forms without writing "usted". Keep technical terms in English where that's the norm.
 - Version with git tags (`v0.1.0`, …). Consuming apps pin to a tag; bump the tag to roll copy out.
 - Backend-rendered copy (email, validation, PDFs) does not belong here.
 

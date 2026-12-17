@@ -2,7 +2,7 @@
   "title": "Consentimiento",
   "ready": {
     "greeting": "Hola, {{guardian}}.",
-    "intro": "{{org}} te pide tu consentimiento para prestar cuidados a {{child}}.",
+    "intro": "{{org}} le pide su consentimiento para prestar cuidados a {{child}}.",
     "edition": "Edición {{version}}",
     "validUntil": "Este enlace vale hasta el {{date}}.",
     "readFull": "Leer el texto completo",
@@ -21,32 +21,32 @@
   "done": {
     "title": "Gracias",
     "body": "El consentimiento ha quedado registrado.",
-    "close": "Puedes cerrar esta página."
+    "close": "Puede cerrar esta página."
   },
   "declined": {
     "title": "Sin problema",
-    "body": "Te lo preguntaremos a la llegada.",
-    "close": "Puedes cerrar esta página."
+    "body": "Se lo preguntaremos a la llegada.",
+    "close": "Puede cerrar esta página."
   },
   "closed": {
     "signed": "Este enlace ya se ha usado y el consentimiento está registrado.",
-    "declined": "Este enlace ya se ha usado. Te lo preguntaremos a la llegada.",
-    "expired": "Este enlace ha caducado. Habla con recepción para recibir otro.",
-    "replaced": "Este enlace se ha sustituido por uno más reciente. Usa el del correo más reciente o habla con recepción.",
+    "declined": "Este enlace ya se ha usado. Se lo preguntaremos a la llegada.",
+    "expired": "Este enlace ha caducado. Hable con recepción para recibir otro.",
+    "replaced": "Este enlace se ha sustituido por uno más reciente. Use el del correo más reciente o hable con recepción.",
     "alreadyStanding": "El consentimiento ya está registrado. No hace falta hacer nada más.",
-    "editionChanged": "El texto ha cambiado desde que se envió el enlace. Habla con recepción para recibir uno nuevo.",
-    "notFound": "Este enlace no existe o ya no está activo. Habla con recepción.",
-    "tooMany": "Demasiadas peticiones. Espera un poco e inténtalo otra vez.",
-    "noText": "No hemos podido mostrar el texto de esta edición, así que no puedes responder por aquí. Habla con recepción, que vuelve a enviar el enlace."
+    "editionChanged": "El texto ha cambiado desde que se envió el enlace. Hable con recepción para recibir uno nuevo.",
+    "notFound": "Este enlace no existe o ya no está activo. Hable con recepción.",
+    "tooMany": "Demasiadas peticiones. Espere un poco e inténtelo otra vez.",
+    "noText": "No hemos podido mostrar el texto de esta edición, así que no puede responder por aquí. Hable con recepción, que vuelve a enviar el enlace."
   },
   "contact": {
     "heading": "Recepción de {{clinic}}",
-    "phoneAndEmail": "Llama al {{phone}} o escribe a {{email}}.",
-    "phone": "Llama al {{phone}}.",
-    "email": "Escribe a {{email}}."
+    "phoneAndEmail": "Llame al {{phone}} o escriba a {{email}}.",
+    "phone": "Llame al {{phone}}.",
+    "email": "Escriba a {{email}}."
   },
   "network": {
-    "failed": "No se ha podido conectar con el servidor. Inténtalo otra vez.",
+    "failed": "No se ha podido conectar con el servidor. Inténtelo otra vez.",
     "retry": "Intentar otra vez"
   },
   "fullText": {
