@@ -114,6 +114,7 @@
     "submit": "Cobrar",
     "cancel": "Cancelar",
     "noPrice": "Esta cita no tiene precio definido. Escribe el importe.",
+    "owedHint": "El resto ya está pagado: falta {{amount}}.",
     "noTill": "No hay ninguna caja abierta en esta unidad, así que no se puede cobrar aquí.",
     "openTill": "Abrir la caja",
     "invalid": "Escribe un importe mayor que cero.",

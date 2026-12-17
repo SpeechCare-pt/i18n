@@ -114,6 +114,7 @@
     "submit": "Cobrar",
     "cancel": "Cancelar",
     "noPrice": "Esta consulta não tem preço definido. Escreve o valor.",
+    "owedHint": "O resto já foi pago: falta {{amount}}.",
     "noTill": "Não há caixa aberta nesta unidade, por isso não dá para cobrar aqui.",
     "openTill": "Abrir a caixa",
     "invalid": "Escreve um valor acima de zero.",

@@ -46,6 +46,7 @@
     "checkIn": "Fazer check-in",
     "reopen": "Reabrir",
     "charge": "Cobrar",
+    "chargeRest": "Cobrar {{amount}}",
     "skipRoom": "Sem sala"
   },
   "summary": {
