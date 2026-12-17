@@ -113,7 +113,9 @@
       "planReviewOverdue": "«{{rule}}»: revisão do plano de {{patient}} por fazer desde {{when}}",
       "unnamed": "um registo",
       "noRule": "uma regra"
-    }
+    },
+    "prepayCancelled_one": "Cancelada por falta de pagamento: sessão online de {{patient}}, a {{when}}",
+    "prepayCancelled_other": "{{count}} sessões online canceladas por falta de pagamento, a primeira a {{when}}"
   },
   "deadlines": {
     "title": "Prazos",

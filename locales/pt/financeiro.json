@@ -321,5 +321,26 @@
     "byDirection": "A direção trata deste documento no Moloni.",
     "awaitingReceipt": "Realizada, por pagar",
     "awaitingReceiptNote": "O recibo sai quando a família pagar."
+  },
+  "pending": {
+    "title": "Pagamentos pendentes",
+    "site": "Unidade",
+    "allSites": "Todas as unidades",
+    "columns": {
+      "patient": "Paciente",
+      "session": "Consulta",
+      "reason": "Motivo",
+      "by": "Registado por",
+      "status": "Estado"
+    },
+    "when": "{{date}}, {{time}}",
+    "byOn": "{{name}}, {{date}}",
+    "stillUnpaid": "Por pagar",
+    "paidSince": "Paga entretanto",
+    "empty": {
+      "title": "Nada pendente.",
+      "body": "Nenhuma caixa fechou com consultas por pagar."
+    },
+    "loadMore": "Ver mais"
   }
 }

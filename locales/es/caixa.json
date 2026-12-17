@@ -96,13 +96,18 @@
     "tooManyMovements": "Esta caja tiene más movimientos de los que un cierre puede contar. Divide el turno.",
     "unpaid": {
       "title": "Citas de hoy por cobrar",
-      "hint": "Cóbralas antes de cerrar, o escribe por qué quedan por cobrar.",
+      "hint": "Cóbralas antes de cerrar, o escribe en cada una por qué queda pendiente.",
       "row": "{{time}}, {{name}}, con {{therapist}}",
       "owed": "falta {{amount}}",
       "reason": "Por qué quedan por cobrar",
       "reasonPlaceholder": "Por ejemplo, la familia paga en la próxima cita",
-      "required": "Hay citas de hoy por cobrar. Escribe por qué quedan por cobrar antes de cerrar.",
-      "truncated": "El día tiene más citas de las que se pueden comprobar. Escribe una nota antes de cerrar."
+      "required": "Hay citas de hoy por cobrar sin motivo. Escribe en cada una por qué queda pendiente antes de cerrar.",
+      "truncated": "El día tiene más citas de las que se pueden comprobar. Escribe una nota antes de cerrar.",
+      "reasonFor": "Por qué queda pendiente",
+      "alreadyGiven": "Ya explicada en otra caja hoy: {{reason}}",
+      "reasonTooShort": "Escribe al menos 4 caracteres.",
+      "reasonTooLong": "Escribe como máximo 300 caracteres.",
+      "rowRequired": "Escribe por qué queda pendiente."
     }
   },
   "charge": {

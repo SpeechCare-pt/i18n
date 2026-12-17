@@ -84,7 +84,12 @@
     "consentOpen": "Falta el consentimiento. Confirma que quieres atender sin él.",
     "alreadyCurrent": "Este paciente ya tiene un consentimiento de cuidados vigente.",
     "kindNotAttestable": "Solo el consentimiento de cuidados se declara en papel.",
-    "invalidEdition": "Esa edición del papel no existe."
+    "invalidEdition": "Esa edición del papel no existe.",
+    "priorUnpaid": "Hay una cita anterior sin pagar. Cóbrala primero, o pide a la Dirección que deje pasar.",
+    "priorUnpaidTherapist": "Hay una cita anterior sin pagar. Habla con recepción.",
+    "debtOverrideNotAllowed": "Solo la Dirección puede dejar pasar con una cita anterior sin pagar.",
+    "reasonTooShort": "Escribe un motivo de al menos 4 caracteres.",
+    "reasonTooLong": "El motivo tiene como máximo 300 caracteres."
   },
   "consent": {
     "title": "Consentimiento",
@@ -99,5 +104,13 @@
     "confirmGo": "Atender igualmente",
     "confirmBack": "Volver",
     "therapistFlag": "Consentimiento pendiente de firma"
+  },
+  "debt": {
+    "title": "Cita anterior sin pagar",
+    "body": "{{name}} tiene una cita o un mes anterior sin pagar. Queda registrado quién dejó pasar y por qué.",
+    "reason": "Por qué dejas pasar",
+    "reasonPlaceholder": "Por ejemplo, paga hoy al final de la cita",
+    "go": "Dejar pasar",
+    "cancel": "Cancelar"
   }
 }

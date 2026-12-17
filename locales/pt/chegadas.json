@@ -84,7 +84,12 @@
     "consentOpen": "Falta o consentimento. Confirma que queres atender sem ele.",
     "alreadyCurrent": "Este paciente já tem consentimento de cuidados em vigor.",
     "kindNotAttestable": "Só o consentimento de cuidados se declara por papel.",
-    "invalidEdition": "Essa edição do papel não existe."
+    "invalidEdition": "Essa edição do papel não existe.",
+    "priorUnpaid": "Há uma consulta anterior por pagar. Cobra-a primeiro, ou pede à Direção para deixar avançar.",
+    "priorUnpaidTherapist": "Há uma consulta anterior por pagar. Fala com a receção.",
+    "debtOverrideNotAllowed": "Só a Direção pode deixar avançar com uma consulta anterior por pagar.",
+    "reasonTooShort": "Escreve um motivo com pelo menos 4 caracteres.",
+    "reasonTooLong": "O motivo tem no máximo 300 caracteres."
   },
   "consent": {
     "title": "Consentimento",
@@ -99,5 +104,13 @@
     "confirmGo": "Atender mesmo assim",
     "confirmBack": "Voltar",
     "therapistFlag": "Consentimento por assinar"
+  },
+  "debt": {
+    "title": "Consulta anterior por pagar",
+    "body": "{{name}} tem uma consulta ou um mês anterior por pagar. Fica registado quem deixou avançar e porquê.",
+    "reason": "Porque deixas avançar",
+    "reasonPlaceholder": "Por exemplo, paga hoje no fim da consulta",
+    "go": "Deixar avançar",
+    "cancel": "Cancelar"
   }
 }

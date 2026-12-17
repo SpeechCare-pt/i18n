@@ -291,7 +291,8 @@
       "clinicInitiative": "Iniciativa de la clínica",
       "bookingError": "Error de agenda",
       "externalConditions": "Condiciones externas",
-      "provisionalExpired": "Provisional caducada"
+      "provisionalExpired": "Provisional caducada",
+      "prepayUnpaid": "No se pagó a tiempo"
     },
     "noticeDate": "La familia avisó el",
     "noticeTime": "a las",
@@ -502,7 +503,8 @@
     "unlinked": "{{who}} dejó de marcarla como reposición",
     "billedOn": "{{who}} pasó a cobrar esta reposición",
     "billedOff": "{{who}} dejó de cobrar esta reposición",
-    "provisionalExpired": "La reserva provisional caducó y se canceló sola, sin tasa"
+    "provisionalExpired": "La reserva provisional caducó y se canceló sola, sin tasa",
+    "prepayUnpaid": "La cita online no se pagó a tiempo y se canceló sola, sin tasa"
   },
   "move": {
     "title": "Mover cita",
