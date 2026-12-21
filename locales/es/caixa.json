@@ -178,5 +178,25 @@
       "beforeClose": "La fecha del depósito no puede ser anterior al cierre de la caja."
     },
     "truncatedList": "Solo se muestran los 40 depósitos más recientes."
+  },
+  "pay": {
+    "how": "¿Cómo paga?",
+    "other": "Otro importe",
+    "full": "Importe completo",
+    "amount": "¿Cuánto paga?",
+    "receive": "Cobrar {{amount}}",
+    "receiveAndArrive": "Cobrar {{amount}} y marcar llegada",
+    "receiveUnknown": "Cobrar",
+    "choose": "Elige cómo paga",
+    "write": "Escribe cuánto paga",
+    "alsoToday": "Cobrar también la sesión de hoy, {{amount}}",
+    "tooMuch": "No puede ser más de {{amount}}.",
+    "stays": "Quedan {{amount}} por pagar.",
+    "methods": {
+      "card": "Tarjeta",
+      "mbway": "MB WAY",
+      "cash": "Efectivo",
+      "transfer": "Transferencia"
+    }
   }
 }

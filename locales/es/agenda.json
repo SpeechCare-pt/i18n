@@ -639,5 +639,54 @@
   "paymentHold": {
     "mark": "Pago pendiente",
     "title": "Sesión que se paga antes, sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
+  },
+  "board": {
+    "more": "Más {{n}}",
+    "back": "Volver",
+    "absent": "Ausentes",
+    "absentName": "{{name}}, ausente",
+    "openWeek": "{{name}}, ver la semana",
+    "seeDay": "Ver todos",
+    "bookAt": "Agendar a las {{time}}, {{column}}",
+    "toBook": "por agendar",
+    "options": "Opciones",
+    "optionsOn": "Opciones, con filtros",
+    "bookHint": "Usa las flechas para cambiar de hora."
+  },
+  "state": {
+    "done": "hecha",
+    "inSession": "en sesión",
+    "seen": "atendida",
+    "waiting": "en espera desde hace {{wait}}",
+    "toConfirm": "por confirmar",
+    "provisional": "por confirmar hasta {{when}}",
+    "missed": "no vino",
+    "missedTherapist": "faltó el terapeuta",
+    "cancelled": "anulada",
+    "online": "online",
+    "noConsent": "sin consentimiento",
+    "owes": "por pagar {{amount}}",
+    "owesUnknown": "por pagar",
+    "left": "el terapeuta ya no está"
+  },
+  "sessionCard": {
+    "when": "{{day}} a las {{time}} con {{name}}",
+    "whenRoom": "{{day}} a las {{time}} con {{name}}, {{room}}",
+    "payAtEnd": "{{amount}} (paga al final)",
+    "payBefore": "{{amount}} (paga antes)",
+    "toPay": "{{amount}} por pagar",
+    "missed": "No vino",
+    "entered": "Ha entrado",
+    "complete": "Marcar como hecha",
+    "restore": "Recuperar la cita",
+    "backToWaiting": "Volver a poner en espera",
+    "more": "Más opciones",
+    "receiveNow": "Cobrar {{amount}} ya",
+    "receiveNowUnknown": "Cobrar ya",
+    "letIn": "Dejar entrar sin pagar",
+    "debtOne": "Por pagar {{amount}} del {{date}}.",
+    "debtSeveral": "Por pagar {{amount}}, desde el {{date}}.",
+    "debtUnknown": "Por pagar desde el {{date}}.",
+    "mustPay": "Tiene que pagar antes de entrar."
   }
 }

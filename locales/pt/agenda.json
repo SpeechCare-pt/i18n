@@ -639,5 +639,54 @@
   "paymentHold": {
     "mark": "Pagamento por receber",
     "title": "Sessão a pagar antes, sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
+  },
+  "board": {
+    "more": "Mais {{n}}",
+    "back": "Voltar",
+    "absent": "Ausentes",
+    "absentName": "{{name}}, ausente",
+    "openWeek": "{{name}}, ver a semana",
+    "seeDay": "Ver todos",
+    "bookAt": "Marcar às {{time}}, {{column}}",
+    "toBook": "a marcar",
+    "options": "Opções",
+    "optionsOn": "Opções, com filtros",
+    "bookHint": "Usa as setas para mudar de hora."
+  },
+  "state": {
+    "done": "feita",
+    "inSession": "em sessão",
+    "seen": "atendida",
+    "waiting": "à espera há {{wait}}",
+    "toConfirm": "por confirmar",
+    "provisional": "por confirmar até {{when}}",
+    "missed": "faltou",
+    "missedTherapist": "faltou o terapeuta",
+    "cancelled": "anulada",
+    "online": "online",
+    "noConsent": "sem consentimento",
+    "owes": "por pagar {{amount}}",
+    "owesUnknown": "por pagar",
+    "left": "o terapeuta saiu"
+  },
+  "sessionCard": {
+    "when": "{{day}} às {{time}} com {{name}}",
+    "whenRoom": "{{day}} às {{time}} com {{name}}, {{room}}",
+    "payAtEnd": "{{amount}} (paga no fim)",
+    "payBefore": "{{amount}} (paga antes)",
+    "toPay": "{{amount}} por pagar",
+    "missed": "Faltou",
+    "entered": "Entrou",
+    "complete": "Marcar como feita",
+    "restore": "Repor a marcação",
+    "backToWaiting": "Voltar a pôr à espera",
+    "more": "Mais opções",
+    "receiveNow": "Receber {{amount}} já",
+    "receiveNowUnknown": "Receber já",
+    "letIn": "Deixar entrar sem pagar",
+    "debtOne": "Por pagar {{amount}} de {{date}}.",
+    "debtSeveral": "Por pagar {{amount}}, desde {{date}}.",
+    "debtUnknown": "Por pagar desde {{date}}.",
+    "mustPay": "Tem de pagar antes de entrar."
   }
 }
