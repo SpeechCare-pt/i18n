@@ -139,5 +139,33 @@
       "empty": "Nenhuma sessão online com pagamento por receber.",
       "row": "Sessão a {{start}}, com {{technician}}"
     }
+  },
+  "bar": {
+    "home": "SINAIA, ir para a agenda",
+    "label": "Atalhos",
+    "pages": "Todas as páginas",
+    "todo": "Por fazer",
+    "management": "Gestão",
+    "book": "Marcar",
+    "backToAgenda": "Voltar à agenda",
+    "account": "{{name}}, abrir o menu",
+    "at": "{{name}}, {{unit}}",
+    "close": "Fechar"
+  },
+  "find": {
+    "label": "Procurar cliente",
+    "hint": "Nome, telefone ou NIF",
+    "loading": "A procurar…",
+    "found_one": "{{count}} cliente encontrado",
+    "found_other": "{{count}} clientes encontrados",
+    "none": "Não encontrámos ninguém com «{{term}}».",
+    "newClient": "Novo cliente",
+    "enter": "Enter abre a ficha",
+    "next": "{{when}} com {{technician}}",
+    "nextRoom": "{{when}} com {{technician}}, {{room}}",
+    "todayAt": "Hoje às {{time}}",
+    "dayAt": "{{day}} às {{time}}",
+    "owes": "por pagar {{amount}}",
+    "open": "Procurar"
   }
 }
