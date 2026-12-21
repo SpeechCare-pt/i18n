@@ -141,5 +141,84 @@
     "mineUnseen_one": "{{count}} com novidades",
     "mineUnseen_other": "{{count}} com novidades",
     "link": "Abrir tarefas"
+  },
+  "todo": {
+    "title": "Por fazer",
+    "today": "Ainda hoje",
+    "later": "Pode esperar",
+    "nothingToday": "Nada mais por fazer hoje.",
+    "see": "Ver",
+    "seeAll": "Ver os {{n}}",
+    "namesMore": "{{names}} e mais {{n}}",
+    "overdue": "O prazo já passou.",
+    "overdueSome": "Prazos que já passaram: {{n}}.",
+    "enquiries": {
+      "title_one": "Responder a um pedido de avaliação",
+      "title_other": "Responder a {{count}} pedidos de avaliação",
+      "who": "{{name}}, nasceu em {{year}}",
+      "due": "Responde até às {{time}}.",
+      "call": "Ligar",
+      "later_one": "uma avaliação nova",
+      "later_other": "{{count}} avaliações novas"
+    },
+    "consents": {
+      "title_one": "Pedir um consentimento",
+      "title_other": "Pedir {{count}} consentimentos",
+      "todayAt": "{{name}}, hoje às {{time}}",
+      "today": "Hoje, {{names}}",
+      "tomorrow": "Amanhã, {{names}}",
+      "viewTitle": "Pedir consentimentos",
+      "viewHint": "Escolhe a quem mandar o pedido para assinar.",
+      "atToday": "Sessão hoje às {{time}}",
+      "atTomorrow": "Sessão amanhã às {{time}}",
+      "done": "Não falta nenhum consentimento para hoje nem amanhã.",
+      "all": "Ver todos os consentimentos"
+    },
+    "provisional": {
+      "title_one": "Confirmar uma marcação",
+      "title_other": "Confirmar {{count}} marcações",
+      "line": "{{name}}, {{day}} às {{time}}. Se não for confirmada, a vaga liberta-se {{until}}.",
+      "lineMany": "Se não forem confirmadas, as vagas libertam-se até amanhã.",
+      "untilToday": "hoje às {{time}}",
+      "untilTomorrow": "amanhã",
+      "confirm": "Confirmar",
+      "confirmFor": "Confirmar, {{name}}",
+      "confirmed": "Marcação de {{name}} confirmada.",
+      "done": "Está tudo confirmado.",
+      "failed": "Não foi possível confirmar. Tenta outra vez."
+    },
+    "calls": {
+      "title_one": "Ligar a uma família",
+      "title_other": "Ligar a {{count}} famílias",
+      "line": "A pedido dos terapeutas",
+      "start": "Começar"
+    },
+    "tasks": {
+      "title_one": "Tratar de um pedido da equipa",
+      "title_other": "Tratar de {{count}} pedidos da equipa",
+      "line": "{{title}}, de {{name}}",
+      "lineMany": "De {{names}}",
+      "late": "Já devia estar feito.",
+      "lateSome": "Já deviam estar feitos: {{n}}.",
+      "dueToday": "É para hoje.",
+      "later_one": "uma tarefa da equipa",
+      "later_other": "{{count}} tarefas da equipa"
+    },
+    "waiting": {
+      "missed_one": "remarcar uma criança até {{date}}",
+      "missed_other": "remarcar {{count}} crianças até {{date}}",
+      "absences_one": "sessões de uma ausência por resolver",
+      "absences_other": "sessões de {{count}} ausências por resolver",
+      "closures_one": "uma sessão em dia de fecho",
+      "closures_other": "{{count}} sessões em dias de fecho",
+      "reassessments_one": "uma reavaliação por marcar",
+      "reassessments_other": "{{count}} reavaliações por marcar",
+      "waitlist_one": "uma criança à procura de vaga",
+      "waitlist_other": "{{count}} crianças à procura de vaga",
+      "deadlines_one": "uma vaga ou pagamento com prazo a acabar",
+      "deadlines_other": "{{count}} vagas ou pagamentos com prazo a acabar",
+      "expired_one": "um pedido de pagamento expirado",
+      "expired_other": "{{count}} pedidos de pagamento expirados"
+    }
   }
 }

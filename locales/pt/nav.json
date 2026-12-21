@@ -170,5 +170,8 @@
     "dayAt": "{{day}} às {{time}}",
     "owes": "por pagar {{amount}}",
     "open": "Procurar"
-  }
+  },
+  "todoBadge_zero": "Nada por fazer hoje",
+  "todoBadge_one": "{{count}} coisa por fazer hoje",
+  "todoBadge_other": "{{count}} coisas por fazer hoje"
 }
