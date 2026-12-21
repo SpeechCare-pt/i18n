@@ -54,7 +54,18 @@
     "failed": "No se ha podido guardar. Inténtalo otra vez.",
     "forbidden": "Solo quien atiende al paciente puede escribir en el registro.",
     "counter": "{{count}} de {{limit}} caracteres",
-    "unknownSession": "Esa sesión no existe o no es de este paciente. Vuelve a la agenda e inténtalo de nuevo."
+    "unknownSession": "Esa sesión no existe o no es de este paciente. Vuelve a la agenda e inténtalo de nuevo.",
+    "bold": "Negrita",
+    "underline": "Subrayado",
+    "list": "Lista",
+    "numbered": "Lista numerada",
+    "undo": "Deshacer",
+    "format": "Formato",
+    "draftSaved": "Borrador guardado",
+    "draftFailed": "El borrador no se ha guardado. Comprueba la conexión a internet.",
+    "recover": "Recuperar texto borrado",
+    "deletedAt": "Borrado el {{date}}, a las {{time}}",
+    "restore": "Reponer"
   },
   "sensitivity": {
     "legend": "Quién puede leerlo",
