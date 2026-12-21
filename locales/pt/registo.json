@@ -54,7 +54,18 @@
     "failed": "Não foi possível guardar. Tenta outra vez.",
     "forbidden": "Só quem acompanha o paciente pode escrever no registo.",
     "counter": "{{count}} de {{limit}} caracteres",
-    "unknownSession": "Essa sessão não existe ou não é deste paciente. Volta à agenda e tenta de novo."
+    "unknownSession": "Essa sessão não existe ou não é deste paciente. Volta à agenda e tenta de novo.",
+    "bold": "Negrito",
+    "underline": "Sublinhado",
+    "list": "Lista",
+    "numbered": "Lista numerada",
+    "undo": "Desfazer",
+    "format": "Formatação",
+    "draftSaved": "Rascunho guardado",
+    "draftFailed": "O rascunho não ficou guardado. Verifica a ligação à internet.",
+    "recover": "Recuperar texto apagado",
+    "deletedAt": "Apagado a {{date}}, às {{time}}",
+    "restore": "Repor"
   },
   "sensitivity": {
     "legend": "Quem pode ler",
