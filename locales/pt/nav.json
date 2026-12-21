@@ -116,7 +116,9 @@
       "noRule": "uma regra"
     },
     "prepayCancelled_one": "Cancelada por falta de pagamento: sessão online de {{patient}}, a {{when}}",
-    "prepayCancelled_other": "{{count}} sessões online canceladas por falta de pagamento, a primeira a {{when}}"
+    "prepayCancelled_other": "{{count}} sessões online canceladas por falta de pagamento, a primeira a {{when}}",
+    "technicianAway_one": "{{who}} vai estar ausente a partir de {{when}}",
+    "technicianAway_other": "{{who}} registou {{count}} ausências, a primeira a partir de {{when}}"
   },
   "deadlines": {
     "title": "Prazos",
