@@ -146,6 +146,7 @@
       "chargeNotOpen": "El cobro ya estaba cerrado.",
       "exceedsOutstanding": "Es más de lo que faltaba por pagar.",
       "paidTwice": "Ha pagado dos veces con el mismo enlace.",
+      "unreadableAmount": "No se ha podido leer el importe. Mira cuánto fue en la web de ifthenpay.",
       "other": "No se ha podido registrar en el cobro."
     },
     "resolve": "Está resuelto",
