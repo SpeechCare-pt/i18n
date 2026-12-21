@@ -188,5 +188,29 @@
       "iban": "iban",
       "amount": "importe"
     }
+  },
+  "month": {
+    "back": "Gestión",
+    "title": "Honorarios de {{month}}",
+    "then": "Cuando estén todos, puedes descargar el archivo para pagar.",
+    "waiting": "Por aprobar",
+    "total": "Total",
+    "close": "Cerrar",
+    "noName": "Sin nombre",
+    "sessionsEach_one": "{{count}} sesión, a {{amount}}",
+    "sessionsEach_other": "{{count}} sesiones, a {{amount}} cada una",
+    "adjust": "Ajustar",
+    "approve": "Aprobar {{amount}}",
+    "wrong": "¿Hay algo mal? Di qué falta corregir",
+    "wrongExample": "Por ejemplo, falta una sesión",
+    "return": "Devolver",
+    "approveRest_one": "Aprobar a quien falta ({{total}})",
+    "approveRest_other": "Aprobar los {{count}} que faltan ({{total}})",
+    "allTitle_one": "¿Aprobar {{total}} para {{count}} persona?",
+    "allTitle_other": "¿Aprobar {{total}} para {{count}} personas?",
+    "allConfirm_one": "Aprobar",
+    "allConfirm_other": "Aprobar los {{count}}",
+    "allRefused_one": "Ha quedado {{count}} por aprobar:",
+    "allRefused_other": "Han quedado {{count}} por aprobar:"
   }
 }

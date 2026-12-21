@@ -188,5 +188,29 @@
       "iban": "iban",
       "amount": "valor"
     }
+  },
+  "month": {
+    "back": "Gestão",
+    "title": "Honorários de {{month}}",
+    "then": "Quando estiverem todos, podes descarregar o ficheiro para pagar.",
+    "waiting": "Por aprovar",
+    "total": "Total",
+    "close": "Fechar",
+    "noName": "Sem nome",
+    "sessionsEach_one": "{{count}} sessão, a {{amount}}",
+    "sessionsEach_other": "{{count}} sessões, a {{amount}} cada",
+    "adjust": "Ajustar",
+    "approve": "Aprovar {{amount}}",
+    "wrong": "Há alguma coisa errada? Diz o que falta acertar",
+    "wrongExample": "Por exemplo, falta uma sessão",
+    "return": "Devolver",
+    "approveRest_one": "Aprovar quem falta ({{total}})",
+    "approveRest_other": "Aprovar os {{count}} que faltam ({{total}})",
+    "allTitle_one": "Aprovar {{total}} para {{count}} pessoa?",
+    "allTitle_other": "Aprovar {{total}} para {{count}} pessoas?",
+    "allConfirm_one": "Aprovar",
+    "allConfirm_other": "Aprovar os {{count}}",
+    "allRefused_one": "Ficou {{count}} por aprovar:",
+    "allRefused_other": "Ficaram {{count}} por aprovar:"
   }
 }

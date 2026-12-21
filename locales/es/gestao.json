@@ -1,0 +1,50 @@
+{
+  "title": "Gestión",
+  "decide": {
+    "title": "Para que decidas",
+    "none": "No hay nada esperándote."
+  },
+  "absence": {
+    "vacation": "{{name}} pide vacaciones, {{when}}",
+    "illness": "{{name}} está de baja, {{when}}",
+    "training": "{{name}} pide tiempo para formación, {{when}}",
+    "other": "{{name}} pide una ausencia, {{when}}",
+    "own": "Es una petición tuya. Tiene que decidir otra persona de dirección.",
+    "open": "Ver y decidir",
+    "approve": "Aprobar",
+    "decline": "Rechazar",
+    "loading": "Mirando las sesiones…",
+    "after": "Si la apruebas, estas familias pasan a la lista de recepción, para cambiar la cita."
+  },
+  "fees": {
+    "title": "Honorarios de {{month}}",
+    "note_one": "{{count}} profesional por aprobar, {{total}}",
+    "note_other": "{{count}} profesionales por aprobar, {{total}}",
+    "open": "Ver y aprobar"
+  },
+  "uncharged": {
+    "title_one": "{{count}} familia vino en {{month}} y aún no se le ha cobrado",
+    "title_other": "{{count}} familias vinieron en {{month}} y aún no se les ha cobrado",
+    "note": "Mira las sesiones antes de cobrar",
+    "open_one": "Ver la familia",
+    "open_other": "Ver las {{count}} familias"
+  },
+  "money": {
+    "title": "Cuentas",
+    "in": "Ha entrado",
+    "inNote": "en {{month}}, hasta hoy",
+    "owed": "Por cobrar",
+    "owedNote_one": "{{count}} cliente",
+    "owedNote_other": "{{count}} clientes",
+    "mixed": "En varias monedas"
+  },
+  "rest": {
+    "title": "Más de gestión",
+    "invoices": "Facturas",
+    "fees": "Honorarios",
+    "overview": "Resumen de la clínica",
+    "free": "Horarios libres",
+    "team": "Equipo",
+    "institutions": "Colegios e instituciones"
+  }
+}
