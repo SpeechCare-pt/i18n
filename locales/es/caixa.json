@@ -91,7 +91,9 @@
     "close": "Cerrar",
     "notClosed": "Esa caja sigue abierta, así que se corrige ahí mismo.",
     "failed": "No se pudo abrir la caja. Inténtalo otra vez.",
-    "otherLocation": "Esa caja es de otra unidad."
+    "otherLocation": "Esa caja es de otra unidad.",
+    "floatMissing": "Escribe con cuánto se abre la caja. Si está vacía, escribe 0.",
+    "correctsWhich": "{{name}}, {{date}}, de {{from}} a {{to}}, {{amount}}"
   },
   "till": {
     "stillOpen": "Todavía abierta",
@@ -277,7 +279,15 @@
       "transfer": "Transferencia"
     },
     "credit": "Crédito de la familia ({{amount}})",
-    "useCredit": "Usar {{amount}} del crédito"
+    "useCredit": "Usar {{amount}} del crédito",
+    "received": "{{name}}: cobrado {{amount}} {{how}}.",
+    "by": {
+      "card": "con tarjeta",
+      "mbway": "por MB WAY",
+      "cash": "en efectivo",
+      "transfer": "por transferencia"
+    },
+    "inAll": "En total, la familia debe {{total}}."
   },
   "undo": {
     "open": "Deshacer",

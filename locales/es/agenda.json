@@ -48,8 +48,8 @@
     "title": "Nueva cita",
     "rescheduleTitle": "Reagendar",
     "patient": "Paciente",
-    "patientPlaceholder": "Nombre o nº de usuario",
-    "patientHint": "Escribe al menos dos letras.",
+    "patientPlaceholder": "Nombre, teléfono o NIF",
+    "patientHint": "Escribe al menos dos letras, o cuatro cifras del teléfono.",
     "patientEmpty": "Nadie con ese nombre o número.",
     "patientChange": "Cambiar",
     "therapist": "Terapeuta",
@@ -547,7 +547,6 @@
     "hint": "¿Sin ratón? Usa «Reagendar» en el menú de la cita.",
     "onlyOwn": "Solo puedes mover tus citas.",
     "lifted": "Moviendo la cita de {{patient}}",
-    "moved": "Cita movida a {{to}}",
     "cancelled": "Movimiento cancelado",
     "failed": "No se pudo mover. Inténtalo otra vez."
   },
@@ -747,10 +746,14 @@
       "therapist": "Falta elegir el terapeuta",
       "reason": "Falta el motivo de la consulta",
       "authorise": "Falta autorizar la cita",
-      "closure": "Falta confirmar que es un día cerrado"
+      "closure": "Falta confirmar que es un día cerrado",
+      "kind": "Falta elegir el tipo de sesión"
     },
     "reasonTooShort": "Escribe el motivo de la consulta, con 3 letras o más.",
-    "reasonTooLong": "El motivo de la consulta es demasiado largo."
+    "reasonTooLong": "El motivo de la consulta es demasiado largo.",
+    "bookPast": "Agendar en el pasado, {{day}} a las {{time}}",
+    "seriesPast_one": "Agendar {{count}} sesión, en el pasado",
+    "seriesPast_other": "Agendar {{count}} sesiones, la primera en el pasado"
   },
   "cancelling": {
     "why": "¿Por qué?",
@@ -789,5 +792,12 @@
     "paidFee": "Ya pagó {{paid}}. La tasa de {{fee}} sale de ahí y quedan {{left}} de crédito.",
     "paidFeeAll": "Ya pagó {{paid}}. La tasa de {{fee}} sale de ahí.",
     "paidFeeShort": "Ya pagó {{paid}}. Faltan {{left}} de la tasa."
+  },
+  "done": {
+    "booked": "{{name}}: sesión agendada para {{day}} a las {{time}}.",
+    "series_one": "{{name}}: {{count}} sesión agendada, {{day}} a las {{time}}.",
+    "series_other": "{{name}}: {{count}} sesiones agendadas, a partir de {{day}} a las {{time}}.",
+    "moved": "{{name}}: sesión cambiada a {{day}} a las {{time}}.",
+    "cancelled": "{{name}}: la sesión de {{day}} a las {{time}} se ha anulado."
   }
 }
