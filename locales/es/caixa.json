@@ -74,6 +74,7 @@
   },
   "unit": "Unidad",
   "loading": "Cargando…",
+  "noTills": "Todavía no hay cajas en esta unidad.",
   "noneOpen": "No hay caja abierta en esta unidad. Sin caja abierta no se registran cobros en efectivo.",
   "open": {
     "action": "Abrir caja",
@@ -92,6 +93,7 @@
     "otherLocation": "Esa caja es de otra unidad."
   },
   "till": {
+    "stillOpen": "Todavía abierta",
     "openedBy": "Abierta por {{name}}",
     "closedBy": "Cerrada por {{name}}",
     "shift": "Turno {{shift}}",
