@@ -124,10 +124,10 @@
     "preview": "O que vai acontecer",
     "prices_one": "{{count}} preço passa para o outro serviço",
     "prices_other": "{{count}} preços passam para o outro serviço",
-    "future_one": "{{count}} consulta ainda por realizar muda de serviço",
-    "future_other": "{{count}} consultas ainda por realizar mudam de serviço",
-    "past_one": "{{count}} consulta já realizada fica onde está",
-    "past_other": "{{count}} consultas já realizadas ficam onde estão",
+    "future_one": "{{count}} consulta ainda por fazer muda de serviço",
+    "future_other": "{{count}} consultas ainda por fazer mudam de serviço",
+    "past_one": "{{count}} consulta já feita fica onde está",
+    "past_other": "{{count}} consultas já feitas ficam onde estão",
     "series_one": "{{count}} série passa a gerar no outro serviço",
     "series_other": "{{count}} séries passam a gerar no outro serviço",
     "nothing": "Não há nada para passar. O serviço é arquivado.",
@@ -140,10 +140,10 @@
       "alreadyMerged": "Este serviço já foi junto a outro.",
       "targetMerged": "Esse serviço também já foi junto a outro. Escolhe o que ficou.",
       "targetNotBookable": "Esse serviço não se marca na agenda, por isso as consultas não podem passar para ele.",
-      "tooManyFutureSessions": "Este serviço tem mais consultas por realizar do que se consegue mover de uma vez. Fala com quem faz a manutenção.",
+      "tooManyFutureSessions": "Este serviço tem mais consultas por fazer do que se consegue mover de uma vez. Fala com quem faz a manutenção.",
       "failed": "Não foi possível juntar. Tenta outra vez."
     },
-    "pastAtLeast": "mais de {{count}} consultas já realizadas ficam onde estão",
-    "tooMany": "Este serviço tem mais consultas por realizar do que se consegue mover de uma vez. Assim não dá para juntar."
+    "pastAtLeast": "mais de {{count}} consultas já feitas ficam onde estão",
+    "tooMany": "Este serviço tem mais consultas por fazer do que se consegue mover de uma vez. Assim não dá para juntar."
   }
 }

@@ -113,7 +113,7 @@
     "access": "Acessos",
     "hours": "Horas perdidas",
     "adherence": "Adesão",
-    "sides": "Cancelamentos"
+    "sides": "Anulações"
   },
   "accessRequests": {
     "pending": {
@@ -134,21 +134,21 @@
     "reassessments_other": "{{count}} reavaliações por marcar"
   },
   "sides": {
-    "title": "Cancelamentos e faltas por terapeuta",
+    "title": "Anulações e faltas por terapeuta",
     "subtitle": "Últimos {{days}} dias, por quem ficou a falha. Só contagens.",
     "patient": "Do paciente",
     "therapist": "Do terapeuta",
     "clinic": "Da clínica",
-    "noReason": "Cancelado sem motivo registado",
-    "empty": "Nenhum cancelamento nem falta neste período.",
+    "noReason": "Anulada sem motivo registado",
+    "empty": "Nenhuma anulação nem falta neste período.",
     "truncated": "Há mais sessões do que a lista lê. Faltam as mais antigas.",
     "reasons": {
-      "familyInitiative": "Cancelou a família",
+      "familyInitiative": "Anulou a família",
       "patientIllness": "Doença do paciente",
       "noShowPatient": "Falta do paciente",
       "technicianIllness": "Doença do terapeuta",
       "noShowTechnician": "Falta do terapeuta",
-      "clinicInitiative": "Cancelou a clínica",
+      "clinicInitiative": "Anulou a clínica",
       "bookingError": "Erro de marcação",
       "externalConditions": "Condições externas",
       "prepayUnpaid": "Não foi paga a tempo"

@@ -20,7 +20,7 @@
     "off": "Desligar «{{name}}»"
   },
   "triggers": {
-    "sessionCancelled": "Sessão cancelada",
+    "sessionCancelled": "Sessão anulada",
     "consentExpiring": "Consentimento a expirar",
     "planReviewOverdue": "Revisão do plano em atraso"
   },

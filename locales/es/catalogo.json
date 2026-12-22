@@ -124,10 +124,10 @@
     "preview": "Lo que va a pasar",
     "prices_one": "{{count}} precio pasa al otro servicio",
     "prices_other": "{{count}} precios pasan al otro servicio",
-    "future_one": "{{count}} consulta aún por realizar cambia de servicio",
-    "future_other": "{{count}} consultas aún por realizar cambian de servicio",
-    "past_one": "{{count}} consulta ya realizada se queda donde está",
-    "past_other": "{{count}} consultas ya realizadas se quedan donde están",
+    "future_one": "{{count}} consulta aún por hacer cambia de servicio",
+    "future_other": "{{count}} consultas aún por hacer cambian de servicio",
+    "past_one": "{{count}} consulta ya hecha se queda donde está",
+    "past_other": "{{count}} consultas ya hechas se quedan donde están",
     "series_one": "{{count}} serie pasa a generar en el otro servicio",
     "series_other": "{{count}} series pasan a generar en el otro servicio",
     "nothing": "No hay nada que pasar. El servicio se archiva.",
@@ -140,10 +140,10 @@
       "alreadyMerged": "Este servicio ya se unió a otro.",
       "targetMerged": "Ese servicio también se unió a otro. Elige el que quedó.",
       "targetNotBookable": "Ese servicio no se reserva en la agenda, así que las consultas no pueden pasar a él.",
-      "tooManyFutureSessions": "Este servicio tiene más consultas por realizar de las que se pueden mover de una vez. Habla con quien hace el mantenimiento.",
+      "tooManyFutureSessions": "Este servicio tiene más consultas por hacer de las que se pueden mover de una vez. Habla con quien hace el mantenimiento.",
       "failed": "No se pudo unir. Inténtalo de nuevo."
     },
-    "pastAtLeast": "más de {{count}} consultas ya realizadas se quedan donde están",
-    "tooMany": "Este servicio tiene más consultas por realizar de las que se pueden mover de una vez. Así no se puede unir."
+    "pastAtLeast": "más de {{count}} consultas ya hechas se quedan donde están",
+    "tooMany": "Este servicio tiene más consultas por hacer de las que se pueden mover de una vez. Así no se puede unir."
   }
 }

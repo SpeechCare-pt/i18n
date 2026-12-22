@@ -1,7 +1,7 @@
 {
-  "title": "Clientes",
+  "title": "Pacientes",
   "search": {
-    "label": "Buscar clientes",
+    "label": "Buscar pacientes",
     "placeholder": "Nombre o nº de historia",
     "tooShort": "Escribe al menos 2 caracteres.",
     "clear": "Borrar búsqueda"
@@ -10,7 +10,7 @@
     "capped": "Mostrando los primeros {{count}} resultados. Afina la búsqueda para encontrar otro."
   },
   "empty": {
-    "title": "Todavía no hay clientes",
+    "title": "Todavía no hay pacientes",
     "body": "En cuanto existan fichas en esta organización, aparecerán aquí."
   },
   "emptyCaseload": {
@@ -43,7 +43,7 @@
   },
   "unknown": "Sin registro",
   "record": {
-    "back": "Volver a clientes",
+    "back": "Volver a pacientes",
     "institution": {
       "label": "Institución",
       "none": "Paga la familia",
@@ -200,17 +200,17 @@
       "end": "Quitar del equipo",
       "leave": "Salir del equipo",
       "confirmTitle": "¿Quitar a {{name}} del equipo de atención?",
-      "confirmTitleSelf": "¿Salir del equipo de atención de este niño?",
-      "confirmBody": "Deja de ver a este niño en su lista y pierde el acceso a las notas que le dio la reserva. Los accesos dados a mano se mantienen. Queda registrado en el historial. Si vuelven a reservarle, vuelve al equipo.",
-      "confirmBodySelf": "Dejas de ver a este niño en tu lista y de leer las notas que te dio la reserva. Para volver, recepción tiene que reservarte una sesión.",
+      "confirmTitleSelf": "¿Salir del equipo de atención de este paciente?",
+      "confirmBody": "Deja de ver a este paciente en su lista y pierde el acceso a las notas que le dio la reserva. Los accesos dados a mano se mantienen. Queda registrado en el historial. Si vuelven a reservarle, vuelve al equipo.",
+      "confirmBodySelf": "Dejas de ver a este paciente en tu lista y de leer las notas que te dio la reserva. Para volver, recepción tiene que reservarte una sesión.",
       "submit": "Quitar",
       "submitSelf": "Salir",
       "cancel": "Cancelar",
       "done": "{{name}} salió del equipo.",
       "doneSelf": "Saliste del equipo de atención.",
-      "hasFutureSessions_one": "Todavía tiene una sesión reservada con este niño, el {{date}}. Cancélala o pásala a otro terapeuta primero.",
-      "hasFutureSessions_other": "Todavía tiene {{count}} sesiones reservadas con este niño, la próxima el {{date}}. Cancélalas o pásalas a otro terapeuta primero.",
-      "hasFutureSessionsMany": "Todavía tiene más de {{count}} sesiones reservadas con este niño, la próxima el {{date}}. Cancélalas o pásalas a otro terapeuta primero.",
+      "hasFutureSessions_one": "Todavía tiene una sesión reservada con este paciente, el {{date}}. Cancélala o pásala a otro terapeuta primero.",
+      "hasFutureSessions_other": "Todavía tiene {{count}} sesiones reservadas con este paciente, la próxima el {{date}}. Cancélalas o pásalas a otro terapeuta primero.",
+      "hasFutureSessionsMany": "Todavía tiene más de {{count}} sesiones reservadas con este paciente, la próxima el {{date}}. Cancélalas o pásalas a otro terapeuta primero.",
       "notOnTeam": "Ya no está en el equipo.",
       "notAllowed": "No tienes permiso para quitar personas de este equipo.",
       "failed": "No se pudo quitar. Inténtalo de nuevo."
@@ -227,7 +227,7 @@
         "title": "Acceder por urgencia",
         "body": "Escribe por qué lo necesitas. El acceso dura 8 horas, queda en el registro y la coordinación lo ve.",
         "label": "Motivo",
-        "placeholder": "Ej.: niño en crisis en la sala de espera, terapeuta ausente",
+        "placeholder": "Ej.: paciente en crisis en la sala de espera, terapeuta ausente",
         "submit": "Acceder",
         "cancel": "Cancelar",
         "tooShort": "Escribe al menos {{count}} caracteres.",
@@ -281,7 +281,7 @@
     "requestedSubject": "Especialidad solicitada",
     "accessRequest": {
       "title": "Solicitudes de acceso",
-      "hint": "La familia pide todo lo que la clínica guarda sobre el niño. El plazo es de un mes desde la recepción.",
+      "hint": "La familia pide todo lo que la clínica guarda sobre el paciente. El plazo es de un mes desde la recepción.",
       "new": "Nueva solicitud",
       "empty": "Todavía no hay solicitudes de acceso.",
       "open": "Abrir solicitud",
@@ -351,7 +351,7 @@
         },
         "confirm": {
           "title": "Confirmación",
-          "body": "El archivo lleva todo el expediente del niño. Antes de generarlo, otra persona de la dirección o de la administración lee la verificación de identidad y confirma la solicitud.",
+          "body": "El archivo lleva todo el expediente del paciente. Antes de generarlo, otra persona de la dirección o de la administración lee la verificación de identidad y confirma la solicitud.",
           "button": "Confirmar solicitud",
           "confirming": "Confirmando…",
           "waitsForOther": "Registraste esta solicitud, así que la confirmación tiene que venir de otra persona de la dirección o de la administración. Quien puede confirmarla la ve en Paneles, en las solicitudes de acceso abiertas.",
@@ -444,9 +444,9 @@
           "billingArrangement": "Forma de cobro",
           "birthdate": "Fecha de nacimiento",
           "byName": "Por",
-          "cancellationFee": "Tarifa de cancelación",
-          "cancellationNote": "Nota de la cancelación",
-          "cancellationReason": "Motivo de la cancelación",
+          "cancellationFee": "Tarifa de anulación",
+          "cancellationNote": "Nota de la anulación",
+          "cancellationReason": "Motivo de la anulación",
           "changedAt": "Cambiado el",
           "channel": "Canal",
           "chargeId": "Cuenta n.º",
@@ -596,8 +596,8 @@
           "bookingError": "error de reserva",
           "breakGlass": "acceso por urgencia",
           "cancel": "canceló",
-          "cancellationFee": "tarifa de cancelación",
-          "cancelled": "cancelada",
+          "cancellationFee": "tarifa de anulación",
+          "cancelled": "anulada",
           "card": "tarjeta",
           "careProvision": "Prestación de cuidados",
           "cash": "efectivo",
@@ -607,7 +607,7 @@
           "clinicalEntry": "registro clínico",
           "clinicalOwner": "responsable clínico",
           "closed": "cerrado",
-          "completed": "realizada",
+          "completed": "hecha",
           "confirmed": "confirmada",
           "consent": "consentimiento",
           "consentGrant": "registró consentimiento",
@@ -644,7 +644,7 @@
           "handover": "traspaso de caso",
           "imageUse": "Uso de imagen",
           "inPerson": "en persona",
-          "inProgress": "en curso",
+          "inProgress": "en sesión",
           "inactive": "inactivo",
           "insuranceName": "seguro",
           "insuranceNumber": "n.º del seguro",
@@ -883,7 +883,7 @@
         "self": "La propia persona",
         "other": "Otra persona"
       },
-      "relationshipOther": "Relación con el niño",
+      "relationshipOther": "Relación con el paciente",
       "phone": "Teléfono",
       "email": "Email",
       "hint": "Teléfono o email, al menos uno."
@@ -936,7 +936,7 @@
     "tooManyMembers": "Un hogar tiene como máximo 8 personas.",
     "deskOnly": "Solo recepción y gestión pueden cambiar esto.",
     "alreadySet": "Este campo ya tiene valor. Solo recepción puede cambiarlo.",
-    "notOnCaseload": "Solo quien atiende a este niño puede editar los datos.",
+    "notOnCaseload": "Solo quien atiende a este paciente puede editar los datos.",
     "failed": "No se ha podido guardar. Inténtalo de nuevo.",
     "snsInUse": "Este número de usuario no se puede usar. Pide a recepción que lo verifique.",
     "payerRequired": "Elige primero quién paga, o nadie, antes de retirar al pagador.",
@@ -1045,8 +1045,8 @@
   },
   "legacyDuplicates": {
     "title": "Duplicados del sistema antiguo",
-    "intro": "Fichas del sistema antiguo que pueden ser el mismo niño. Lo que decidas aquí se aplica cuando los datos pasen a SINAIA.",
-    "back": "Volver a Clientes",
+    "intro": "Fichas del sistema antiguo que pueden ser el mismo paciente. Lo que decidas aquí se aplica cuando los datos pasen a SINAIA.",
+    "back": "Volver a Pacientes",
     "progress": "{{decided}} de {{total}} decididos",
     "tier": {
       "samePerson": "Parece la misma persona",

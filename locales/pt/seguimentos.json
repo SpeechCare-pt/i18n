@@ -1,7 +1,7 @@
 {
   "title": "Seguimentos",
   "loading": "A carregar…",
-  "technicianScope": "Só os teus doentes.",
+  "technicianScope": "Só os teus pacientes.",
   "truncated": "A lista é maior do que isto. Estão a faltar seguimentos e as contagens são só dos que aparecem.",
   "countCapped": "{{count}}+",
   "search": "Procurar por nome",
@@ -182,9 +182,9 @@
   "status": {
     "pending": "Por marcar",
     "booked": "Marcada",
-    "done": "Realizada",
-    "cancelled": "Cancelada",
-    "seenDetail": "Realizado, falta o próximo retorno"
+    "done": "Feita",
+    "cancelled": "Anulada",
+    "seenDetail": "Feito, falta o próximo retorno"
   },
   "reassessment": {
     "tab": "Reavaliações por marcar",
@@ -201,8 +201,8 @@
     "actions": {
       "change": "Alterar",
       "cancel": "Cancelar reavaliação",
-      "markDone": "Marcar como realizada",
-      "doneSaved": "Reavaliação marcada como realizada.",
+      "markDone": "Marcar como feita",
+      "doneSaved": "Reavaliação marcada como feita.",
       "cancelSaved": "Reavaliação cancelada."
     },
     "form": {

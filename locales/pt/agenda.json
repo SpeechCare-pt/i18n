@@ -26,8 +26,8 @@
   "status": {
     "pending": "Por confirmar",
     "confirmed": "Marcada",
-    "inProgress": "A decorrer",
-    "completed": "Concluída",
+    "inProgress": "Em sessão",
+    "completed": "Feita",
     "cancelled": "Anulada",
     "noShowPatient": "Faltou",
     "noShowTechnician": "Faltou o terapeuta"
@@ -91,7 +91,7 @@
       "authorise": "Autorizo esta marcação"
     },
     "inArrears": "O mês anterior deste paciente não está regularizado. Fala com a receção.",
-    "notOnCareTeam": "Esta criança não está na tua lista. Fala com a receção para a marcar.",
+    "notOnCareTeam": "Este paciente não está na tua lista. Fala com a receção para o marcar.",
     "mayNotHandOver": "Só a receção marca consultas para outro terapeuta.",
     "arrearsNotAllowed": "Só a receção ou a direção podem autorizar esta marcação.",
     "tooManyOccurrences": "Uma série não pode ter mais de 52 consultas. Escolhe uma data final mais próxima.",
@@ -138,7 +138,7 @@
     "open": "Abrir ficha",
     "confirm": "Confirmar",
     "reschedule": "Remarcar",
-    "complete": "Marcar como realizada",
+    "complete": "Marcar como feita",
     "cancel": "Anular",
     "noShowPatient": "Registar falta",
     "noShowTechnician": "Faltou o terapeuta",
@@ -183,8 +183,8 @@
     "panelTitle": "Série de consultas",
     "from": "A partir de",
     "affectsLabel": "Consultas afetadas",
-    "affects_one": "{{count}} consulta por realizar a partir desta data",
-    "affects_other": "{{count}} consultas por realizar a partir desta data",
+    "affects_one": "{{count}} consulta por fazer a partir desta data",
+    "affects_other": "{{count}} consultas por fazer a partir desta data",
     "moveTherapist": "Passar para outro terapeuta",
     "keepTherapist": "Manter o terapeuta",
     "confirmMove": "Passar as futuras",
@@ -196,7 +196,7 @@
       "moved_one": "{{count}} consulta passou para o novo terapeuta.",
       "moved_other": "{{count}} consultas passaram para o novo terapeuta."
     },
-    "affectsNone": "Nada por realizar a partir desta data.",
+    "affectsNone": "Nada marcado a partir desta data.",
     "absentWeek": "O terapeuta está ausente nesta semana.",
     "closedWeek": "A clínica está fechada neste dia.",
     "include": "Incluir {{when}}"
@@ -249,7 +249,7 @@
     "confirm_other": "Remarcar {{count}} consultas",
     "moved_one": "{{count}} consulta remarcada.",
     "moved_other": "{{count}} consultas remarcadas.",
-    "sessionClosed": "Uma dessas consultas já foi realizada ou anulada. Atualiza a lista e tenta outra vez."
+    "sessionClosed": "Uma dessas consultas já foi feita ou anulada. Atualiza a lista e tenta outra vez."
   },
   "offer": {
     "title": "Oferecer esta vaga",
@@ -302,10 +302,10 @@
     "confirm": "Anular a sessão",
     "saving": "A anular…",
     "cancel": "Voltar",
-    "feeTitle": "Taxa de cancelamento",
+    "feeTitle": "Taxa de anulação",
     "feeCharged": "Taxa de {{amount}}.",
     "feeOn": "{{amount}} sobre a sessão de {{price}}.",
-    "noPolicy": "Sem taxa: ainda não há regra de cancelamento definida.",
+    "noPolicy": "Sem taxa: ainda não há regra de anulação definida.",
     "reasonNotChargeable": "Sem taxa: este motivo nunca é cobrado.",
     "withinNotice": "Sem taxa: avisaram com {{hours}}h de antecedência e a regra pede {{required}}h.",
     "courtesy": "Sem taxa: cortesia. Ficam {{count}} este mês.",
@@ -449,7 +449,7 @@
     "absenceNotApproved": "Esta ausência ainda não foi aprovada.",
     "familyNotOnList": "Esta família não tem sessões afetadas por esta ausência.",
     "targetAbsent": "Esse terapeuta está ausente a essa hora.",
-    "sessionClosed": "Uma dessas sessões já foi realizada ou anulada. Atualiza a lista e tenta outra vez.",
+    "sessionClosed": "Uma dessas sessões já foi feita ou anulada. Atualiza a lista e tenta outra vez.",
     "failed": "Não foi possível. Tenta outra vez."
   },
   "card": {
@@ -503,8 +503,8 @@
     "unlinked": "{{who}} deixou de a marcar como reposição",
     "billedOn": "{{who}} passou a cobrar esta reposição",
     "billedOff": "{{who}} deixou de cobrar esta reposição",
-    "provisionalExpired": "A marcação provisória expirou e foi cancelada sozinha, sem taxa",
-    "prepayUnpaid": "A consulta online não foi paga a tempo e foi cancelada sozinha, sem taxa"
+    "provisionalExpired": "A marcação provisória expirou e foi anulada sozinha, sem taxa",
+    "prepayUnpaid": "A consulta online não foi paga a tempo e foi anulada sozinha, sem taxa"
   },
   "move": {
     "title": "Mover marcação",
@@ -700,7 +700,7 @@
     "change": "Mudar",
     "changeLabel": "Mudar terapeuta, hora ou local",
     "moveHint": "Escolhe outra hora no calendário ou muda aqui.",
-    "client": "Cliente",
+    "client": "Paciente",
     "kind": "Tipo de sessão",
     "kindPlaceholder": "Escolher tipo de sessão",
     "firstTime": "É a primeira vez de {{client}} com {{therapist}}.",
@@ -719,7 +719,7 @@
     "moveTo": "Mudar para {{day}} às {{time}}",
     "today": "hoje",
     "missing": {
-      "client": "Falta escolher o cliente",
+      "client": "Falta escolher o paciente",
       "therapist": "Falta escolher o terapeuta",
       "reason": "Falta o motivo da consulta",
       "authorise": "Falta autorizar a marcação",

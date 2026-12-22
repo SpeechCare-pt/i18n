@@ -3,14 +3,14 @@
     "title": "Assiduidade",
     "period": "Período",
     "periodDays": "{{count}} dias",
-    "familySide": "Faltas e desmarcações da família",
-    "clinicSide": "Desmarcadas pela clínica",
-    "unclassified": "Desmarcações sem motivo",
-    "held": "Sessões realizadas",
-    "familySideHint": "Faltas registadas e desmarcações da família com motivo.",
+    "familySide": "Faltas e anulações da família",
+    "clinicSide": "Anuladas pela clínica",
+    "unclassified": "Anulações sem motivo",
+    "held": "Sessões feitas",
+    "familySideHint": "Faltas registadas e anulações da família com motivo.",
     "clinicSideHint": "Motivos da clínica e faltas do terapeuta. Não contam contra o paciente.",
     "unclassifiedHint": "Não sabemos de quem foram.",
-    "caption": "Só contam as faltas registadas como falta e as desmarcações da família com motivo. As desmarcações sem motivo (sobretudo histórico anterior à migração e séries terminadas) não sabemos de quem foram.",
+    "caption": "Só contam as faltas registadas como falta e as anulações da família com motivo. As anulações sem motivo (sobretudo histórico anterior à migração e séries terminadas) não sabemos de quem foram.",
     "assiduidade": "Assiduidade: {{value}}%",
     "assiduidadeRange": "Assiduidade: entre {{low}}% e {{high}}%",
     "assiduidadeNone": "Assiduidade: sem sessões marcadas neste período.",
@@ -19,8 +19,8 @@
     "calledOff": "Sessões que não aconteceram",
     "bucket": {
       "missed": "Falta do paciente",
-      "familyCalledOff": "Desmarcada pela família",
-      "clinicCalledOff": "Desmarcada pela clínica",
+      "familyCalledOff": "Anulada pela família",
+      "clinicCalledOff": "Anulada pela clínica",
       "unclassified": "Sem motivo registado"
     },
     "level": {
@@ -29,15 +29,15 @@
       "warning": "Aviso",
       "conversation": "Conversa com a coordenação",
       "suspension": "Suspensão da série",
-      "window_zero": "Nenhuma falta nem desmarcação da família nos últimos {{days}} dias",
-      "window_one": "{{count}} falta ou desmarcação da família nos últimos {{days}} dias",
-      "window_other": "{{count}} faltas ou desmarcações da família nos últimos {{days}} dias",
+      "window_zero": "Nenhuma falta nem anulação da família nos últimos {{days}} dias",
+      "window_one": "{{count}} falta ou anulação da família nos últimos {{days}} dias",
+      "window_other": "{{count}} faltas ou anulações da família nos últimos {{days}} dias",
       "noPolicy": "A clínica ainda não definiu os níveis de escalada."
     }
   },
   "policy": {
     "title": "Níveis de escalada",
-    "hint": "Quantas faltas e desmarcações da família, dentro do período, levam a cada nível. A suspensão da série continua a ser decidida por uma pessoa.",
+    "hint": "Quantas faltas e anulações da família, dentro do período, levam a cada nível. A suspensão da série continua a ser decidida por uma pessoa.",
     "windowDays": "Período, em dias",
     "warnAt": "Aviso a partir de",
     "conversationAt": "Conversa com a coordenação a partir de",
@@ -81,7 +81,7 @@
     "linksTruncated": "Nem todas as repostas foram procuradas, por isso algumas contam como perdidas.",
     "namesTruncated": "Nem todos os serviços e nomes foram lidos, por isso falta valor ou nome em algumas linhas.",
     "truncatedStatus": {
-      "cancelled": "desmarcadas",
+      "cancelled": "anuladas",
       "noShowPatient": "faltas do paciente",
       "noShowTechnician": "faltas do terapeuta"
     },
@@ -113,9 +113,9 @@
       "objectiveStalled": "Um objetivo sem progresso nas últimas 3 sessões",
       "staleEpisode": "Episódio aberto sem sessões há muito tempo"
     },
-    "detail_zero": "Nenhuma realizada, {{family}} da família, {{unclassified}} sem motivo",
-    "detail_one": "{{count}} realizada, {{family}} da família, {{unclassified}} sem motivo",
-    "detail_other": "{{count}} realizadas, {{family}} da família, {{unclassified}} sem motivo",
+    "detail_zero": "Nenhuma feita, {{family}} da família, {{unclassified}} sem motivo",
+    "detail_one": "{{count}} feita, {{family}} da família, {{unclassified}} sem motivo",
+    "detail_other": "{{count}} feitas, {{family}} da família, {{unclassified}} sem motivo",
     "lastSeen_zero": "Última sessão hoje",
     "lastSeen_one": "Última sessão há {{count}} dia",
     "lastSeen_other": "Última sessão há {{count}} dias",

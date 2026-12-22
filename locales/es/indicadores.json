@@ -20,14 +20,14 @@
   },
   "loading": "Cargando…",
   "tiles": {
-    "held": "Realizadas",
+    "held": "Hechas",
     "upcoming": "Previstas",
     "unresolved": "Por cerrar",
-    "cancelled": "Canceladas",
+    "cancelled": "Anuladas",
     "missed": "Faltas",
-    "cancelRate": "Tasa de cancelación",
-    "cancelRateOf": "Tasa de cancelación del {{rate}}",
-    "hours": "Horas realizadas",
+    "cancelRate": "Tasa de anulación",
+    "cancelRateOf": "Tasa de anulación del {{rate}}",
+    "hours": "Horas dadas",
     "patients": "Pacientes con sesión",
     "patientsByMonth": "Pacientes con sesión, por mes",
     "open": "Ver la lista",
@@ -59,10 +59,10 @@
     "room": "Por sala",
     "columns": {
       "name": "Nombre",
-      "held": "Realizadas",
-      "cancelled": "Canceladas",
+      "held": "Hechas",
+      "cancelled": "Anuladas",
       "missed": "Faltas",
-      "rate": "Tasa de cancelación",
+      "rate": "Tasa de anulación",
       "value": "Valor",
       "occupancy": "Ocupación",
       "free": "Horas libres",
@@ -74,7 +74,7 @@
     "noService": "Sin servicio",
     "noRoom": "Sin sala",
     "empty": "Sin sesiones en este periodo.",
-    "countsOnly": "La especialidad y el servicio solo tienen recuentos: no abren la lista, para no decir qué niños están en qué especialidad."
+    "countsOnly": "La especialidad y el servicio solo tienen recuentos: no abren la lista, para no decir qué pacientes están en qué especialidad."
   },
   "rooms": {
     "pickSite": "Elige una sede para ver las salas.",
@@ -85,23 +85,23 @@
     "technicianOccupancy": "Ocupación por profesional"
   },
   "notes": {
-    "catalogueValue": "El valor es el precio de catálogo de las sesiones realizadas. No es facturación.",
+    "catalogueValue": "El valor es el precio de catálogo de las sesiones hechas. No es facturación.",
     "received": "Recibido: cobros liquidados en el periodo, sin los pagos parciales de cobros aún abiertos.",
     "holidays": "Los festivos no están descontados, así que la ocupación de un mes con festivo queda algo por debajo de la real.",
-    "patients": "Pacientes con al menos una sesión realizada en el mes. En un trimestre, cada mes cuenta aparte."
+    "patients": "Pacientes con al menos una sesión hecha en el mes. En un trimestre, cada mes cuenta aparte."
   },
   "truncated": "El mes tiene más sesiones de las que lee la página, así que las cifras son como mínimo estas.",
   "namesTruncated": "Hay más servicios, profesionales o sedes de los que la página nombra. Pueden faltar algunos valores o nombres.",
-  "withoutValue_one": "{{count}} sesión realizada sin servicio, que cuenta con valor 0.",
-  "withoutValue_other": "{{count}} sesiones realizadas sin servicio, que cuentan con valor 0.",
+  "withoutValue_one": "{{count}} sesión hecha sin servicio, que cuenta con valor 0.",
+  "withoutValue_other": "{{count}} sesiones hechas sin servicio, que cuentan con valor 0.",
   "hours": "{{hours}} h",
   "drill": {
     "titleOf": {
-      "held": "Sesiones realizadas",
+      "held": "Sesiones hechas",
       "upcoming": "Sesiones previstas",
       "unresolved": "Sesiones por cerrar",
       "missed": "Faltas",
-      "cancelled": "Sesiones canceladas"
+      "cancelled": "Sesiones anuladas"
     },
     "close": "Cerrar",
     "loading": "Cargando…",
@@ -115,11 +115,11 @@
       "status": "Estado"
     },
     "status": {
-      "held": "Realizada",
+      "held": "Hecha",
       "upcoming": "Prevista",
       "unresolved": "Por cerrar",
       "missed": "Falta",
-      "cancelled": "Cancelada"
+      "cancelled": "Anulada"
     }
   },
   "course": {
@@ -139,7 +139,7 @@
       "meanSessions": "Sesiones de media"
     },
     "ends": {
-      "title": "Sesiones realizadas al terminar",
+      "title": "Sesiones hechas al terminar",
       "b1": "1 a 4",
       "b2": "5 a 12",
       "b3": "13 a 24",
@@ -193,14 +193,14 @@
       "meanDays": "Duración media (días)",
       "peak": "Abandono más frecuente"
     },
-    "caveat": "Un acompañamiento cuenta como todavía en curso en un punto cuando tuvo una sesión realizada después de él, y solo entra en el porcentaje cuando ya ha pasado tiempo suficiente para saberlo. El 1.º mes incluye a niños que solo vinieron a la evaluación (ver \"Continuidad tras la evaluación\"). Los acompañamientos migrados nunca tienen motivo de salida, así que todos sus abandonos aparecen como \"sin sesiones desde hace más de 90 días\". Un acompañamiento migrado cuenta en la especialidad de su línea de atención, así que una sesión de otra especialidad en esa línea cuenta para la de la línea. Un acompañamiento en pausa (interrupción sin abandono) no entra en la duración.",
-    "left_out": "Fuera de las cuentas: {{transfers}} cambios de línea, {{noSession}} sin ninguna sesión realizada, {{undetermined}} sin datos suficientes.",
+    "caveat": "Un acompañamiento cuenta como todavía en curso en un punto cuando tuvo una sesión hecha después de él, y solo entra en el porcentaje cuando ya ha pasado tiempo suficiente para saberlo. El 1.º mes incluye a pacientes que solo vinieron a la evaluación (ver \"Continuidad tras la evaluación\"). Los acompañamientos migrados nunca tienen motivo de salida, así que todos sus abandonos aparecen como \"sin sesiones desde hace más de 90 días\". Un acompañamiento migrado cuenta en la especialidad de su línea de atención, así que una sesión de otra especialidad en esa línea cuenta para la de la línea. Un acompañamiento en pausa (interrupción sin abandono) no entra en la duración.",
+    "left_out": "Fuera de las cuentas: {{transfers}} cambios de línea, {{noSession}} sin ninguna sesión hecha, {{undetermined}} sin datos suficientes.",
     "paused_one": "{{count}} en pausa (interrupción), fuera de la duración.",
     "paused_other": "{{count}} en pausa (interrupción), fuera de la duración.",
     "notFiltered": "Este bloque muestra todas las especialidades y no sigue el filtro de especialidad ni de profesional.",
     "truncated": "Hay meses con más inicios de los que lee la página ({{months}}). En esos meses, las cifras son como mínimo estas y los porcentajes solo cubren los primeros {{cap}} inicios.",
     "servicesTruncated": "Algunas sesiones no se pudieron vincular a una especialidad y no cuentan como actividad.",
-    "cohort2023": "En 2023 el sistema anterior empezó a funcionar y registró como inicio la fecha en que cada niño pasó a él. Los acompañamientos que ya venían de antes aparecen como empezados ese año.",
+    "cohort2023": "En 2023 el sistema anterior empezó a funcionar y registró como inicio la fecha en que cada paciente pasó a él. Los acompañamientos que ya venían de antes aparecen como empezados ese año.",
     "empty": "Todavía no hay acompañamientos con inicio ese año.",
     "loading": "Cargando…"
   },
@@ -222,7 +222,7 @@
   },
   "continuity": {
     "title": "Continuidad tras la evaluación",
-    "intro": "Pacientes evaluados por primera vez. Empezar el seguimiento es tener una sesión realizada, de un servicio que no es de evaluación, en los 90 días siguientes.",
+    "intro": "Pacientes evaluados por primera vez. Empezar el seguimiento es tener una sesión hecha, de un servicio que no es de evaluación, en los 90 días siguientes.",
     "assessed": "Evaluados",
     "started": "Empezaron seguimiento",
     "startedRate": "{{percent}} de los que ya pasaron los 90 días",
@@ -234,8 +234,8 @@
     "atLeast": "al menos {{value}}",
     "noRate": "Hay semanas con más pacientes de los que la página lee, incluso día a día. Se muestran solo los recuentos de las que llegaron completas, como mínimo, y no hay porcentaje.",
     "capped": "Se leen hasta 70 sesiones por paciente. Quien llega al límite sube la media solo hasta ahí, así que la media es como mínimo esta.",
-    "ongoing_one": "{{count}} paciente tiene una sesión reservada después de la última realizada.",
-    "ongoing_other": "{{count}} pacientes tienen una sesión reservada después de la última realizada.",
+    "ongoing_one": "{{count}} paciente tiene una sesión reservada después de la última hecha.",
+    "ongoing_other": "{{count}} pacientes tienen una sesión reservada después de la última hecha.",
     "notNew_one": "{{count}} paciente ya tenía sesiones antes y no cuenta como nuevo.",
     "notNew_other": "{{count}} pacientes ya tenían sesiones antes y no cuentan como nuevos.",
     "differs": "Sigue a los pacientes evaluados desde la evaluación. La duración de los seguimientos más abajo es la media de los que ya terminaron.",
@@ -297,9 +297,9 @@
       "other": "Otro"
     },
     "assessments": "Sesiones de evaluación reservadas",
-    "booked": "Por realizar",
-    "held": "Realizadas",
-    "cancelled": "Canceladas",
+    "booked": "Por hacer",
+    "held": "Hechas",
+    "cancelled": "Anuladas",
     "missed": "Faltas",
     "atLeast": "al menos {{value}}",
     "noServices": "Ningún servicio está marcado como evaluación.",
@@ -309,7 +309,7 @@
   },
   "resources": {
     "title": "Recursos",
-    "note": "Horas libres: horas del mapa de salas menos las reservadas. Productividad: valor de catálogo de las sesiones realizadas por hora del mapa.",
+    "note": "Horas libres: horas del mapa de salas menos las reservadas. Productividad: valor de catálogo de las sesiones hechas por hora del mapa.",
     "productivity": "Productividad: valor de las sesiones",
     "freeHoursValue": "{{hours}} h"
   },

@@ -31,9 +31,9 @@
       "calledIn_zero": "Nenhuma atendida",
       "calledIn_one": "{{count}} atendida",
       "calledIn_other": "{{count}} atendidas",
-      "completed_zero": "Nenhuma concluída",
-      "completed_one": "{{count}} concluída",
-      "completed_other": "{{count}} concluídas",
+      "completed_zero": "Nenhuma feita",
+      "completed_one": "{{count}} feita",
+      "completed_other": "{{count}} feitas",
       "closed_zero": "Nenhuma anulada ou em falta",
       "closed_one": "{{count}} anulada ou em falta",
       "closed_other": "{{count}} anuladas ou em falta"
@@ -45,8 +45,8 @@
   },
   "owed": {
     "label": "Por regularizar",
-    "people_one": "{{count}} criança",
-    "people_other": "{{count}} crianças",
+    "people_one": "{{count}} paciente",
+    "people_other": "{{count}} pacientes",
     "oldest": "A mais antiga espera {{age}}.",
     "none": "Ninguém tem valores por regularizar.",
     "open": "Abrir cobrança",
@@ -87,7 +87,7 @@
     "overdue_other": "{{count}} atrasadas"
   },
   "sides": {
-    "title": "Os teus cancelamentos e faltas",
+    "title": "As tuas anulações e faltas",
     "hint": "Últimos {{days}} dias, por quem ficou a falha."
   }
 }

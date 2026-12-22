@@ -24,9 +24,9 @@
   },
   "sessions": {
     "label": "Sessões",
-    "held_zero": "{{value}} realizadas",
-    "held_one": "{{value}} realizada",
-    "held_other": "{{value}} realizadas",
+    "held_zero": "{{value}} feitas",
+    "held_one": "{{value}} feita",
+    "held_other": "{{value}} feitas",
     "booked_zero": "{{value}} marcadas",
     "booked_one": "{{value}} marcada",
     "booked_other": "{{value}} marcadas",
