@@ -34,7 +34,8 @@
     "pedidos": "Evaluaciones",
     "prazos": "Plazos",
     "automacoes": "Automatizaciones",
-    "gestao": "Gestión"
+    "gestao": "Gestión",
+    "mensagens": "Mensajes"
   },
   "search": "Buscar…",
   "orgLabel": "Organización",
@@ -176,5 +177,7 @@
   },
   "todoBadge_zero": "Nada por hacer hoy",
   "todoBadge_one": "{{count}} cosa por hacer hoy",
-  "todoBadge_other": "{{count}} cosas por hacer hoy"
+  "todoBadge_other": "{{count}} cosas por hacer hoy",
+  "chatBadge_one": "{{count}} conversación con mensajes sin leer",
+  "chatBadge_other": "{{count}} conversaciones con mensajes sin leer"
 }
