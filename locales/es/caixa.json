@@ -1,5 +1,77 @@
 {
   "title": "Caja",
+  "fecho": {
+    "title": "Cerrar la caja",
+    "openTitle": "Abrir la caja",
+    "openedYou": "{{place}}, {{day}}. Abriste con {{amount}}.",
+    "openedOther": "{{place}}, {{day}}. {{name}} abrió con {{amount}}.",
+    "which": "¿Qué caja?",
+    "count": {
+      "title": "Cuenta el efectivo",
+      "should": "Debería haber",
+      "counted": "Contaste",
+      "difference": "Diferencia",
+      "why": "¿Por qué?",
+      "label": "Efectivo contado",
+      "whyFor": "Por qué hay diferencia, {{method}}",
+      "right": "Correcto",
+      "short": "Faltan {{amount}}",
+      "over": "Sobran {{amount}}",
+      "opening": "{{amount}} de la apertura",
+      "in": "más {{amount}} cobrados",
+      "out": "menos {{amount}} que salieron",
+      "outFor": "menos {{amount}} ({{reason}})"
+    },
+    "see": "Ver lo que entró y salió",
+    "takeOut": "Registrar salida de dinero",
+    "terminals": {
+      "title": "Confirma los terminales",
+      "at": "En el terminal",
+      "matches": "Coincide",
+      "matchesFor": "Coincide, {{method}}",
+      "other": "Otro importe",
+      "otherFor": "Otro importe, {{method}}",
+      "amount": "Importe en el terminal, {{method}}",
+      "toConfirm": "Por confirmar",
+      "noTransfers": "Sin transferencias hoy.",
+      "none": "Hoy no entró nada por terminal ni por transferencia."
+    },
+    "methods": {
+      "cash": "Efectivo",
+      "card": "Tarjeta",
+      "mbway": "MB WAY",
+      "multibanco": "Referencia Multibanco",
+      "transfer": "Transferencia"
+    },
+    "unpaid": {
+      "title": "Sesiones de hoy por pagar",
+      "why": "¿Por qué quedan por pagar?",
+      "whyFor": "Por qué queda por pagar, {{name}}",
+      "row": "{{time}} con {{name}}",
+      "rowAmount": "{{time}} con {{name}}, {{amount}}",
+      "receive": "Cobrar",
+      "cancel": "Cancelar"
+    },
+    "missing": {
+      "count": "Falta contar el efectivo.",
+      "why": "Falta decir por qué hay diferencia.",
+      "confirm": "Falta confirmar {{methods}}.",
+      "unpaid_one": "Falta decir por qué queda una sesión por pagar.",
+      "unpaid_other": "Falta decir por qué quedan {{count}} sesiones por pagar.",
+      "dayReason": "Falta decir por qué quedan sesiones por pagar.",
+      "methods": {
+        "card": "la tarjeta",
+        "mbway": "MB WAY",
+        "multibanco": "la referencia Multibanco",
+        "transfer": "las transferencias"
+      }
+    },
+    "final": "Una vez cerrada no se puede cambiar.",
+    "submit": "Cerrar la caja",
+    "done": "Caja cerrada.",
+    "earlier": "Cajas anteriores",
+    "another": "Abrir otra caja"
+  },
   "unit": "Unidad",
   "loading": "Cargando…",
   "noneOpen": "No hay caja abierta en esta unidad. Sin caja abierta no se registran cobros en efectivo.",
