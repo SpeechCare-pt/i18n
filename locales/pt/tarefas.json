@@ -159,7 +159,8 @@
       "due": "Responde até às {{time}}.",
       "call": "Ligar",
       "later_one": "uma avaliação nova",
-      "later_other": "{{count}} avaliações novas"
+      "later_other": "{{count}} avaliações novas",
+      "email": "Escrever email"
     },
     "consents": {
       "title_one": "Pedir um consentimento",
@@ -218,7 +219,9 @@
       "deadlines_one": "uma vaga ou pagamento com prazo a acabar",
       "deadlines_other": "{{count}} vagas ou pagamentos com prazo a acabar",
       "expired_one": "um pedido de pagamento expirado",
-      "expired_other": "{{count}} pedidos de pagamento expirados"
+      "expired_other": "{{count}} pedidos de pagamento expirados",
+      "untold_one": "uma família por avisar de uma ausência",
+      "untold_other": "{{count}} famílias por avisar de ausências"
     }
   },
   "mytodo": {

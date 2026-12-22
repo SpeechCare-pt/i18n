@@ -282,6 +282,7 @@
       "mbway": "por MB WAY",
       "cash": "em dinheiro",
       "transfer": "por transferência"
-    }
+    },
+    "inAll": "Ao todo, a família deve {{total}}."
   }
 }

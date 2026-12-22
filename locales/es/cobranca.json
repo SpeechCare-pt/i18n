@@ -1,10 +1,10 @@
 {
   "title": "Cobros",
   "familias": {
-    "summary_one": "{{count}} familia debe {{total}}",
-    "summary_other": "{{count}} familias deben {{total}}",
-    "summaryNoTotal_one": "{{count}} familia con importes por pagar",
-    "summaryNoTotal_other": "{{count}} familias con importes por pagar",
+    "summary_one": "{{count}} paciente con {{total}} por pagar.",
+    "summary_other": "{{count}} pacientes con {{total}} por pagar.",
+    "summaryNoTotal_one": "{{count}} paciente con importes por pagar.",
+    "summaryNoTotal_other": "{{count}} pacientes con importes por pagar.",
     "search": "Buscar en esta lista",
     "none": "Nadie en esta lista con «{{term}}».",
     "today": "Vienen hoy y deben",
@@ -26,7 +26,10 @@
     "noPrice": "sin precio",
     "pickOne": "Elige qué paga.",
     "options": "Más opciones",
-    "optionsHint": "Esto no pone dinero en la caja."
+    "optionsHint": "Esto no pone dinero en la caja.",
+    "includesSchools": "Incluye {{amount}} de colegios e instituciones.",
+    "dueToday": "{{due}} hoy",
+    "inAll": "{{total}} en total"
   },
   "summary_one": "{{count}} paciente con {{total}} pendientes",
   "summary_other": "{{count}} pacientes con {{total}} pendientes",
@@ -111,7 +114,7 @@
     "title": "A cobrar a instituciones",
     "subtitle_one": "{{count}} institución con importes a su nombre",
     "subtitle_other": "{{count}} instituciones con importes a su nombre",
-    "note": "Estos importes también aparecen arriba, en el paciente al que pertenece la consulta.",
+    "note": "Paga la institución, no la familia. Pulsa en un paciente para ver sus cobros.",
     "children_one": "{{count}} paciente",
     "children_other": "{{count}} pacientes",
     "charges_one": "{{count}} importe",

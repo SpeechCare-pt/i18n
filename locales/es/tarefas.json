@@ -159,7 +159,8 @@
       "due": "Responde antes de las {{time}}.",
       "call": "Llamar",
       "later_one": "una evaluación nueva",
-      "later_other": "{{count}} evaluaciones nuevas"
+      "later_other": "{{count}} evaluaciones nuevas",
+      "email": "Escribir email"
     },
     "consents": {
       "title_one": "Pedir un consentimiento",
@@ -218,7 +219,9 @@
       "deadlines_one": "un hueco o pago con plazo a punto de acabar",
       "deadlines_other": "{{count}} huecos o pagos con plazo a punto de acabar",
       "expired_one": "una petición de pago caducada",
-      "expired_other": "{{count}} peticiones de pago caducadas"
+      "expired_other": "{{count}} peticiones de pago caducadas",
+      "untold_one": "una familia por avisar de una ausencia",
+      "untold_other": "{{count}} familias por avisar de ausencias"
     }
   },
   "mytodo": {
