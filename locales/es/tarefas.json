@@ -243,6 +243,13 @@
     "reply": "Responder",
     "replyLabel": "Tu respuesta",
     "send": "Enviar",
-    "requests": "Ver mis peticiones"
+    "requests": "Ver mis peticiones",
+    "rebook_one": "Reprogramar a un niño que faltó",
+    "rebook_other": "Reprogramar a {{count}} niños que faltaron",
+    "rebookSee": "Ver a quién falta reprogramar",
+    "toBook_one": "Un niño tuyo pendiente de cita",
+    "toBook_other": "{{count}} niños tuyos pendientes de cita",
+    "toBookSee": "Ver quién espera cita",
+    "see": "Ver"
   }
 }

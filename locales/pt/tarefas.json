@@ -243,6 +243,13 @@
     "reply": "Responder",
     "replyLabel": "A tua resposta",
     "send": "Enviar",
-    "requests": "Ver os meus pedidos"
+    "requests": "Ver os meus pedidos",
+    "rebook_one": "Remarcar uma criança que faltou",
+    "rebook_other": "Remarcar {{count}} crianças que faltaram",
+    "rebookSee": "Ver quem falta remarcar",
+    "toBook_one": "Uma criança tua à espera de marcação",
+    "toBook_other": "{{count}} crianças tuas à espera de marcação",
+    "toBookSee": "Ver quem espera marcação",
+    "see": "Ver"
   }
 }
