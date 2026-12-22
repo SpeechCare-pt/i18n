@@ -32,6 +32,7 @@
     "expired": "Este convite expirou. Peça um novo à clínica.",
     "inviterGone": "Quem lhe enviou este convite já não o pode dar. Peça um novo à clínica.",
     "reactivationNotAllowed": "Já trabalhou nesta clínica e quem lhe enviou o convite não lhe pode voltar a dar acesso. Peça um novo convite à clínica.",
-    "wrong_email": "Este convite é para outro email. Entre com o email para onde o recebeu."
+    "wrong_email": "Este convite é para outro email. Entre com o email para onde o recebeu.",
+    "staffConflict": "Este email já está ligado a outra pessoa na clínica. Fale com a clínica, que resolve com a equipa do SINAIA."
   }
 }
