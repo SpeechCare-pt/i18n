@@ -36,7 +36,7 @@
     "ageMin": "Desde los",
     "ageMax": "Hasta los",
     "scales": "Lo que se registra",
-    "scalesHint": "Cada línea es una puntuación. Es por estos nombres que dos aplicaciones se comparan.",
+    "scalesHint": "Cada línea es una puntuación. Con estos nombres se comparan dos aplicaciones.",
     "scaleKey": "Código",
     "scaleName": "Nombre",
     "scaleKind": "Tipo",
@@ -70,7 +70,10 @@
     "tooManyScales": "Son demasiadas puntuaciones. El límite es {{limit}}.",
     "notFromThisPractice": "Solo quien trabaja en esta clínica puede marcarse.",
     "instrumentIsShared": "Este instrumento es común a todas las clínicas y no se cambia desde aquí.",
-    "failed": "No se ha podido guardar. Inténtalo otra vez."
+    "failed": "No se ha podido guardar. Inténtalo otra vez.",
+    "noSpecialty": "No tienes ninguna especialidad registrada, por eso no puedes escribir en el registro clínico. Pide a coordinación que la añada.",
+    "chooseSpecialty": "Elige la especialidad.",
+    "specialtyNotYours": "Esa no es una de tus especialidades."
   },
   "record": {
     "mode": "Lo que estás registrando",

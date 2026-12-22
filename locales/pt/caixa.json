@@ -140,7 +140,7 @@
     "submit": "Registar",
     "cancel": "Cancelar",
     "reasonRequired": "O dinheiro que sai tem de dizer porquê.",
-    "tillClosed": "Esta caixa está fechada. A correcção entra na caixa seguinte, com referência a esta.",
+    "tillClosed": "Esta caixa está fechada. A correção entra na caixa seguinte, com referência a esta.",
     "failed": "Não foi possível registar. Tenta outra vez.",
     "sessionOption": "{{date}} às {{time}}, com {{name}}",
     "sessionOwed": "falta {{amount}}",

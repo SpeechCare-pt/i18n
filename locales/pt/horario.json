@@ -90,7 +90,8 @@
     "datesPassed": "As datas já passaram",
     "tooLong": "Uma ausência não pode ter mais de um ano.",
     "overlaps": "Já há uma ausência neste período.",
-    "cannotDecideOwn": "Não podes aprovar o teu próprio pedido."
+    "cannotDecideOwn": "Não podes aprovar o teu próprio pedido.",
+    "endsBefore": "O fim é antes do início. Muda uma das datas ou horas."
   },
   "personalCalendar": {
     "title": "Calendário pessoal",
@@ -140,7 +141,9 @@
     "waits": "A direção tem de aprovar. Até lá, a agenda não muda e as famílias não são avisadas.",
     "soon": "A receção é avisada já.",
     "ask": "Pedir {{when}}",
-    "asked": "Pedido enviado. A direção vai responder.",
-    "record": "Registar"
+    "asked": "Pedido enviado: {{when}}. A direção vai responder. Podes vê-lo em Horário, como «Por aprovar».",
+    "record": "Registar",
+    "recorded": "Ausência registada: {{when}}.",
+    "close": "Fechar"
   }
 }

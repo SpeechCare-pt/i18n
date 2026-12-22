@@ -30,7 +30,8 @@
     "completed": "Hecha",
     "cancelled": "Anulada",
     "noShowPatient": "No asistió",
-    "noShowTechnician": "No asistió el terapeuta"
+    "noShowTechnician": "No asistió el terapeuta",
+    "seen": "Atendida"
   },
   "timeline": "Horario del día",
   "now": "Ahora",
@@ -609,7 +610,23 @@
   "holiday": {
     "shade": "Festivo: {{names}}",
     "municipal": "Festivo municipal, la unidad abre",
-    "noData": "Calendario de {{calendar}} sin datos para {{year}}"
+    "noData": "Calendario de {{calendar}} sin datos para {{year}}",
+    "names": {
+      "ano-novo": "Año Nuevo",
+      "dia-da-liberdade": "Día de la Libertad",
+      "dia-do-trabalhador": "Día del Trabajador",
+      "dia-de-portugal": "Día de Portugal",
+      "assuncao-de-nossa-senhora": "Asunción de la Virgen",
+      "implantacao-da-republica": "Implantación de la República",
+      "todos-os-santos": "Todos los Santos",
+      "restauracao-da-independencia": "Restauración de la Independencia",
+      "imaculada-conceicao": "Inmaculada Concepción",
+      "natal": "Navidad",
+      "sexta-feira-santa": "Viernes Santo",
+      "corpo-de-deus": "Corpus Christi",
+      "santo-antonio": "San Antonio",
+      "sao-joao": "San Juan"
+    }
   },
   "due": {
     "title": "Por agendar contigo",
@@ -691,7 +708,10 @@
     "lastNote": "Última nota, {{date}}",
     "write": "Escribir nota",
     "ownWhen": "{{day}} a las {{time}}",
-    "ownWhenRoom": "{{day}} a las {{time}}, {{room}}"
+    "ownWhenRoom": "{{day}} a las {{time}}, {{room}}",
+    "noted": "Esta sesión ya tiene tu nota.",
+    "seeNote": "Ver la nota",
+    "missedEarly": "Esta sesión es {{when}}. ¿Registrar ya la falta?"
   },
   "booking": {
     "at": "{{day}} a las {{time}}",

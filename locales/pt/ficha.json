@@ -23,7 +23,9 @@
     "kind": "O que estás a registar?",
     "kindNote": "Nota",
     "kindAssessment": "Avaliação",
-    "kindObjectives": "Objetivos"
+    "kindObjectives": "Objetivos",
+    "filed": "Já guardado nesta sessão",
+    "filedToday": "Já guardado hoje, fora de sessão"
   },
   "last": {
     "left": "Deixaste para hoje",
@@ -31,14 +33,19 @@
     "note": "Última nota, {{date}}",
     "noNoteTitle": "Última nota",
     "noNote": "Ainda não há notas.",
-    "noAccess": "Não tens acesso ao registo clínico deste paciente."
+    "noAccess": "Não tens acesso ao registo clínico deste paciente.",
+    "hidden": "Há notas neste registo que não podes ver."
   },
   "goals": {
     "title": "O que estamos a trabalhar",
     "none": "Ainda não há objetivos.",
     "starting": "A começar",
     "change": "Mudar o plano",
-    "make": "Fazer o plano"
+    "make": "Fazer o plano",
+    "hidden": "Há registos que não podes ver",
+    "paused": "O plano está em pausa.",
+    "ended": "O último plano terminou.",
+    "see": "Ver o plano"
   },
   "debt": {
     "one": "Por pagar {{amount}} de {{since}}.",
