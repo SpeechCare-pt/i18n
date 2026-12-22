@@ -153,7 +153,7 @@
     "callIn": "Marcar atendido",
     "creditSpent": "La familia ya usó el crédito de esta sesión, así que la cita no se puede reponer.",
     "feePaid": "La tasa de cancelación ya está pagada. Deshaz primero ese pago.",
-    "connected": "Se conectó"
+    "connected": "Entró en línea"
   },
   "series": {
     "repeat": "Consulta que se repite",
@@ -674,7 +674,8 @@
     "moreTherapists_one": "terapeuta",
     "moreTherapists_other": "terapeutas",
     "moreDays_one": "día",
-    "moreDays_other": "días"
+    "moreDays_other": "días",
+    "earlier": "Anteriores"
   },
   "state": {
     "done": "hecha",
@@ -690,7 +691,8 @@
     "noConsent": "sin consentimiento",
     "owes": "por pagar {{amount}}",
     "owesUnknown": "por pagar",
-    "left": "el terapeuta ya no está"
+    "left": "el terapeuta ya no está",
+    "late": "todavía no ha llegado"
   },
   "sessionCard": {
     "when": "{{day}} a las {{time}} con {{name}}",
@@ -719,7 +721,8 @@
     "partPaid": "{{amount}}, pagada en parte",
     "noted": "Esta sesión ya tiene tu nota.",
     "seeNote": "Ver la nota",
-    "missedEarly": "Esta sesión es {{when}}. ¿Registrar ya la falta?"
+    "missedEarly": "Esta sesión es {{when}}. ¿Registrar ya la falta?",
+    "thisNote": "Tu nota de esta sesión"
   },
   "booking": {
     "at": "{{day}} a las {{time}}",

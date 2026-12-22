@@ -114,7 +114,8 @@
     "unpaidNote": "Quedó por cobrar: {{note}}",
     "showTill": "Ver la caja",
     "hideTill": "Cerrar",
-    "from": "de {{name}}"
+    "from": "de {{name}}",
+    "session": "sesión del {{date}} a las {{time}}"
   },
   "methods": {
     "cash": "Efectivo",
@@ -292,8 +293,9 @@
       "credit": "con el crédito de la familia"
     },
     "inAll": "En total, la familia debe {{total}}.",
-    "rest": "La familia debe todavía {{amount}}.",
-    "seeRest": "Ver en Cobros"
+    "rest": "Aparte de esta sesión, la familia debe {{amount}}.",
+    "seeRest": "Ver en Cobros",
+    "useCreditHere": "Usar {{amount}} del crédito en esta sesión"
   },
   "undo": {
     "open": "Deshacer",
@@ -315,6 +317,7 @@
     "openFor": "Deshacer el pago de {{amount}} de las {{time}}",
     "alreadyRefunded": "Este dinero ya se devolvió.",
     "undoLaterFirst": "Hay un pago más reciente de esta sesión. Deshaz primero ese.",
-    "line": "Pago deshecho. Motivo: {{reason}}"
+    "line": "Pago deshecho. Motivo: {{reason}}",
+    "credit": "Quedó en crédito"
   }
 }

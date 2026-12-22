@@ -114,7 +114,8 @@
     "unpaidNote": "Ficou por cobrar: {{note}}",
     "showTill": "Ver a caixa",
     "hideTill": "Fechar",
-    "from": "de {{name}}"
+    "from": "de {{name}}",
+    "session": "sessão de {{date}} às {{time}}"
   },
   "methods": {
     "cash": "Numerário",
@@ -292,8 +293,9 @@
       "credit": "com o crédito da família"
     },
     "inAll": "Ao todo, a família deve {{total}}.",
-    "rest": "A família deve ainda {{amount}}.",
-    "seeRest": "Ver na Cobrança"
+    "rest": "Fora esta sessão, a família deve {{amount}}.",
+    "seeRest": "Ver na Cobrança",
+    "useCreditHere": "Usar {{amount}} do crédito nesta sessão"
   },
   "undo": {
     "open": "Desfazer",
@@ -315,6 +317,7 @@
     "openFor": "Desfazer o pagamento de {{amount}} às {{time}}",
     "alreadyRefunded": "Este dinheiro já foi devolvido.",
     "undoLaterFirst": "Há um pagamento mais recente desta sessão. Desfaz primeiro esse.",
-    "line": "Pagamento desfeito. Motivo: {{reason}}"
+    "line": "Pagamento desfeito. Motivo: {{reason}}",
+    "credit": "Ficou em crédito"
   }
 }

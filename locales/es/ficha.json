@@ -141,6 +141,7 @@
     "documents": "Documentos",
     "consents": "Consentimientos",
     "consentsManage": "Gestionar consentimientos",
-    "details": "Datos, contactos y equipo"
+    "details": "Datos, contactos y equipo",
+    "owes": "debe {{amount}}"
   }
 }

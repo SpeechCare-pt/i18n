@@ -32,7 +32,10 @@
     "families_one": "{{count}} familia",
     "families_other": "{{count}} familias",
     "summarySchools_one": "{{total}} por pagar: {{families}} y {{count}} paciente de escuelas ({{amount}}).",
-    "summarySchools_other": "{{total}} por pagar: {{families}} y {{count}} pacientes de escuelas ({{amount}})."
+    "summarySchools_other": "{{total}} por pagar: {{families}} y {{count}} pacientes de escuelas ({{amount}}).",
+    "back": "Volver a la lista",
+    "noPayer": "Sin contacto de quien paga.",
+    "addPayer": "Abrir la ficha"
   },
   "summary_one": "{{count}} paciente con {{total}} pendientes",
   "summary_other": "{{count}} pacientes con {{total}} pendientes",

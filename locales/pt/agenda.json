@@ -153,7 +153,7 @@
     "callIn": "Marcar atendido",
     "creditSpent": "A família já usou o crédito desta sessão, por isso a marcação não pode ser reposta.",
     "feePaid": "A taxa de anulação já foi paga. Desfaz primeiro esse pagamento.",
-    "connected": "Ligou-se"
+    "connected": "Entrou online"
   },
   "series": {
     "repeat": "Consulta que se repete",
@@ -674,7 +674,8 @@
     "moreTherapists_one": "terapeuta",
     "moreTherapists_other": "terapeutas",
     "moreDays_one": "dia",
-    "moreDays_other": "dias"
+    "moreDays_other": "dias",
+    "earlier": "Anteriores"
   },
   "state": {
     "done": "feita",
@@ -690,7 +691,8 @@
     "noConsent": "sem consentimento",
     "owes": "por pagar {{amount}}",
     "owesUnknown": "por pagar",
-    "left": "o terapeuta saiu"
+    "left": "o terapeuta saiu",
+    "late": "ainda não chegou"
   },
   "sessionCard": {
     "when": "{{day}} às {{time}} com {{name}}",
@@ -719,7 +721,8 @@
     "partPaid": "{{amount}}, paga em parte",
     "noted": "Esta sessão já tem a tua nota.",
     "seeNote": "Ver a nota",
-    "missedEarly": "Esta sessão é só {{when}}. Registar já a falta?"
+    "missedEarly": "Esta sessão é só {{when}}. Registar já a falta?",
+    "thisNote": "A tua nota desta sessão"
   },
   "booking": {
     "at": "{{day}} às {{time}}",
@@ -790,9 +793,9 @@
     "confirmFee": "Anular e cobrar {{amount}}",
     "confirmFree": "Anular sem cobrar",
     "confirm": "Anular a sessão",
-    "courtesy_zero": "Sem taxa: usa a cortesia deste mês.",
-    "courtesy_one": "Sem taxa: usa uma cortesia. Fica mais uma este mês.",
-    "courtesy_other": "Sem taxa: usa uma cortesia. Ficam mais {{count}} este mês.",
+    "courtesy_zero": "Não paga: é a anulação sem taxa deste mês.",
+    "courtesy_one": "Não paga: usa uma anulação sem taxa. Fica mais uma este mês.",
+    "courtesy_other": "Não paga: usa uma anulação sem taxa. Ficam mais {{count}} este mês.",
     "paidCredit": "Já pagou {{paid}}. Fica como crédito da família.",
     "paidFee": "Já pagou {{paid}}. A taxa de {{fee}} sai daí e ficam {{left}} de crédito.",
     "paidFeeAll": "Já pagou {{paid}}. A taxa de {{fee}} sai daí.",
