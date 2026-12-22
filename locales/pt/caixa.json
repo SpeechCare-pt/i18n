@@ -154,7 +154,9 @@
     "chargeNoneOpen": "Esta família não tem cobranças em aberto.",
     "exceedsOutstanding": "Isso é mais do que falta nessa cobrança.",
     "chargeNotThisPatient": "Essa cobrança é de outra família.",
-    "refundNotSupported": "Uma saída não pode ficar ligada a uma cobrança."
+    "refundNotSupported": "Uma saída não pode ficar ligada a uma cobrança.",
+    "fromCredit": "Sai do crédito da família ({{amount}})",
+    "creditSpent": "Isso é mais do que o crédito que a família tem."
   },
   "closeTill": {
     "action": "Fechar caixa",
@@ -285,7 +287,8 @@
       "card": "por Multibanco",
       "mbway": "por MB WAY",
       "cash": "em dinheiro",
-      "transfer": "por transferência"
+      "transfer": "por transferência",
+      "credit": "com o crédito da família"
     },
     "inAll": "Ao todo, a família deve {{total}}."
   },
@@ -306,6 +309,8 @@
     "becameCredit": "A sessão foi anulada e o dinheiro já é crédito da família.",
     "chargeNotOpen": "Esta cobrança já foi fechada de outra forma.",
     "failed": "Não foi possível desfazer. Tenta outra vez.",
-    "openFor": "Desfazer o pagamento de {{amount}} às {{time}}"
+    "openFor": "Desfazer o pagamento de {{amount}} às {{time}}",
+    "alreadyRefunded": "Este dinheiro já foi devolvido.",
+    "undoLaterFirst": "Há um pagamento mais recente desta sessão. Desfaz primeiro esse."
   }
 }
