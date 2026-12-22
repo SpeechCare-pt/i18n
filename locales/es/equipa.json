@@ -153,7 +153,8 @@
     "idleTimeoutRange": "Indica un número entero entre 1 y 480.",
     "badEmail": "Este email no parece válido. Revisa la dirección.",
     "failed": "No se pudo completar. Inténtalo de nuevo.",
-    "alreadyInTeam": "Esta persona ya forma parte del equipo con ese rol. No necesita invitación."
+    "alreadyInTeam": "Esta persona ya forma parte del equipo con ese rol. No necesita invitación.",
+    "staffConflict": "Este correo ya está vinculado a otra persona, o a más de una. Comprueba el nombre y el correo. Si son correctos, habla con el equipo de SINAIA antes de usar otro correo, para que la persona no pierda su historial."
   },
   "units": {
     "title": "Unidades: moneda, zona horaria, formato de fecha y festivos",
