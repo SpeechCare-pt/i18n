@@ -154,7 +154,9 @@
     "account": "{{name}}, abrir el menú",
     "at": "{{name}}, {{unit}}",
     "close": "Cerrar",
-    "more": "Más"
+    "more": "Más",
+    "showNames": "Mostrar nombres",
+    "showIcons": "Solo iconos"
   },
   "find": {
     "label": "Buscar cliente",
