@@ -36,7 +36,8 @@
     "owed": "Em dívida",
     "owedNote_one": "{{count}} cliente",
     "owedNote_other": "{{count}} clientes",
-    "mixed": "Em várias moedas"
+    "mixed": "Em várias moedas",
+    "owedNote_zero": "{{count}} clientes"
   },
   "rest": {
     "title": "Mais da gestão",

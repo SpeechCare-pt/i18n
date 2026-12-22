@@ -36,7 +36,8 @@
     "owed": "Por cobrar",
     "owedNote_one": "{{count}} cliente",
     "owedNote_other": "{{count}} clientes",
-    "mixed": "En varias monedas"
+    "mixed": "En varias monedas",
+    "owedNote_zero": "{{count}} clientes"
   },
   "rest": {
     "title": "Más de gestión",

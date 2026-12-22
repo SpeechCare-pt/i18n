@@ -196,7 +196,9 @@
     "openTill": "Abrir la caja",
     "invalid": "Escribe un importe mayor que cero.",
     "tillClosed": "Esa caja se ha cerrado mientras tanto. Elige otra o abre una nueva.",
-    "failed": "No se pudo cobrar. Inténtalo otra vez."
+    "failed": "No se pudo cobrar. Inténtalo otra vez.",
+    "alreadyPaid": "Esto ya está pagado. Cierra y vuelve a abrir para ver lo que falta.",
+    "exceedsOutstanding": "Ya falta menos que esto. Cierra y vuelve a abrir para ver el importe correcto."
   },
   "deposit": {
     "title": "Depósitos en el banco",

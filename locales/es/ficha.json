@@ -44,7 +44,10 @@
     "one": "Por pagar {{amount}} del {{since}}.",
     "many": "Por pagar {{amount}}, desde el {{since}}.",
     "rule": "Tiene que pagar antes de que entre {{name}}.",
-    "take": "Cobrar {{amount}}"
+    "take": "Cobrar {{amount}}",
+    "unknown": "Hay sesiones por pagar desde {{since}}, sin precio definido.",
+    "some": "Por pagar {{amount}} desde {{since}}, más sesiones sin precio definido.",
+    "takeAny": "Cobrar"
   },
   "next": {
     "title": "Próximas sesiones",
