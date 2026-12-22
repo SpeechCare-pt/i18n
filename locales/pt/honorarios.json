@@ -32,7 +32,8 @@
     "payable": "A pagar",
     "base": "Sessões",
     "adjustments": "Ajustes",
-    "adjustmentsEmpty": "Sem ajustes"
+    "adjustmentsEmpty": "Sem ajustes",
+    "withoutIban": "sem IBAN"
   },
   "origin": {
     "therapistAndService": "acordo do profissional para este serviço",
