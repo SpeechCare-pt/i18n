@@ -25,7 +25,6 @@
     "todaySession": "Cobrar también la sesión de hoy",
     "noPrice": "sin precio",
     "pickOne": "Elige qué paga.",
-    "paid": "{{name}}: pago registrado.",
     "options": "Más opciones",
     "optionsHint": "Esto no pone dinero en la caja."
   },
