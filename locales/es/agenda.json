@@ -692,13 +692,13 @@
     "owes": "por pagar {{amount}}",
     "owesUnknown": "por pagar",
     "left": "el terapeuta ya no está",
-    "late": "todavía no ha llegado"
+    "late": "por llegar"
   },
   "sessionCard": {
     "when": "{{day}} a las {{time}} con {{name}}",
     "whenRoom": "{{day}} a las {{time}} con {{name}}, {{room}}",
-    "payAtEnd": "{{amount}} (paga al final)",
-    "payBefore": "{{amount}} (paga antes)",
+    "payAtEnd": "{{amount}}, a pagar al final",
+    "payBefore": "{{amount}}, a pagar antes",
     "toPay": "{{amount}} por pagar",
     "missed": "No vino",
     "entered": "Ha entrado",
