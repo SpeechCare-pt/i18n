@@ -153,7 +153,8 @@
     "backToAgenda": "Voltar à agenda",
     "account": "{{name}}, abrir o menu",
     "at": "{{name}}, {{unit}}",
-    "close": "Fechar"
+    "close": "Fechar",
+    "more": "Mais"
   },
   "find": {
     "label": "Procurar cliente",
