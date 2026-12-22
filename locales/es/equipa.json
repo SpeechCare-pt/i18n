@@ -150,7 +150,8 @@
     "siteNotAllowed": "Esa unidad queda fuera de las tuyas.",
     "idleTimeoutRange": "Indica un número entero entre 1 y 480.",
     "badEmail": "Este email no parece válido. Revisa la dirección.",
-    "failed": "No se pudo completar. Inténtalo de nuevo."
+    "failed": "No se pudo completar. Inténtalo de nuevo.",
+    "alreadyInTeam": "Esta persona ya forma parte del equipo con ese rol. No necesita invitación."
   },
   "units": {
     "title": "Unidades: moneda, zona horaria, formato de fecha y festivos",
@@ -187,5 +188,18 @@
       "notFound": "Esta unidad ya no existe.",
       "failed": "No se pudo guardar. Inténtalo de nuevo."
     }
+  },
+  "back": {
+    "open": "Volver a dar acceso",
+    "role": "¿Con qué rol vuelve?",
+    "submit": "Dar acceso",
+    "done": "{{name}} vuelve a tener acceso."
+  },
+  "waiting": {
+    "title": "Invitaciones por aceptar",
+    "until": "Válida hasta el {{date}}",
+    "cancel": "Cancelar la invitación",
+    "justSent": "Ya se envió hace menos de un minuto.",
+    "cancelled": "Invitación cancelada."
   }
 }
