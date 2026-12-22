@@ -187,5 +187,22 @@
       "notFound": "Esta unidad ya no existe.",
       "failed": "No se pudo guardar. Inténtalo de nuevo."
     }
+  },
+  "alsoSees": {
+    "label": "Lo que ve",
+    "own": "Solo sus pacientes y su agenda.",
+    "edit": "Cambiar lo que ve",
+    "sites": "Ver también las agendas de estas unidades",
+    "except": "Menos las agendas de",
+    "exceptAdd": "Elige una persona",
+    "exceptRemove": "Volver a mostrar a {{name}}",
+    "patients": "Ver también las fichas de los pacientes de estas unidades",
+    "payments": "Ver el precio de cada sesión y si está pagada",
+    "summary": "También ve las agendas de {{sites}}.",
+    "summaryExcept": "También ve las agendas de {{sites}}, menos {{names}}.",
+    "summaryPatients": "Ve las fichas de esas unidades.",
+    "summaryPayments": "Ve el precio y si está pagada.",
+    "save": "Guardar",
+    "cancel": "Cancelar"
   }
 }

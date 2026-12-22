@@ -41,7 +41,8 @@
       "card": "Tarjeta",
       "mbway": "MB WAY",
       "multibanco": "Referencia Multibanco",
-      "transfer": "Transferencia"
+      "transfer": "Transferencia",
+      "credit": "Crédito"
     },
     "unpaid": {
       "title": "Sesiones de hoy por pagar",
@@ -200,7 +201,8 @@
     "tillClosed": "Esa caja se ha cerrado mientras tanto. Elige otra o abre una nueva.",
     "failed": "No se pudo cobrar. Inténtalo otra vez.",
     "alreadyPaid": "Esto ya está pagado. Cierra y vuelve a abrir para ver lo que falta.",
-    "exceedsOutstanding": "Ya falta menos que esto. Cierra y vuelve a abrir para ver el importe correcto."
+    "exceedsOutstanding": "Ya falta menos que esto. Cierra y vuelve a abrir para ver el importe correcto.",
+    "creditSpent": "La familia ya no tiene ese crédito."
   },
   "deposit": {
     "title": "Depósitos en el banco",
@@ -273,6 +275,27 @@
       "mbway": "MB WAY",
       "cash": "Efectivo",
       "transfer": "Transferencia"
-    }
+    },
+    "credit": "Crédito de la familia ({{amount}})",
+    "useCredit": "Usar {{amount}} del crédito"
+  },
+  "undo": {
+    "open": "Deshacer",
+    "why": "¿Por qué se deshace?",
+    "placeholder": "Importe equivocado, familia equivocada…",
+    "submit": "Deshacer el pago",
+    "back": "Volver",
+    "busy": "Deshaciendo…",
+    "undone": "Deshecho",
+    "done": "Pago deshecho.",
+    "reasonRequired": "Escribe por qué.",
+    "undoAfterClose": "La caja ya está cerrada. Solo la dirección puede deshacer este pago.",
+    "noOpenTill": "Abre primero una caja: el dinero sale de la que está abierta ahora.",
+    "alreadyUndone": "Este pago ya se ha deshecho.",
+    "hasDocument": "Este pago ya tiene factura. Hace falta una nota de crédito.",
+    "becameCredit": "La sesión se anuló y el dinero ya es crédito de la familia.",
+    "chargeNotOpen": "Este cobro ya se cerró de otra forma.",
+    "failed": "No se ha podido deshacer. Inténtalo otra vez.",
+    "openFor": "Deshacer el pago de {{amount}} de las {{time}}"
   }
 }

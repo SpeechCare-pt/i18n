@@ -149,7 +149,9 @@
     "record": "Registar consulta",
     "arrived": "Chegou",
     "undoArrival": "Desfazer chegada",
-    "callIn": "Marcar atendido"
+    "callIn": "Marcar atendido",
+    "creditSpent": "A família já usou o crédito desta sessão, por isso a marcação não pode ser reposta.",
+    "feePaid": "A taxa de anulação já foi paga. Desfaz primeiro esse pagamento."
   },
   "series": {
     "repeat": "Consulta que se repete",
@@ -691,7 +693,9 @@
     "lastNote": "Última nota, {{date}}",
     "write": "Escrever nota",
     "ownWhen": "{{day}} às {{time}}",
-    "ownWhenRoom": "{{day}} às {{time}}, {{room}}"
+    "ownWhenRoom": "{{day}} às {{time}}, {{room}}",
+    "paid": "{{amount}}, paga",
+    "partPaid": "{{amount}}, paga em parte"
   },
   "booking": {
     "at": "{{day}} às {{time}}",
@@ -760,6 +764,10 @@
     "confirm": "Anular a sessão",
     "courtesy_zero": "Sem taxa: usa a cortesia deste mês.",
     "courtesy_one": "Sem taxa: usa uma cortesia. Fica mais uma este mês.",
-    "courtesy_other": "Sem taxa: usa uma cortesia. Ficam mais {{count}} este mês."
+    "courtesy_other": "Sem taxa: usa uma cortesia. Ficam mais {{count}} este mês.",
+    "paidCredit": "Já pagou {{paid}}. Fica como crédito da família.",
+    "paidFee": "Já pagou {{paid}}. A taxa de {{fee}} sai daí e ficam {{left}} de crédito.",
+    "paidFeeAll": "Já pagou {{paid}}. A taxa de {{fee}} sai daí.",
+    "paidFeeShort": "Já pagou {{paid}}. Faltam {{left}} da taxa."
   }
 }
