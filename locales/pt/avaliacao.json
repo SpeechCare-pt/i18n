@@ -70,7 +70,10 @@
     "tooManyScales": "São demasiadas pontuações. O limite é {{limit}}.",
     "notFromThisPractice": "Só quem trabalha nesta clínica pode ser marcado.",
     "instrumentIsShared": "Este instrumento é comum a todas as clínicas e não se altera daqui.",
-    "failed": "Não foi possível guardar. Tenta outra vez."
+    "failed": "Não foi possível guardar. Tenta outra vez.",
+    "noSpecialty": "Não tens nenhuma especialidade registada, por isso não podes escrever no registo clínico. Pede à coordenação para a acrescentar.",
+    "chooseSpecialty": "Escolhe a especialidade.",
+    "specialtyNotYours": "Essa não é uma das tuas especialidades."
   },
   "record": {
     "mode": "O que estás a registar",

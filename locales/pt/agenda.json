@@ -30,7 +30,8 @@
     "completed": "Feita",
     "cancelled": "Anulada",
     "noShowPatient": "Faltou",
-    "noShowTechnician": "Faltou o terapeuta"
+    "noShowTechnician": "Faltou o terapeuta",
+    "seen": "Atendida"
   },
   "timeline": "Horário do dia",
   "now": "Agora",
@@ -47,8 +48,8 @@
     "title": "Nova marcação",
     "rescheduleTitle": "Remarcar",
     "patient": "Paciente",
-    "patientPlaceholder": "Nome ou nº de utente",
-    "patientHint": "Escreve pelo menos duas letras.",
+    "patientPlaceholder": "Nome, telefone ou NIF",
+    "patientHint": "Escreve pelo menos duas letras, ou quatro algarismos do telefone.",
     "patientEmpty": "Ninguém com esse nome ou número.",
     "patientChange": "Trocar",
     "therapist": "Terapeuta",
@@ -149,7 +150,10 @@
     "record": "Registar consulta",
     "arrived": "Chegou",
     "undoArrival": "Desfazer chegada",
-    "callIn": "Marcar atendido"
+    "callIn": "Marcar atendido",
+    "creditSpent": "A família já usou o crédito desta sessão, por isso a marcação não pode ser reposta.",
+    "feePaid": "A taxa de anulação já foi paga. Desfaz primeiro esse pagamento.",
+    "connected": "Entrou online"
   },
   "series": {
     "repeat": "Consulta que se repete",
@@ -544,7 +548,6 @@
     "hint": "Sem rato? Usa «Remarcar» no menu da marcação.",
     "onlyOwn": "Só podes mover as tuas marcações.",
     "lifted": "A mover a marcação de {{patient}}",
-    "moved": "Marcação movida para {{to}}",
     "cancelled": "Movimento cancelado",
     "failed": "Não foi possível mover. Tenta outra vez."
   },
@@ -609,7 +612,23 @@
   "holiday": {
     "shade": "Feriado: {{names}}",
     "municipal": "Feriado municipal, a unidade abre",
-    "noData": "Calendário de {{calendar}} sem dados para {{year}}"
+    "noData": "Calendário de {{calendar}} sem dados para {{year}}",
+    "names": {
+      "ano-novo": "Ano Novo",
+      "dia-da-liberdade": "Dia da Liberdade",
+      "dia-do-trabalhador": "Dia do Trabalhador",
+      "dia-de-portugal": "Dia de Portugal",
+      "assuncao-de-nossa-senhora": "Assunção de Nossa Senhora",
+      "implantacao-da-republica": "Implantação da República",
+      "todos-os-santos": "Todos os Santos",
+      "restauracao-da-independencia": "Restauração da Independência",
+      "imaculada-conceicao": "Imaculada Conceição",
+      "natal": "Natal",
+      "sexta-feira-santa": "Sexta-feira Santa",
+      "corpo-de-deus": "Corpo de Deus",
+      "santo-antonio": "Santo António",
+      "sao-joao": "São João"
+    }
   },
   "due": {
     "title": "Por marcar contigo",
@@ -651,7 +670,12 @@
     "toBook": "a marcar",
     "options": "Opções",
     "optionsOn": "Opções, com filtros",
-    "bookHint": "Usa as setas para mudar de hora."
+    "bookHint": "Usa as setas para mudar de hora.",
+    "moreTherapists_one": "terapeuta",
+    "moreTherapists_other": "terapeutas",
+    "moreDays_one": "dia",
+    "moreDays_other": "dias",
+    "earlier": "Anteriores"
   },
   "state": {
     "done": "feita",
@@ -667,13 +691,14 @@
     "noConsent": "sem consentimento",
     "owes": "por pagar {{amount}}",
     "owesUnknown": "por pagar",
-    "left": "o terapeuta saiu"
+    "left": "o terapeuta saiu",
+    "late": "por chegar"
   },
   "sessionCard": {
     "when": "{{day}} às {{time}} com {{name}}",
     "whenRoom": "{{day}} às {{time}} com {{name}}, {{room}}",
-    "payAtEnd": "{{amount}} (paga no fim)",
-    "payBefore": "{{amount}} (paga antes)",
+    "payAtEnd": "{{amount}}, a pagar no fim",
+    "payBefore": "{{amount}}, a pagar antes",
     "toPay": "{{amount}} por pagar",
     "missed": "Faltou",
     "entered": "Entrou",
@@ -691,7 +716,13 @@
     "lastNote": "Última nota, {{date}}",
     "write": "Escrever nota",
     "ownWhen": "{{day}} às {{time}}",
-    "ownWhenRoom": "{{day}} às {{time}}, {{room}}"
+    "ownWhenRoom": "{{day}} às {{time}}, {{room}}",
+    "paid": "{{amount}}, paga",
+    "partPaid": "{{amount}}, paga em parte",
+    "noted": "Esta sessão já tem a tua nota.",
+    "seeNote": "Ver a nota",
+    "missedEarly": "Esta sessão é só {{when}}. Registar já a falta?",
+    "thisNote": "A tua nota desta sessão"
   },
   "booking": {
     "at": "{{day}} às {{time}}",
@@ -723,10 +754,14 @@
       "therapist": "Falta escolher o terapeuta",
       "reason": "Falta o motivo da consulta",
       "authorise": "Falta autorizar a marcação",
-      "closure": "Falta confirmar que é um dia fechado"
+      "closure": "Falta confirmar que é um dia fechado",
+      "kind": "Falta escolher o tipo de sessão"
     },
     "reasonTooShort": "Escreve o motivo da consulta, com 3 letras ou mais.",
-    "reasonTooLong": "O motivo da consulta é demasiado longo."
+    "reasonTooLong": "O motivo da consulta é demasiado longo.",
+    "bookPast": "Marcar no passado, {{day}} às {{time}}",
+    "seriesPast_one": "Marcar {{count}} sessão, no passado",
+    "seriesPast_other": "Marcar {{count}} sessões, a primeira no passado"
   },
   "cancelling": {
     "why": "Porquê?",
@@ -758,8 +793,19 @@
     "confirmFee": "Anular e cobrar {{amount}}",
     "confirmFree": "Anular sem cobrar",
     "confirm": "Anular a sessão",
-    "courtesy_zero": "Sem taxa: usa a cortesia deste mês.",
-    "courtesy_one": "Sem taxa: usa uma cortesia. Fica mais uma este mês.",
-    "courtesy_other": "Sem taxa: usa uma cortesia. Ficam mais {{count}} este mês."
+    "courtesy_zero": "Não paga: é a anulação sem taxa deste mês.",
+    "courtesy_one": "Não paga: usa uma anulação sem taxa. Fica mais uma este mês.",
+    "courtesy_other": "Não paga: usa uma anulação sem taxa. Ficam mais {{count}} este mês.",
+    "paidCredit": "Já pagou {{paid}}. Fica como crédito da família.",
+    "paidFee": "Já pagou {{paid}}. A taxa de {{fee}} sai daí e ficam {{left}} de crédito.",
+    "paidFeeAll": "Já pagou {{paid}}. A taxa de {{fee}} sai daí.",
+    "paidFeeShort": "Já pagou {{paid}}. Faltam {{left}} da taxa."
+  },
+  "done": {
+    "booked": "{{name}}: sessão marcada para {{day}} às {{time}}.",
+    "series_one": "{{name}}: {{count}} sessão marcada, em {{day}} às {{time}}.",
+    "series_other": "{{name}}: {{count}} sessões marcadas, a começar em {{day}} às {{time}}.",
+    "moved": "{{name}}: sessão mudada para {{day}} às {{time}}.",
+    "cancelled": "{{name}}: a sessão de {{day}} às {{time}} foi anulada."
   }
 }

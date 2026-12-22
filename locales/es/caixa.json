@@ -41,7 +41,8 @@
       "card": "Tarjeta",
       "mbway": "MB WAY",
       "multibanco": "Referencia Multibanco",
-      "transfer": "Transferencia"
+      "transfer": "Transferencia",
+      "credit": "Crédito"
     },
     "unpaid": {
       "title": "Sesiones de hoy por pagar",
@@ -90,7 +91,9 @@
     "close": "Cerrar",
     "notClosed": "Esa caja sigue abierta, así que se corrige ahí mismo.",
     "failed": "No se pudo abrir la caja. Inténtalo otra vez.",
-    "otherLocation": "Esa caja es de otra unidad."
+    "otherLocation": "Esa caja es de otra unidad.",
+    "floatMissing": "Escribe con cuánto se abre la caja. Si está vacía, escribe 0.",
+    "correctsWhich": "{{name}}, {{date}}, de {{from}} a {{to}}, {{amount}}"
   },
   "till": {
     "stillOpen": "Todavía abierta",
@@ -110,7 +113,9 @@
     "difference": "Diferencia: {{note}}",
     "unpaidNote": "Quedó por cobrar: {{note}}",
     "showTill": "Ver la caja",
-    "hideTill": "Cerrar"
+    "hideTill": "Cerrar",
+    "from": "de {{name}}",
+    "session": "sesión del {{date}} a las {{time}}"
   },
   "methods": {
     "cash": "Efectivo",
@@ -151,7 +156,9 @@
     "chargeNoneOpen": "Esta familia no tiene cobros abiertos.",
     "exceedsOutstanding": "Eso es más de lo que falta en ese cobro.",
     "chargeNotThisPatient": "Ese cobro es de otra familia.",
-    "refundNotSupported": "Una salida no puede quedar ligada a un cobro."
+    "refundNotSupported": "Una salida no puede quedar ligada a un cobro.",
+    "fromCredit": "Sale del crédito de la familia ({{amount}})",
+    "creditSpent": "Eso es más que el crédito que tiene la familia."
   },
   "closeTill": {
     "action": "Cerrar caja",
@@ -200,7 +207,8 @@
     "tillClosed": "Esa caja se ha cerrado mientras tanto. Elige otra o abre una nueva.",
     "failed": "No se pudo cobrar. Inténtalo otra vez.",
     "alreadyPaid": "Esto ya está pagado. Cierra y vuelve a abrir para ver lo que falta.",
-    "exceedsOutstanding": "Ya falta menos que esto. Cierra y vuelve a abrir para ver el importe correcto."
+    "exceedsOutstanding": "Ya falta menos que esto. Cierra y vuelve a abrir para ver el importe correcto.",
+    "creditSpent": "La familia ya no tiene ese crédito."
   },
   "deposit": {
     "title": "Depósitos en el banco",
@@ -273,6 +281,43 @@
       "mbway": "MB WAY",
       "cash": "Efectivo",
       "transfer": "Transferencia"
-    }
+    },
+    "credit": "Crédito de la familia ({{amount}})",
+    "useCredit": "Usar {{amount}} del crédito",
+    "received": "{{name}}: cobrado {{amount}} {{how}}.",
+    "by": {
+      "card": "con tarjeta",
+      "mbway": "por MB WAY",
+      "cash": "en efectivo",
+      "transfer": "por transferencia",
+      "credit": "con el crédito de la familia"
+    },
+    "inAll": "En total, la familia debe {{total}}.",
+    "rest": "Aparte de esta sesión, la familia debe {{amount}}.",
+    "seeRest": "Ver en Cobros",
+    "useCreditHere": "Usar {{amount}} del crédito en esta sesión"
+  },
+  "undo": {
+    "open": "Deshacer",
+    "why": "¿Por qué se deshace?",
+    "placeholder": "Importe equivocado, familia equivocada…",
+    "submit": "Deshacer el pago",
+    "back": "Volver",
+    "busy": "Deshaciendo…",
+    "undone": "Deshecho",
+    "done": "Pago deshecho.",
+    "reasonRequired": "Escribe por qué.",
+    "undoAfterClose": "La caja ya está cerrada. Solo la dirección puede deshacer este pago.",
+    "noOpenTill": "Abre primero una caja: el dinero sale de la que está abierta ahora.",
+    "alreadyUndone": "Este pago ya se ha deshecho.",
+    "hasDocument": "Este pago ya tiene factura. Hace falta una nota de crédito.",
+    "becameCredit": "La sesión se anuló y el dinero ya es crédito de la familia.",
+    "chargeNotOpen": "Este cobro ya se cerró de otra forma.",
+    "failed": "No se ha podido deshacer. Inténtalo otra vez.",
+    "openFor": "Deshacer el pago de {{amount}} de las {{time}}",
+    "alreadyRefunded": "Este dinero ya se devolvió.",
+    "undoLaterFirst": "Hay un pago más reciente de esta sesión. Deshaz primero ese.",
+    "line": "Pago deshecho. Motivo: {{reason}}",
+    "credit": "Quedó en crédito"
   }
 }

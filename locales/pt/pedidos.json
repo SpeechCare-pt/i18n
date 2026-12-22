@@ -171,7 +171,6 @@
     "subject": "Especialidade",
     "technician": "Terapeuta",
     "service": "Serviço",
-    "serviceNone": "Sem serviço escolhido",
     "location": "Unidade da consulta",
     "date": "Dia",
     "start": "Início",
@@ -184,7 +183,8 @@
     "submit": "Converter e marcar",
     "saving": "A converter…",
     "cancel": "Cancelar",
-    "choose": "Escolher…"
+    "choose": "Escolher…",
+    "submitPast": "Converter e marcar no passado"
   },
   "outcomes": {
     "from": "De",

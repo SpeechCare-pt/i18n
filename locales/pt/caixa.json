@@ -41,7 +41,8 @@
       "card": "Multibanco",
       "mbway": "MB WAY",
       "multibanco": "Referência Multibanco",
-      "transfer": "Transferência"
+      "transfer": "Transferência",
+      "credit": "Crédito"
     },
     "unpaid": {
       "title": "Sessões de hoje por pagar",
@@ -90,7 +91,9 @@
     "close": "Fechar",
     "notClosed": "Essa caixa ainda está aberta, por isso corrige-se lá mesmo.",
     "failed": "Não foi possível abrir a caixa. Tenta outra vez.",
-    "otherLocation": "Essa caixa é de outra unidade."
+    "otherLocation": "Essa caixa é de outra unidade.",
+    "floatMissing": "Escreve com quanto abre a caixa. Se está vazia, escreve 0.",
+    "correctsWhich": "{{name}}, {{date}}, das {{from}} às {{to}}, {{amount}}"
   },
   "till": {
     "stillOpen": "Ainda aberta",
@@ -110,7 +113,9 @@
     "difference": "Diferença: {{note}}",
     "unpaidNote": "Ficou por cobrar: {{note}}",
     "showTill": "Ver a caixa",
-    "hideTill": "Fechar"
+    "hideTill": "Fechar",
+    "from": "de {{name}}",
+    "session": "sessão de {{date}} às {{time}}"
   },
   "methods": {
     "cash": "Numerário",
@@ -140,7 +145,7 @@
     "submit": "Registar",
     "cancel": "Cancelar",
     "reasonRequired": "O dinheiro que sai tem de dizer porquê.",
-    "tillClosed": "Esta caixa está fechada. A correcção entra na caixa seguinte, com referência a esta.",
+    "tillClosed": "Esta caixa está fechada. A correção entra na caixa seguinte, com referência a esta.",
     "failed": "Não foi possível registar. Tenta outra vez.",
     "sessionOption": "{{date}} às {{time}}, com {{name}}",
     "sessionOwed": "falta {{amount}}",
@@ -151,7 +156,9 @@
     "chargeNoneOpen": "Esta família não tem cobranças em aberto.",
     "exceedsOutstanding": "Isso é mais do que falta nessa cobrança.",
     "chargeNotThisPatient": "Essa cobrança é de outra família.",
-    "refundNotSupported": "Uma saída não pode ficar ligada a uma cobrança."
+    "refundNotSupported": "Uma saída não pode ficar ligada a uma cobrança.",
+    "fromCredit": "Sai do crédito da família ({{amount}})",
+    "creditSpent": "Isso é mais do que o crédito que a família tem."
   },
   "closeTill": {
     "action": "Fechar caixa",
@@ -200,7 +207,8 @@
     "tillClosed": "Essa caixa fechou entretanto. Escolhe outra ou abre uma nova.",
     "failed": "Não foi possível cobrar. Tenta outra vez.",
     "alreadyPaid": "Isto já foi pago. Fecha e abre outra vez para veres o que falta.",
-    "exceedsOutstanding": "Já falta pagar menos do que isto. Fecha e abre outra vez para veres o valor certo."
+    "exceedsOutstanding": "Já falta pagar menos do que isto. Fecha e abre outra vez para veres o valor certo.",
+    "creditSpent": "A família já não tem esse crédito."
   },
   "deposit": {
     "title": "Depósitos no banco",
@@ -273,6 +281,43 @@
       "mbway": "MB WAY",
       "cash": "Dinheiro",
       "transfer": "Transferência"
-    }
+    },
+    "credit": "Crédito da família ({{amount}})",
+    "useCredit": "Usar {{amount}} do crédito",
+    "received": "{{name}}: recebido {{amount}} {{how}}.",
+    "by": {
+      "card": "por Multibanco",
+      "mbway": "por MB WAY",
+      "cash": "em dinheiro",
+      "transfer": "por transferência",
+      "credit": "com o crédito da família"
+    },
+    "inAll": "Ao todo, a família deve {{total}}.",
+    "rest": "Fora esta sessão, a família deve {{amount}}.",
+    "seeRest": "Ver na Cobrança",
+    "useCreditHere": "Usar {{amount}} do crédito nesta sessão"
+  },
+  "undo": {
+    "open": "Desfazer",
+    "why": "Porque se desfaz?",
+    "placeholder": "Valor errado, família errada…",
+    "submit": "Desfazer o pagamento",
+    "back": "Voltar",
+    "busy": "A desfazer…",
+    "undone": "Desfeito",
+    "done": "Pagamento desfeito.",
+    "reasonRequired": "Escreve porquê.",
+    "undoAfterClose": "A caixa já fechou. Só a direção pode desfazer este pagamento.",
+    "noOpenTill": "Abre primeiro uma caixa: o dinheiro sai da que está aberta agora.",
+    "alreadyUndone": "Este pagamento já foi desfeito.",
+    "hasDocument": "Este pagamento já tem fatura. É preciso uma nota de crédito.",
+    "becameCredit": "A sessão foi anulada e o dinheiro já é crédito da família.",
+    "chargeNotOpen": "Esta cobrança já foi fechada de outra forma.",
+    "failed": "Não foi possível desfazer. Tenta outra vez.",
+    "openFor": "Desfazer o pagamento de {{amount}} às {{time}}",
+    "alreadyRefunded": "Este dinheiro já foi devolvido.",
+    "undoLaterFirst": "Há um pagamento mais recente desta sessão. Desfaz primeiro esse.",
+    "line": "Pagamento desfeito. Motivo: {{reason}}",
+    "credit": "Ficou em crédito"
   }
 }

@@ -941,7 +941,8 @@
     "snsInUse": "Este número de usuario no se puede usar. Pide a recepción que lo verifique.",
     "payerRequired": "Elige primero quién paga, o nadie, antes de retirar al pagador.",
     "sharedMember": "Esta persona también está en otra ficha y solo recepción puede cambiarla.",
-    "registerThroughDirection": "No se puede registrar a esta persona desde aquí. Pide a la dirección que se encargue del registro."
+    "registerThroughDirection": "No se puede registrar a esta persona desde aquí. Pide a la dirección que se encargue del registro.",
+    "badPostcode": "El código postal no está completo. En Portugal es así: 1000-001."
   },
   "household": {
     "title": "Hogar",

@@ -46,7 +46,8 @@
     "closureNote": "Observaciones: {{note}}",
     "origin": {
       "legacy": "Sistema anterior"
-    }
+    },
+    "sessionsHidden": "Hay sesiones registradas que no puedes ver"
   },
   "objectives": {
     "title": "Objetivos",
@@ -111,14 +112,14 @@
       "outOfScope": "Fuera de lo que hacemos aquí",
       "openedInError": "Abierto por error",
       "other": "Otro motivo",
-      "clinicalDecision": "Alta por decisión clínica",
+      "clinicalDecision": "Decisión clínica",
       "familyWithdrew": "Desistimiento comunicado por la familia",
       "lostContact": "Abandono o pérdida de contacto",
       "referredInternal": "Derivación interna",
       "referredExternal": "Derivación externa",
       "relocation": "Cambio de residencia o imposibilidad logística"
     },
-    "recommendations": "Recomendaciones",
+    "recommendations": "Recomendaciones (obligatorio)",
     "recommendationsPlaceholder": "Lo que queda para quien acompañe al paciente a continuación",
     "recommendationsHint": "Quien está en el equipo del paciente lee esto, aunque sea de otra área. Lo que deba quedar restringido no se escribe aquí.",
     "returnExpected": "Hay retorno previsto",
@@ -202,7 +203,7 @@
     "notThisEpisodesClinician": "Solo quien es responsable del episodio, o la coordinación, puede modificarlo.",
     "episodeNotThisPatient": "Ese episodio es de otro paciente.",
     "progressNeedsEpisode": "Falta elegir el episodio.",
-    "motiveRequired": "Elige el motivo del alta.",
+    "motiveRequired": "Elige el motivo.",
     "returnMonthRequired": "Elige el mes del retorno.",
     "returnMonthNotExpected": "Solo hay mes de retorno cuando el retorno está previsto.",
     "returnMonthInPast": "Ese mes ya pasó.",
@@ -218,7 +219,11 @@
     "transferTargetRequired": "Indica adónde pasa el paciente.",
     "transferToSelf": "El colega tiene que ser otra persona que no sea el responsable.",
     "episodeNotInterrupted": "Solo se retoma un seguimiento suspendido.",
-    "returnNotExpectedOnTransfer": "Un paso a otro no tiene retorno previsto."
+    "returnNotExpectedOnTransfer": "Un paso a otro no tiene retorno previsto.",
+    "recommendationsShort": "Escribe las recomendaciones: al menos {{count}} letras.",
+    "noSpecialty": "No tienes ninguna especialidad registrada, por eso no puedes escribir en el registro clínico. Pide a coordinación que la añada.",
+    "chooseSpecialty": "Elige la especialidad.",
+    "specialtyNotYours": "Esa no es una de tus especialidades."
   },
   "resume": {
     "open": "Retomar",

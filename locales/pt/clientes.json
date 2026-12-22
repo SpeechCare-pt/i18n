@@ -941,7 +941,8 @@
     "snsInUse": "Este número de utente não pode ser usado. Pede à receção para verificar.",
     "payerRequired": "Escolhe primeiro quem paga, ou ninguém, antes de retirar o pagador.",
     "sharedMember": "Esta pessoa também está noutra ficha e só a receção a pode alterar.",
-    "registerThroughDirection": "Não dá para registar esta pessoa a partir daqui. Pede à direção para tratar do registo."
+    "registerThroughDirection": "Não dá para registar esta pessoa a partir daqui. Pede à direção para tratar do registo.",
+    "badPostcode": "O código postal não está completo. Em Portugal é assim: 1000-001."
   },
   "household": {
     "title": "Agregado",

@@ -42,8 +42,7 @@
     "body": "Lo que pasó en la consulta",
     "placeholder": "Escribe aquí.",
     "specialty": "Especialidad",
-    "noSpecialty": "Sin especialidad",
-    "specialtyHint": "Es por aquí que el consentimiento decide quién puede leer.",
+    "specialtyHint": "La nota queda en esta especialidad. Las demás solo la leen si la familia autorizó compartirla con el equipo.",
     "submit": "Guardar en el registro",
     "saving": "Guardando…",
     "saved": "Consulta guardada en el registro.",
@@ -65,7 +64,12 @@
     "draftFailed": "El borrador no se ha guardado. Comprueba la conexión a internet.",
     "recover": "Recuperar texto borrado",
     "deletedAt": "Borrado el {{date}}, a las {{time}}",
-    "restore": "Reponer"
+    "restore": "Reponer",
+    "errors": {
+      "noSpecialty": "No tienes ninguna especialidad registrada, por eso no puedes escribir en el registro clínico. Pide a coordinación que la añada.",
+      "chooseSpecialty": "Elige la especialidad.",
+      "specialtyNotYours": "Esa no es una de tus especialidades."
+    }
   },
   "sensitivity": {
     "legend": "Quién puede leerlo",
@@ -96,13 +100,14 @@
       "journal": "Diario",
       "assessment": "Evaluación",
       "objectiveProgress": "Objetivos",
-      "handover": "Para la siguiente",
+      "handover": "Recordatorio para la sesión siguiente",
       "teamNote": "Equipo"
     },
     "noText": "Sin texto.",
     "expand": "Ver todo",
     "collapse": "Ver menos",
-    "noAccess": "No puedes leer el registro clínico de este paciente. Necesitas autorización de acceso."
+    "noAccess": "No puedes leer el registro clínico de este paciente. Necesitas autorización de acceso.",
+    "hidden": "Hay más en este registro, pero no lo puedes ver. Es de otra especialidad o tiene acceso restringido."
   },
   "handover": {
     "toggle": "Dejar para la siguiente",
@@ -129,15 +134,14 @@
       "noSpecialty": "No tienes ninguna especialidad registrada, así que no puedes dejar nada para la siguiente. Habla con coordinación.",
       "chooseSpecialty": "Elige la especialidad.",
       "specialtyNotYours": "Esa no es una de tus especialidades."
-    },
-    "specialty": "Especialidad"
+    }
   },
   "equipa": {
     "title": "Equipo",
     "lede": "Notas y recados para quien acompaña a este paciente.",
     "visibility": "Lo ve quien acompaña al paciente y está autorizado a leer el registro. Para otra especialidad, solo si la familia autorizó compartir con el equipo. No se puede borrar ni editar.",
     "loading": "Cargando…",
-    "empty": "Todavía no hay notas para el equipo.",
+    "empty": "No hay notas para el equipo que puedas leer.",
     "form": {
       "recado": "Recado para",
       "nobody": "Nadie en particular",
@@ -148,8 +152,13 @@
       "forSession": "En la sesión del {{date}}",
       "submit": "Publicar",
       "saving": "Publicando…",
-      "posted": "Publicado.",
-      "specialty": "Especialidad de la nota"
+      "specialty": "Especialidad de la nota",
+      "readers_zero": "Nadie del equipo puede leer este mensaje. La familia todavía no autorizó compartir con el equipo, o nadie más tiene acceso a este paciente.",
+      "readers_one": "{{count}} persona del equipo puede leer este mensaje.",
+      "readers_other": "{{count}} personas del equipo pueden leer este mensaje.",
+      "postedTo_zero": "Quedó guardada, pero nadie del equipo la puede leer.",
+      "postedTo_one": "Publicado. {{count}} persona lo puede leer.",
+      "postedTo_other": "Publicado. {{count}} personas lo pueden leer."
     },
     "list": {
       "to": "Para {{name}}",

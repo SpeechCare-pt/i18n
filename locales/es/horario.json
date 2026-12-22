@@ -90,7 +90,8 @@
     "datesPassed": "Las fechas ya han pasado",
     "tooLong": "Una ausencia no puede durar más de un año.",
     "overlaps": "Ya hay una ausencia en este periodo.",
-    "cannotDecideOwn": "No puedes aprobar tu propia solicitud."
+    "cannotDecideOwn": "No puedes aprobar tu propia solicitud.",
+    "endsBefore": "El final es antes del inicio. Cambia una de las fechas u horas."
   },
   "personalCalendar": {
     "title": "Calendario personal",
@@ -140,7 +141,9 @@
     "waits": "Dirección tiene que aprobarla. Hasta entonces la agenda no cambia y no se avisa a las familias.",
     "soon": "Se avisa ya a recepción.",
     "ask": "Pedir {{when}}",
-    "asked": "Petición enviada. Dirección responderá.",
-    "record": "Registrar"
+    "asked": "Petición enviada: {{when}}. Dirección va a responder. Puedes verla en Horario, como «Por aprobar».",
+    "record": "Registrar",
+    "recorded": "Ausencia registrada: {{when}}.",
+    "close": "Cerrar"
   }
 }

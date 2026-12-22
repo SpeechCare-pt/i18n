@@ -42,8 +42,7 @@
     "body": "O que aconteceu na consulta",
     "placeholder": "Escreve aqui.",
     "specialty": "Especialidade",
-    "noSpecialty": "Sem especialidade",
-    "specialtyHint": "É por aqui que o consentimento decide quem pode ler.",
+    "specialtyHint": "A nota fica nesta especialidade. As outras só a leem se a família autorizou a partilha com a equipa.",
     "submit": "Guardar no registo",
     "saving": "A guardar…",
     "saved": "Consulta guardada no registo.",
@@ -65,7 +64,12 @@
     "draftFailed": "O rascunho não ficou guardado. Verifica a ligação à internet.",
     "recover": "Recuperar texto apagado",
     "deletedAt": "Apagado a {{date}}, às {{time}}",
-    "restore": "Repor"
+    "restore": "Repor",
+    "errors": {
+      "noSpecialty": "Não tens nenhuma especialidade registada, por isso não podes escrever no registo clínico. Pede à coordenação para a acrescentar.",
+      "chooseSpecialty": "Escolhe a especialidade.",
+      "specialtyNotYours": "Essa não é uma das tuas especialidades."
+    }
   },
   "sensitivity": {
     "legend": "Quem pode ler",
@@ -96,13 +100,14 @@
       "journal": "Diário",
       "assessment": "Avaliação",
       "objectiveProgress": "Objetivos",
-      "handover": "Para a seguinte",
+      "handover": "Lembrete para a sessão seguinte",
       "teamNote": "Equipa"
     },
     "noText": "Sem texto.",
     "expand": "Ver tudo",
     "collapse": "Ver menos",
-    "noAccess": "Não consegues ler o registo clínico deste paciente. Precisas de autorização de acesso."
+    "noAccess": "Não consegues ler o registo clínico deste paciente. Precisas de autorização de acesso.",
+    "hidden": "Há mais neste registo, mas não o podes ver. É de outra especialidade ou tem acesso restrito."
   },
   "handover": {
     "toggle": "Deixar para a seguinte",
@@ -129,15 +134,14 @@
       "noSpecialty": "Não tens nenhuma especialidade registada, por isso não podes deixar nada para a seguinte. Fala com a coordenação.",
       "chooseSpecialty": "Escolhe a especialidade.",
       "specialtyNotYours": "Essa não é uma das tuas especialidades."
-    },
-    "specialty": "Especialidade"
+    }
   },
   "equipa": {
     "title": "Equipa",
     "lede": "Notas e recados para quem acompanha este paciente.",
     "visibility": "Vê quem acompanha o paciente e está autorizado a ler o registo. Para outra especialidade, só se a família autorizou a partilha com a equipa. Não se pode apagar nem editar.",
     "loading": "A carregar…",
-    "empty": "Ainda não há notas para a equipa.",
+    "empty": "Não há notas para a equipa que possas ler.",
     "form": {
       "recado": "Recado para",
       "nobody": "Ninguém em particular",
@@ -148,8 +152,13 @@
       "forSession": "Na sessão de {{date}}",
       "submit": "Publicar",
       "saving": "A publicar…",
-      "posted": "Publicado.",
-      "specialty": "Especialidade da nota"
+      "specialty": "Especialidade da nota",
+      "readers_zero": "Ninguém da equipa consegue ler esta mensagem. A família ainda não autorizou a partilha com a equipa, ou mais ninguém tem acesso a este paciente.",
+      "readers_one": "{{count}} pessoa da equipa consegue ler esta mensagem.",
+      "readers_other": "{{count}} pessoas da equipa conseguem ler esta mensagem.",
+      "postedTo_zero": "Ficou guardada, mas ninguém da equipa a consegue ler.",
+      "postedTo_one": "Publicado. {{count}} pessoa consegue ler.",
+      "postedTo_other": "Publicado. {{count}} pessoas conseguem ler."
     },
     "list": {
       "to": "Para {{name}}",

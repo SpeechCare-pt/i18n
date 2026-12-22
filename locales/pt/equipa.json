@@ -18,7 +18,9 @@
     "roles": "Papéis",
     "sites": "Unidades",
     "status": "Estado",
-    "actions": "Ações"
+    "actions": "Alterar",
+    "role": "Papel",
+    "worksAt": "Onde trabalha"
   },
   "status": {
     "active": "Ativo",
@@ -150,7 +152,8 @@
     "siteNotAllowed": "Essa unidade está fora das tuas.",
     "idleTimeoutRange": "Indica um número inteiro entre 1 e 480.",
     "badEmail": "Este email não parece válido. Confirma o endereço.",
-    "failed": "Não foi possível concluir. Tenta novamente."
+    "failed": "Não foi possível concluir. Tenta novamente.",
+    "alreadyInTeam": "Esta pessoa já faz parte da equipa com esse papel. Não precisa de convite."
   },
   "units": {
     "title": "Unidades: moeda, fuso, formato de data e feriados",
@@ -187,5 +190,35 @@
       "notFound": "Esta unidade já não existe.",
       "failed": "Não foi possível guardar. Tenta novamente."
     }
+  },
+  "alsoSees": {
+    "label": "O que pode ver",
+    "own": "Só os seus pacientes e a sua agenda.",
+    "edit": "Alterar o que pode ver",
+    "sites": "Ver as agendas dos colegas em",
+    "except": "Menos as agendas de",
+    "exceptAdd": "Escolhe uma pessoa",
+    "exceptRemove": "Voltar a mostrar {{name}}",
+    "patients": "Ver as fichas dos pacientes dessas unidades",
+    "payments": "Ver o preço de cada sessão e se está paga",
+    "summary": "Vê também as agendas dos colegas em {{sites}}.",
+    "summaryExcept": "Vê também as agendas dos colegas em {{sites}}, menos {{names}}.",
+    "summaryPatients": "Vê as fichas dessas unidades.",
+    "summaryPayments": "Vê o preço e se está paga.",
+    "save": "Guardar o que pode ver",
+    "cancel": "Cancelar"
+  },
+  "back": {
+    "open": "Voltar a dar acesso",
+    "role": "Com que papel volta?",
+    "submit": "Dar acesso",
+    "done": "{{name}} voltou a ter acesso."
+  },
+  "waiting": {
+    "title": "Convites por aceitar",
+    "until": "Válido até {{date}}",
+    "cancel": "Cancelar o convite",
+    "justSent": "Já foi enviado há menos de um minuto.",
+    "cancelled": "Convite cancelado."
   }
 }

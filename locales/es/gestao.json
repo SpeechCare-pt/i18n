@@ -34,10 +34,12 @@
     "in": "Ha entrado",
     "inNote": "en {{month}}, hasta hoy",
     "owed": "Por cobrar",
-    "owedNote_one": "{{count}} familia",
-    "owedNote_other": "{{count}} familias",
+    "owedNote_one": "{{count}} paciente",
+    "owedNote_other": "{{count}} pacientes",
     "mixed": "En varias monedas",
-    "owedNote_zero": "{{count}} familias"
+    "owedNote_zero": "{{count}} pacientes",
+    "owedNoteSchools_one": "{{count}} paciente, con {{amount}} de colegios e instituciones",
+    "owedNoteSchools_other": "{{count}} pacientes, con {{amount}} de colegios e instituciones"
   },
   "rest": {
     "title": "Más de gestión",

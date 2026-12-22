@@ -16,7 +16,12 @@
     "overdueCount_other": "{{count}} cobros de meses anteriores",
     "openNote": "Incluye los de este mes",
     "tillsNote": "El importe en caja es lo que los movimientos dicen que debería haber. El recuento físico solo ocurre al cerrar.",
-    "truncated": "Hay más cobros abiertos de los que esta pantalla puede leer, así que los totales son un mínimo."
+    "truncated": "Hay más cobros abiertos de los que esta pantalla puede leer, así que los totales son un mínimo.",
+    "owed": "Por cobrar",
+    "owedNote_one": "{{count}} cobro abierto, con los de este mes",
+    "owedNote_other": "{{count}} cobros abiertos, con los de este mes",
+    "owedNoteSchools_one": "{{count}} cobro abierto, con los de este mes y {{amount}} de colegios e instituciones",
+    "owedNoteSchools_other": "{{count}} cobros abiertos, con los de este mes y {{amount}} de colegios e instituciones"
   },
   "aging": {
     "title": "Antigüedad",
@@ -62,9 +67,11 @@
     "notBillable_one": "Quedó fuera {{count}} sesión que no factura (servicio no facturable o sesión ofrecida).",
     "notBillable_other": "Quedaron fuera {{count}} sesiones que no facturan (servicio no facturable o sesión ofrecida).",
     "empty": {
-      "title": "Está todo cobrado",
+      "title": "Los cobros ya han salido.",
       "body": "Todos los pacientes vistos este mes tienen un cobro emitido.",
-      "quiet": "No hubo sesiones facturables en este mes."
+      "quiet": "No hubo sesiones facturables en este mes.",
+      "unpaid_one": "Falta pagar {{count}} sesión.",
+      "unpaid_other": "Faltan por pagar {{count}} sesiones."
     },
     "truncated": "Hubo más sesiones este mes de las que esta pantalla puede leer, así que la lista puede estar incompleta."
   },
@@ -140,7 +147,15 @@
     },
     "lapsed": "Pack fuera de plazo, a precio de consulta suelta",
     "credited": "{{total}} de crédito por sesiones pagadas y no hechas el mes anterior.",
-    "applied": "{{total}} de crédito descontados en estos cargos."
+    "applied": "{{total}} de crédito descontados en estos cargos.",
+    "confirm": {
+      "title_one": "¿Emitir 1 cobro, {{total}}?",
+      "title_other": "¿Emitir {{count}} cobros, {{total}}?",
+      "body_one": "La familia queda con el cobro de {{month}} por pagar.",
+      "body_other": "Las {{count}} familias quedan con el cobro de {{month}} por pagar. Después solo se anulan uno a uno.",
+      "yes": "Sí, emitir",
+      "no": "Cancelar"
+    }
   },
   "export": {
     "title": "Exportar el periodo",

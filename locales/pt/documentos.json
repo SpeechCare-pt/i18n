@@ -100,7 +100,10 @@
     "submit": "Emitir",
     "cancel": "Cancelar",
     "done": "Documento emitido.",
-    "chargeNotice": "Este relatório é faturável: ao emitir, fica na conta da família ao preço da tabela."
+    "chargeNotice": "Este relatório é cobrado. Ao emitir, fica na conta da família ao preço da tabela.",
+    "writeHint": "Tens de escrever todas estas partes para emitir o relatório.",
+    "sectionEmpty": "Falta escrever «{{section}}».",
+    "submitCharged": "Emitir e cobrar à família"
   },
   "patient": {
     "title": "Documentos emitidos",
@@ -111,7 +114,8 @@
     "covers": "cobre {{from}} a {{to}}",
     "open": "Abrir",
     "reference": "ref. {{reference}}",
-    "voided": "anulado"
+    "voided": "anulado",
+    "hidden": "Há documentos deste paciente que não podes ver."
   },
   "page": {
     "back": "Voltar à ficha",
@@ -126,7 +130,7 @@
     "signatureAlt": "Assinatura de {{name}}"
   },
   "errors": {
-    "failed": "Não foi possível gravar. Tenta outra vez.",
+    "failed": "Não foi possível guardar. Tenta outra vez.",
     "draftFailed": "Não foi possível abrir o rascunho deste relatório. Tenta outra vez.",
     "badSections": "Há secções por corrigir.",
     "tooManySections": "São secções a mais.",
@@ -148,7 +152,8 @@
     "serviceNotFound": "Esse serviço não existe neste consultório.",
     "serviceNotBillable": "Esse serviço está marcado como não faturável.",
     "billingNotForDeclaration": "Só os relatórios podem ser cobrados; uma declaração não.",
-    "servicePriceUnset": "Esse serviço ainda não tem preço. Define-o no Catálogo primeiro."
+    "servicePriceUnset": "Esse serviço ainda não tem preço. Define-o no Catálogo primeiro.",
+    "sectionsEmpty": "Falta escrever uma parte do relatório."
   },
   "pending": {
     "title": "Documentos por assinar",

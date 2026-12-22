@@ -16,7 +16,12 @@
     "overdueCount_other": "{{count}} cobranças de meses anteriores",
     "openNote": "Inclui as deste mês",
     "tillsNote": "O valor em caixa é o que os movimentos dizem que lá deve estar. A contagem física só acontece ao fechar.",
-    "truncated": "Há mais cobranças em aberto do que este ecrã consegue ler, por isso os totais são um mínimo."
+    "truncated": "Há mais cobranças em aberto do que este ecrã consegue ler, por isso os totais são um mínimo.",
+    "owed": "Em dívida",
+    "owedNote_one": "{{count}} cobrança em aberto, com as deste mês",
+    "owedNote_other": "{{count}} cobranças em aberto, com as deste mês",
+    "owedNoteSchools_one": "{{count}} cobrança em aberto, com as deste mês e {{amount}} de escolas e instituições",
+    "owedNoteSchools_other": "{{count}} cobranças em aberto, com as deste mês e {{amount}} de escolas e instituições"
   },
   "aging": {
     "title": "Antiguidade",
@@ -62,9 +67,11 @@
     "notBillable_one": "Ficou de fora {{count}} sessão que não fatura (serviço não faturável ou sessão oferecida).",
     "notBillable_other": "Ficaram de fora {{count}} sessões que não faturam (serviço não faturável ou sessão oferecida).",
     "empty": {
-      "title": "Está tudo cobrado",
+      "title": "As cobranças já saíram.",
       "body": "Todos os pacientes vistos este mês têm uma cobrança emitida.",
-      "quiet": "Não houve sessões faturáveis neste mês."
+      "quiet": "Não houve sessões faturáveis neste mês.",
+      "unpaid_one": "Falta pagar {{count}} sessão.",
+      "unpaid_other": "Faltam pagar {{count}} sessões."
     },
     "truncated": "Houve mais sessões neste mês do que este ecrã consegue ler, por isso a lista pode estar incompleta."
   },
@@ -140,7 +147,15 @@
     },
     "lapsed": "Pack fora de prazo, ao preço de consulta avulsa",
     "credited": "{{total}} de crédito por sessões pagas e não feitas no mês anterior.",
-    "applied": "{{total}} de crédito descontados nestas cobranças."
+    "applied": "{{total}} de crédito descontados nestas cobranças.",
+    "confirm": {
+      "title_one": "Levantar 1 cobrança, {{total}}?",
+      "title_other": "Levantar {{count}} cobranças, {{total}}?",
+      "body_one": "A família fica com a cobrança de {{month}} por pagar.",
+      "body_other": "As {{count}} famílias ficam com a cobrança de {{month}} por pagar. Depois só se anulam uma a uma.",
+      "yes": "Sim, levantar",
+      "no": "Cancelar"
+    }
   },
   "export": {
     "title": "Exportar o período",
