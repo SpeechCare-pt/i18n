@@ -102,7 +102,7 @@
       "label": "Tipo",
       "absence": "Falta",
       "extra": "Extra",
-      "correction": "Correcção"
+      "correction": "Correção"
     },
     "amount": "Valor",
     "amountHint": "Positivo paga mais, negativo paga menos. Por exemplo -12,50.",

@@ -100,7 +100,10 @@
     "submit": "Emitir",
     "cancel": "Cancelar",
     "done": "Documento emitido.",
-    "chargeNotice": "Este informe es facturable: al emitir, queda en la cuenta de la familia al precio de la tarifa."
+    "chargeNotice": "Este informe se cobra. Al emitirlo, queda en la cuenta de la familia al precio de la tarifa.",
+    "writeHint": "Tienes que escribir todas estas partes para emitir el informe.",
+    "sectionEmpty": "Falta escribir «{{section}}».",
+    "submitCharged": "Emitir y cobrar a la familia"
   },
   "patient": {
     "title": "Documentos emitidos",
@@ -111,7 +114,8 @@
     "covers": "cubre del {{from}} al {{to}}",
     "open": "Abrir",
     "reference": "ref. {{reference}}",
-    "voided": "anulado"
+    "voided": "anulado",
+    "hidden": "Hay documentos de este paciente que no puedes ver."
   },
   "page": {
     "back": "Volver a la ficha",
@@ -148,7 +152,8 @@
     "serviceNotFound": "Ese servicio no existe en esta consulta.",
     "serviceNotBillable": "Ese servicio está marcado como no facturable.",
     "billingNotForDeclaration": "Solo los informes pueden cobrarse; una declaración no.",
-    "servicePriceUnset": "Ese servicio aún no tiene precio. Defínelo primero en el Catálogo."
+    "servicePriceUnset": "Ese servicio aún no tiene precio. Defínelo primero en el Catálogo.",
+    "sectionsEmpty": "Falta escribir una parte del informe."
   },
   "pending": {
     "title": "Documentos pendientes de firma",

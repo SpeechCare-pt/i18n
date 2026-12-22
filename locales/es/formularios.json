@@ -87,7 +87,7 @@
   },
   "patient": {
     "title": "Formularios rellenados",
-    "empty": "Todavía no se ha rellenado ningún formulario.",
+    "empty": "No hay formularios rellenados que puedas ver.",
     "on": "el {{date}}",
     "by": "por {{name}}",
     "answers_one": "{{count}} respuesta",

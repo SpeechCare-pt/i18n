@@ -87,7 +87,18 @@
       "episode": "episodio",
       "waitlistEntry": "entrada en la lista de espera",
       "cashSession": "caja",
-      "material": "material"
+      "material": "material",
+      "enquiry": "petición de una familia",
+      "appointmentSeries": "serie de sesiones",
+      "bankDeposit": "depósito en el banco",
+      "accountCredit": "saldo de la familia",
+      "workingHours": "horario de trabajo",
+      "roomAssignments": "mapa de las salas",
+      "technicianAbsence": "ausencia de terapeuta",
+      "task": "petición a recepción",
+      "followUp": "seguimiento",
+      "attendancePolicy": "reglas de asistencia",
+      "fiscalArchive": "factura del sistema antiguo"
     }
   },
   "waits": {

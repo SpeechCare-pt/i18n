@@ -30,7 +30,8 @@
     "completed": "Feita",
     "cancelled": "Anulada",
     "noShowPatient": "Faltou",
-    "noShowTechnician": "Faltou o terapeuta"
+    "noShowTechnician": "Faltou o terapeuta",
+    "seen": "Atendida"
   },
   "timeline": "Horário do dia",
   "now": "Agora",
@@ -611,7 +612,23 @@
   "holiday": {
     "shade": "Feriado: {{names}}",
     "municipal": "Feriado municipal, a unidade abre",
-    "noData": "Calendário de {{calendar}} sem dados para {{year}}"
+    "noData": "Calendário de {{calendar}} sem dados para {{year}}",
+    "names": {
+      "ano-novo": "Ano Novo",
+      "dia-da-liberdade": "Dia da Liberdade",
+      "dia-do-trabalhador": "Dia do Trabalhador",
+      "dia-de-portugal": "Dia de Portugal",
+      "assuncao-de-nossa-senhora": "Assunção de Nossa Senhora",
+      "implantacao-da-republica": "Implantação da República",
+      "todos-os-santos": "Todos os Santos",
+      "restauracao-da-independencia": "Restauração da Independência",
+      "imaculada-conceicao": "Imaculada Conceição",
+      "natal": "Natal",
+      "sexta-feira-santa": "Sexta-feira Santa",
+      "corpo-de-deus": "Corpo de Deus",
+      "santo-antonio": "Santo António",
+      "sao-joao": "São João"
+    }
   },
   "due": {
     "title": "Por marcar contigo",
@@ -695,7 +712,10 @@
     "ownWhen": "{{day}} às {{time}}",
     "ownWhenRoom": "{{day}} às {{time}}, {{room}}",
     "paid": "{{amount}}, paga",
-    "partPaid": "{{amount}}, paga em parte"
+    "partPaid": "{{amount}}, paga em parte",
+    "noted": "Esta sessão já tem a tua nota.",
+    "seeNote": "Ver a nota",
+    "missedEarly": "Esta sessão é só {{when}}. Registar já a falta?"
   },
   "booking": {
     "at": "{{day}} às {{time}}",
