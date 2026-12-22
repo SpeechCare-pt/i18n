@@ -182,9 +182,9 @@
   "status": {
     "pending": "Por agendar",
     "booked": "Agendada",
-    "done": "Realizada",
-    "cancelled": "Cancelada",
-    "seenDetail": "Realizado, falta el próximo retorno"
+    "done": "Hecha",
+    "cancelled": "Anulada",
+    "seenDetail": "Hecho, falta el próximo retorno"
   },
   "reassessment": {
     "tab": "Reevaluaciones por agendar",
@@ -201,8 +201,8 @@
     "actions": {
       "change": "Cambiar",
       "cancel": "Cancelar reevaluación",
-      "markDone": "Marcar como realizada",
-      "doneSaved": "Reevaluación marcada como realizada.",
+      "markDone": "Marcar como hecha",
+      "doneSaved": "Reevaluación marcada como hecha.",
       "cancelSaved": "Reevaluación cancelada."
     },
     "form": {

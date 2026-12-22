@@ -141,7 +141,7 @@
       "transfer": "Pasar a otro"
     },
     "kindHints": {
-      "discharge": "El seguimiento termina. Si el niño vuelve, se abre un episodio nuevo.",
+      "discharge": "El seguimiento termina. Si el paciente vuelve, se abre un episodio nuevo.",
       "interruption": "Queda en pausa y se puede retomar en el mismo episodio.",
       "transfer": "Cierra este episodio. Quien lo recibe abre el suyo."
     },

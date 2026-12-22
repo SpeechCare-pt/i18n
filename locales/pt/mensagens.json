@@ -10,7 +10,7 @@
   "noName": "Grupo sem nome",
   "alone": "Só tu",
   "preview": "{{who}}: {{text}}",
-  "clinical": "O que é clínico escreve-se na ficha do cliente, não aqui.",
+  "clinical": "O que é clínico escreve-se na ficha do paciente, não aqui.",
   "thread": {
     "back": "Conversas",
     "rename": "Mudar nome",

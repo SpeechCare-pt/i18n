@@ -43,12 +43,12 @@
     "truncated": "Há mais cobranças do que este ecrã consegue ler, por isso os totais são um mínimo."
   },
   "missed": {
-    "title": "Realizado e não cobrado",
+    "title": "Feito e não cobrado",
     "earlier": "← Mês anterior",
     "later": "Mês seguinte →",
-    "summary_zero": "Em {{month}} não se realizou nenhuma sessão faturável.",
-    "summary_one": "Em {{month}} realizou-se {{count}} sessão faturável a {{patients}}.",
-    "summary_other": "Em {{month}} realizaram-se {{count}} sessões faturáveis a {{patients}}.",
+    "summary_zero": "Em {{month}} não houve nenhuma sessão faturável.",
+    "summary_one": "Em {{month}} houve {{count}} sessão faturável a {{patients}}.",
+    "summary_other": "Em {{month}} houve {{count}} sessões faturáveis a {{patients}}.",
     "patientsSeen_zero": "nenhum paciente",
     "patientsSeen_one": "{{count}} paciente",
     "patientsSeen_other": "{{count}} pacientes",
@@ -70,7 +70,7 @@
   },
   "run": {
     "title": "Levantar a cobrança do mês",
-    "hint": "Uma linha por sessão. Quem está em pack paga o mês que reservou; quem paga à consulta paga o que aconteceu. As taxas de cancelamento do mês entram nas duas. A cobrança fica pendente e endereçada à família.",
+    "hint": "Uma linha por sessão. Quem está em pack paga o mês que reservou; quem paga à consulta paga o que aconteceu. As taxas de anulação do mês entram nas duas. A cobrança fica pendente e endereçada à família.",
     "preview_other": "{{count}} famílias por cobrar em {{month}}, {{sessions}}, {{total}}.",
     "preview_one": "1 família por cobrar em {{month}}, {{sessions}}, {{total}}.",
     "alreadyRaised_one": "{{count}} família já tem cobrança deste mês.",
@@ -83,8 +83,8 @@
     "sessions_one": "{{count}} sessão",
     "sessions_other": "{{count}} sessões",
     "sessions_zero": "Nenhuma sessão",
-    "fees_one": "{{count}} taxa de cancelamento",
-    "fees_other": "{{count}} taxas de cancelamento",
+    "fees_one": "{{count}} taxa de anulação",
+    "fees_other": "{{count}} taxas de anulação",
     "selectAll": "Escolher todas",
     "selectNone": "Não escolher nenhuma",
     "refresh": "Atualizar a lista",
@@ -110,7 +110,7 @@
     "empty": {
       "title": "Não há nada para cobrar",
       "body": "Todas as famílias vistas neste mês já têm cobrança emitida.",
-      "quiet": "Não houve sessões realizadas neste mês."
+      "quiet": "Não houve sessões feitas neste mês."
     },
     "truncated": "Este mês tem mais sessões do que este ecrã consegue ler de uma vez, por isso não é possível levantar as cobranças com segurança.",
     "tooLarge_one": "1 família fica de fora: tem mais marcações neste mês do que uma cobrança consegue ler.",
@@ -139,7 +139,7 @@
       "perSession": "À consulta"
     },
     "lapsed": "Pack fora de prazo, ao preço de consulta avulsa",
-    "credited": "{{total}} de crédito por sessões pagas e não realizadas no mês anterior.",
+    "credited": "{{total}} de crédito por sessões pagas e não feitas no mês anterior.",
     "applied": "{{total}} de crédito descontados nestas cobranças."
   },
   "export": {
@@ -177,7 +177,7 @@
     "entity": "Entidade: {{name}}"
   },
   "cancellation": {
-    "title": "Taxas de cancelamento",
+    "title": "Taxas de anulação",
     "hint": "Quanta antecedência evita a taxa, quanto custa, e quantas cortesias há por mês. A regra mais específica ganha: serviço e unidade, depois serviço, depois unidade, depois a regra geral.",
     "add": "Nova regra",
     "empty": "Ainda não há nenhuma regra, por isso nenhuma anulação custa nada.",
@@ -319,7 +319,7 @@
       "session": "Sessão de {{on}}, ainda sem cobrança"
     },
     "byDirection": "A direção trata deste documento no Moloni.",
-    "awaitingReceipt": "Realizada, por pagar",
+    "awaitingReceipt": "Feita, por pagar",
     "awaitingReceiptNote": "O recibo sai quando a família pagar."
   },
   "pending": {

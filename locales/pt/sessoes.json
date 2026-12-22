@@ -54,7 +54,7 @@
     "notArrived": "Ainda não chegou",
     "since": "Desde a última consulta",
     "sinceEmpty": "Nada escrito desde a última consulta.",
-    "unreachable": "Não tens acesso ao registo clínico desta criança.",
+    "unreachable": "Não tens acesso ao registo clínico deste paciente.",
     "teamNote": "Nota de {{name}}",
     "recadoToMe": "Recado de {{name}} para ti",
     "readMore": "Ver nota completa",

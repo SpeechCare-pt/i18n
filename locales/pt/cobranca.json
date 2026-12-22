@@ -29,10 +29,10 @@
     "options": "Mais opções",
     "optionsHint": "Isto não põe dinheiro na caixa."
   },
-  "summary_one": "{{count}} criança com {{total}} por regularizar",
-  "summary_other": "{{count}} crianças com {{total}} por regularizar",
-  "summaryNoTotal_one": "{{count}} criança com valores por regularizar",
-  "summaryNoTotal_other": "{{count}} crianças com valores por regularizar",
+  "summary_one": "{{count}} paciente com {{total}} por regularizar",
+  "summary_other": "{{count}} pacientes com {{total}} por regularizar",
+  "summaryNoTotal_one": "{{count}} paciente com valores por regularizar",
+  "summaryNoTotal_other": "{{count}} pacientes com valores por regularizar",
   "empty": {
     "title": "Não há valores por regularizar.",
     "body": "Quando um pagamento ficar por liquidar, aparece aqui."
@@ -45,8 +45,8 @@
     "recent": "Esta semana"
   },
   "band": {
-    "people_one": "{{count}} criança",
-    "people_other": "{{count}} crianças",
+    "people_one": "{{count}} paciente",
+    "people_other": "{{count}} pacientes",
     "share": "{{percent}}% de tudo o que está por regularizar"
   },
   "age": {
@@ -112,9 +112,9 @@
     "title": "A cobrar a instituições",
     "subtitle_one": "{{count}} instituição com valores em nome dela",
     "subtitle_other": "{{count}} instituições com valores em nome delas",
-    "note": "Estes valores também aparecem acima, na criança a quem a consulta pertence.",
-    "children_one": "{{count}} criança",
-    "children_other": "{{count}} crianças",
+    "note": "Estes valores também aparecem acima, no paciente a quem a consulta pertence.",
+    "children_one": "{{count}} paciente",
+    "children_other": "{{count}} pacientes",
     "charges_one": "{{count}} valor",
     "charges_other": "{{count}} valores",
     "oldest": "o mais antigo {{age}}",

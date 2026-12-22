@@ -1,7 +1,7 @@
 {
-  "title": "Clientes",
+  "title": "Pacientes",
   "search": {
-    "label": "Procurar clientes",
+    "label": "Procurar pacientes",
     "placeholder": "Nome ou nº de utente",
     "tooShort": "Escreve pelo menos 2 caracteres.",
     "clear": "Limpar procura"
@@ -10,7 +10,7 @@
     "capped": "A mostrar os primeiros {{count}} resultados. Refina a procura para encontrares outro."
   },
   "empty": {
-    "title": "Ainda não há clientes",
+    "title": "Ainda não há pacientes",
     "body": "Assim que existirem fichas nesta organização, aparecem aqui."
   },
   "emptyCaseload": {
@@ -43,7 +43,7 @@
   },
   "unknown": "Sem registo",
   "record": {
-    "back": "Voltar aos clientes",
+    "back": "Voltar aos pacientes",
     "institution": {
       "label": "Instituição",
       "none": "A família paga",
@@ -200,17 +200,17 @@
       "end": "Retirar da equipa",
       "leave": "Sair da equipa",
       "confirmTitle": "Retirar {{name}} da equipa de cuidados?",
-      "confirmTitleSelf": "Sair da equipa de cuidados desta criança?",
-      "confirmBody": "Deixa de ver esta criança na sua lista e perde o acesso às notas que a marcação lhe deu. Acessos dados à mão continuam. Fica registado no histórico. Se voltar a ser marcado, volta à equipa.",
-      "confirmBodySelf": "Deixas de ver esta criança na tua lista e de ler as notas que a marcação te deu. Para voltar, a receção tem de te marcar uma consulta.",
+      "confirmTitleSelf": "Sair da equipa de cuidados deste paciente?",
+      "confirmBody": "Deixa de ver este paciente na sua lista e perde o acesso às notas que a marcação lhe deu. Acessos dados à mão continuam. Fica registado no histórico. Se voltar a ser marcado, volta à equipa.",
+      "confirmBodySelf": "Deixas de ver este paciente na tua lista e de ler as notas que a marcação te deu. Para voltar, a receção tem de te marcar uma consulta.",
       "submit": "Retirar",
       "submitSelf": "Sair",
       "cancel": "Cancelar",
       "done": "{{name}} saiu da equipa.",
       "doneSelf": "Saíste da equipa de cuidados.",
-      "hasFutureSessions_one": "Ainda tem uma consulta marcada com esta criança, a {{date}}. Desmarca-a ou passa-a a outro terapeuta primeiro.",
-      "hasFutureSessions_other": "Ainda tem {{count}} consultas marcadas com esta criança, a próxima a {{date}}. Desmarca-as ou passa-as a outro terapeuta primeiro.",
-      "hasFutureSessionsMany": "Ainda tem mais de {{count}} consultas marcadas com esta criança, a próxima a {{date}}. Desmarca-as ou passa-as a outro terapeuta primeiro.",
+      "hasFutureSessions_one": "Ainda tem uma consulta marcada com este paciente, a {{date}}. Anula-a ou passa-a a outro terapeuta primeiro.",
+      "hasFutureSessions_other": "Ainda tem {{count}} consultas marcadas com este paciente, a próxima a {{date}}. Anula-as ou passa-as a outro terapeuta primeiro.",
+      "hasFutureSessionsMany": "Ainda tem mais de {{count}} consultas marcadas com este paciente, a próxima a {{date}}. Anula-as ou passa-as a outro terapeuta primeiro.",
       "notOnTeam": "Já não está na equipa.",
       "notAllowed": "Não tens permissão para retirar pessoas desta equipa.",
       "failed": "Não foi possível retirar. Tenta outra vez."
@@ -281,7 +281,7 @@
     "requestedSubject": "Especialidade pedida",
     "accessRequest": {
       "title": "Pedidos de acesso",
-      "hint": "A família pede tudo o que a clínica guarda sobre a criança. O prazo é de um mês a contar da receção.",
+      "hint": "A família pede tudo o que a clínica guarda sobre o paciente. O prazo é de um mês a contar da receção.",
       "new": "Novo pedido",
       "empty": "Ainda não há pedidos de acesso.",
       "open": "Abrir pedido",
@@ -351,7 +351,7 @@
         },
         "confirm": {
           "title": "Confirmação",
-          "body": "O ficheiro leva o processo todo da criança. Antes de se gerar, outra pessoa da direção ou da administração lê a verificação de identidade e confirma o pedido.",
+          "body": "O ficheiro leva o processo todo do paciente. Antes de se gerar, outra pessoa da direção ou da administração lê a verificação de identidade e confirma o pedido.",
           "button": "Confirmar pedido",
           "confirming": "A confirmar…",
           "waitsForOther": "Registaste este pedido, por isso a confirmação tem de vir de outra pessoa da direção ou da administração. Quem pode confirmar vê-o em Painéis, nos pedidos de acesso em aberto.",
@@ -444,9 +444,9 @@
           "billingArrangement": "Forma de cobrança",
           "birthdate": "Data de nascimento",
           "byName": "Por",
-          "cancellationFee": "Taxa de cancelamento",
-          "cancellationNote": "Nota do cancelamento",
-          "cancellationReason": "Motivo do cancelamento",
+          "cancellationFee": "Taxa de anulação",
+          "cancellationNote": "Nota da anulação",
+          "cancellationReason": "Motivo da anulação",
           "changedAt": "Alterado a",
           "channel": "Canal",
           "chargeId": "Conta n.º",
@@ -596,8 +596,8 @@
           "bookingError": "erro de marcação",
           "breakGlass": "acesso por urgência",
           "cancel": "cancelou",
-          "cancellationFee": "taxa de cancelamento",
-          "cancelled": "cancelada",
+          "cancellationFee": "taxa de anulação",
+          "cancelled": "anulada",
           "card": "cartão",
           "careProvision": "Prestação de cuidados",
           "cash": "numerário",
@@ -607,7 +607,7 @@
           "clinicalEntry": "registo clínico",
           "clinicalOwner": "responsável clínico",
           "closed": "fechado",
-          "completed": "realizada",
+          "completed": "feita",
           "confirmed": "confirmada",
           "consent": "consentimento",
           "consentGrant": "registou consentimento",
@@ -644,7 +644,7 @@
           "handover": "passagem de caso",
           "imageUse": "Uso de imagem",
           "inPerson": "em pessoa",
-          "inProgress": "a decorrer",
+          "inProgress": "em sessão",
           "inactive": "inativo",
           "insuranceName": "seguro",
           "insuranceNumber": "n.º do seguro",
@@ -883,7 +883,7 @@
         "self": "A própria pessoa",
         "other": "Outra pessoa"
       },
-      "relationshipOther": "Relação com a criança",
+      "relationshipOther": "Relação com o paciente",
       "phone": "Telefone",
       "email": "Email",
       "hint": "Telefone ou email, pelo menos um."
@@ -936,7 +936,7 @@
     "tooManyMembers": "Um agregado tem no máximo 8 pessoas.",
     "deskOnly": "Só a receção e a gestão podem alterar isto.",
     "alreadySet": "Este campo já tem valor. Só a receção o pode alterar.",
-    "notOnCaseload": "Só quem acompanha esta criança pode editar os dados.",
+    "notOnCaseload": "Só quem acompanha este paciente pode editar os dados.",
     "failed": "Não foi possível guardar. Tenta outra vez.",
     "snsInUse": "Este número de utente não pode ser usado. Pede à receção para verificar.",
     "payerRequired": "Escolhe primeiro quem paga, ou ninguém, antes de retirar o pagador.",
@@ -1045,8 +1045,8 @@
   },
   "legacyDuplicates": {
     "title": "Duplicados do sistema antigo",
-    "intro": "Fichas do sistema antigo que podem ser a mesma criança. O que decidires aqui é aplicado quando os dados passarem para a SINAIA.",
-    "back": "Voltar a Clientes",
+    "intro": "Fichas do sistema antigo que podem ser o mesmo paciente. O que decidires aqui é aplicado quando os dados passarem para a SINAIA.",
+    "back": "Voltar a Pacientes",
     "progress": "{{decided}} de {{total}} decididos",
     "tier": {
       "samePerson": "Parece a mesma pessoa",

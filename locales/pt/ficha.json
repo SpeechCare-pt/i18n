@@ -31,7 +31,7 @@
     "note": "Última nota, {{date}}",
     "noNoteTitle": "Última nota",
     "noNote": "Ainda não há notas.",
-    "noAccess": "Não tens acesso ao registo clínico desta criança."
+    "noAccess": "Não tens acesso ao registo clínico deste paciente."
   },
   "goals": {
     "title": "O que estamos a trabalhar",

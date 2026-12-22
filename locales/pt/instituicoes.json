@@ -61,17 +61,17 @@
   },
   "consolidation": {
     "title": "Consolidação",
-    "hint": "O que cada instituição trouxe no mês: quantas crianças, quantas sessões e quanto lhe foi cobrado.",
+    "hint": "O que cada instituição trouxe no mês: quantos pacientes, quantas sessões e quanto lhe foi cobrado.",
     "month": "Mês",
-    "patients": "Crianças",
+    "patients": "Pacientes",
     "sessions": "Sessões",
     "owed": "Por pagar",
     "paid": "Pago",
     "none": "Nenhuma instituição teve movimento neste mês.",
     "truncated": "Este mês tem mais sessões, unidades ou instituições do que o ecrã consegue ler, por isso não mostramos números incompletos.",
     "counts": {
-      "patients": "Crianças: com pelo menos uma sessão realizada nas unidades da instituição, cada uma contada uma vez.",
-      "sessions": "Sessões: as sessões realizadas nessas unidades.",
+      "patients": "Pacientes: com pelo menos uma sessão feita nas unidades da instituição, cada um contado uma vez.",
+      "sessions": "Sessões: as sessões feitas nessas unidades.",
       "values": "Valores: cobranças em nome da instituição para o mês (ou emitidas nele, se não indicam mês), sem o que as famílias pagam. Por pagar é o que falta depois de pagamentos parciais."
     },
     "truncatedValues": "Algumas instituições têm demasiadas cobranças neste mês para as somar. Os valores dessas linhas não aparecem.",

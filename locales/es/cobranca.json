@@ -29,10 +29,10 @@
     "options": "Más opciones",
     "optionsHint": "Esto no pone dinero en la caja."
   },
-  "summary_one": "{{count}} niño con {{total}} pendientes",
-  "summary_other": "{{count}} niños con {{total}} pendientes",
-  "summaryNoTotal_one": "{{count}} niño con importes pendientes",
-  "summaryNoTotal_other": "{{count}} niños con importes pendientes",
+  "summary_one": "{{count}} paciente con {{total}} pendientes",
+  "summary_other": "{{count}} pacientes con {{total}} pendientes",
+  "summaryNoTotal_one": "{{count}} paciente con importes pendientes",
+  "summaryNoTotal_other": "{{count}} pacientes con importes pendientes",
   "empty": {
     "title": "No hay importes pendientes.",
     "body": "Cuando un pago quede sin liquidar, aparece aquí."
@@ -45,8 +45,8 @@
     "recent": "Esta semana"
   },
   "band": {
-    "people_one": "{{count}} niño",
-    "people_other": "{{count}} niños",
+    "people_one": "{{count}} paciente",
+    "people_other": "{{count}} pacientes",
     "share": "{{percent}}% de todo lo pendiente"
   },
   "age": {
@@ -112,9 +112,9 @@
     "title": "A cobrar a instituciones",
     "subtitle_one": "{{count}} institución con importes a su nombre",
     "subtitle_other": "{{count}} instituciones con importes a su nombre",
-    "note": "Estos importes también aparecen arriba, en el niño al que pertenece la consulta.",
-    "children_one": "{{count}} niño",
-    "children_other": "{{count}} niños",
+    "note": "Estos importes también aparecen arriba, en el paciente al que pertenece la consulta.",
+    "children_one": "{{count}} paciente",
+    "children_other": "{{count}} pacientes",
     "charges_one": "{{count}} importe",
     "charges_other": "{{count}} importes",
     "oldest": "el más antiguo {{age}}",

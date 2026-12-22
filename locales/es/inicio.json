@@ -31,9 +31,9 @@
       "calledIn_zero": "Ninguna atendida",
       "calledIn_one": "{{count}} atendida",
       "calledIn_other": "{{count}} atendidas",
-      "completed_zero": "Ninguna completada",
-      "completed_one": "{{count}} completada",
-      "completed_other": "{{count}} completadas",
+      "completed_zero": "Ninguna hecha",
+      "completed_one": "{{count}} hecha",
+      "completed_other": "{{count}} hechas",
       "closed_zero": "Ninguna anulada ni con falta",
       "closed_one": "{{count}} anulada o con falta",
       "closed_other": "{{count}} anuladas o con falta"
@@ -45,8 +45,8 @@
   },
   "owed": {
     "label": "Pendiente",
-    "people_one": "{{count}} niño",
-    "people_other": "{{count}} niños",
+    "people_one": "{{count}} paciente",
+    "people_other": "{{count}} pacientes",
     "oldest": "La más antigua espera {{age}}.",
     "none": "Nadie tiene importes pendientes.",
     "open": "Abrir facturación",
@@ -87,7 +87,7 @@
     "overdue_zero": "Ninguna atrasada"
   },
   "sides": {
-    "title": "Tus cancelaciones y ausencias",
+    "title": "Tus anulaciones y ausencias",
     "hint": "Últimos {{days}} días, según de quién fue el fallo."
   }
 }
