@@ -152,7 +152,8 @@
     "undoArrival": "Deshacer llegada",
     "callIn": "Marcar atendido",
     "creditSpent": "La familia ya usó el crédito de esta sesión, así que la cita no se puede reponer.",
-    "feePaid": "La tasa de cancelación ya está pagada. Deshaz primero ese pago."
+    "feePaid": "La tasa de cancelación ya está pagada. Deshaz primero ese pago.",
+    "connected": "Se conectó"
   },
   "series": {
     "repeat": "Consulta que se repite",
@@ -669,7 +670,11 @@
     "toBook": "por agendar",
     "options": "Opciones",
     "optionsOn": "Opciones, con filtros",
-    "bookHint": "Usa las flechas para cambiar de hora."
+    "bookHint": "Usa las flechas para cambiar de hora.",
+    "moreTherapists_one": "terapeuta",
+    "moreTherapists_other": "terapeutas",
+    "moreDays_one": "día",
+    "moreDays_other": "días"
   },
   "state": {
     "done": "hecha",

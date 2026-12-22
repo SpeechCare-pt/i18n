@@ -152,7 +152,8 @@
     "undoArrival": "Desfazer chegada",
     "callIn": "Marcar atendido",
     "creditSpent": "A família já usou o crédito desta sessão, por isso a marcação não pode ser reposta.",
-    "feePaid": "A taxa de anulação já foi paga. Desfaz primeiro esse pagamento."
+    "feePaid": "A taxa de anulação já foi paga. Desfaz primeiro esse pagamento.",
+    "connected": "Ligou-se"
   },
   "series": {
     "repeat": "Consulta que se repete",
@@ -669,7 +670,11 @@
     "toBook": "a marcar",
     "options": "Opções",
     "optionsOn": "Opções, com filtros",
-    "bookHint": "Usa as setas para mudar de hora."
+    "bookHint": "Usa as setas para mudar de hora.",
+    "moreTherapists_one": "terapeuta",
+    "moreTherapists_other": "terapeutas",
+    "moreDays_one": "dia",
+    "moreDays_other": "dias"
   },
   "state": {
     "done": "feita",

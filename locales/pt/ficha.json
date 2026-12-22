@@ -33,7 +33,7 @@
     "note": "Última nota, {{date}}",
     "noNoteTitle": "Última nota",
     "noNote": "Ainda não há notas.",
-    "noAccess": "Não tens acesso ao registo clínico deste paciente.",
+    "noAccess": "Não vês as notas das sessões deste paciente. Só quem o acompanha as lê.",
     "hidden": "Há notas neste registo que não podes ver."
   },
   "goals": {
@@ -42,7 +42,6 @@
     "starting": "A começar",
     "change": "Mudar o plano",
     "make": "Fazer o plano",
-    "hidden": "Há registos que não podes ver",
     "paused": "O plano está em pausa.",
     "ended": "O último plano terminou.",
     "see": "Ver o plano"

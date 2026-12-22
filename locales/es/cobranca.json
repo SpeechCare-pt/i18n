@@ -1,10 +1,10 @@
 {
   "title": "Cobros",
   "familias": {
-    "summary_one": "{{count}} paciente con {{total}} por pagar.",
-    "summary_other": "{{count}} pacientes con {{total}} por pagar.",
-    "summaryNoTotal_one": "{{count}} paciente con importes por pagar.",
-    "summaryNoTotal_other": "{{count}} pacientes con importes por pagar.",
+    "summary_one": "{{total}} por pagar, de {{count}} familia.",
+    "summary_other": "{{total}} por pagar, de {{count}} familias.",
+    "summaryNoTotal_one": "{{count}} familia con importes por pagar.",
+    "summaryNoTotal_other": "{{count}} familias con importes por pagar.",
     "search": "Buscar en esta lista",
     "none": "Nadie en esta lista con «{{term}}».",
     "today": "Vienen hoy y deben",
@@ -27,9 +27,12 @@
     "pickOne": "Elige qué paga.",
     "options": "Más opciones",
     "optionsHint": "Esto no pone dinero en la caja.",
-    "includesSchools": "Incluye {{amount}} de colegios e instituciones.",
     "dueToday": "{{due}} hoy",
-    "inAll": "{{total}} en total"
+    "inAll": "{{total}} en total",
+    "families_one": "{{count}} familia",
+    "families_other": "{{count}} familias",
+    "summarySchools_one": "{{total}} por pagar: {{families}} y {{count}} paciente de escuelas ({{amount}}).",
+    "summarySchools_other": "{{total}} por pagar: {{families}} y {{count}} pacientes de escuelas ({{amount}})."
   },
   "summary_one": "{{count}} paciente con {{total}} pendientes",
   "summary_other": "{{count}} pacientes con {{total}} pendientes",

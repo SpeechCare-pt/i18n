@@ -1,10 +1,10 @@
 {
   "title": "Cobrança",
   "familias": {
-    "summary_one": "{{count}} paciente com {{total}} por pagar.",
-    "summary_other": "{{count}} pacientes com {{total}} por pagar.",
-    "summaryNoTotal_one": "{{count}} paciente com valores por pagar.",
-    "summaryNoTotal_other": "{{count}} pacientes com valores por pagar.",
+    "summary_one": "{{total}} por pagar, de {{count}} família.",
+    "summary_other": "{{total}} por pagar, de {{count}} famílias.",
+    "summaryNoTotal_one": "{{count}} família com valores por pagar.",
+    "summaryNoTotal_other": "{{count}} famílias com valores por pagar.",
     "search": "Procurar nesta lista",
     "none": "Ninguém nesta lista com «{{term}}».",
     "today": "Vêm hoje e devem",
@@ -27,9 +27,12 @@
     "pickOne": "Escolhe o que paga.",
     "options": "Mais opções",
     "optionsHint": "Isto não põe dinheiro na caixa.",
-    "includesSchools": "Inclui {{amount}} de escolas e instituições.",
     "dueToday": "{{due}} hoje",
-    "inAll": "{{total}} no total"
+    "inAll": "{{total}} no total",
+    "families_one": "{{count}} família",
+    "families_other": "{{count}} famílias",
+    "summarySchools_one": "{{total}} por pagar: {{families}} e {{count}} paciente de escolas ({{amount}}).",
+    "summarySchools_other": "{{total}} por pagar: {{families}} e {{count}} pacientes de escolas ({{amount}})."
   },
   "summary_one": "{{count}} paciente com {{total}} por regularizar",
   "summary_other": "{{count}} pacientes com {{total}} por regularizar",

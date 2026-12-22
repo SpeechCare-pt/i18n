@@ -113,7 +113,8 @@
     "difference": "Diferença: {{note}}",
     "unpaidNote": "Ficou por cobrar: {{note}}",
     "showTill": "Ver a caixa",
-    "hideTill": "Fechar"
+    "hideTill": "Fechar",
+    "from": "de {{name}}"
   },
   "methods": {
     "cash": "Numerário",
@@ -290,7 +291,9 @@
       "transfer": "por transferência",
       "credit": "com o crédito da família"
     },
-    "inAll": "Ao todo, a família deve {{total}}."
+    "inAll": "Ao todo, a família deve {{total}}.",
+    "rest": "A família deve ainda {{amount}}.",
+    "seeRest": "Ver na Cobrança"
   },
   "undo": {
     "open": "Desfazer",
@@ -311,6 +314,7 @@
     "failed": "Não foi possível desfazer. Tenta outra vez.",
     "openFor": "Desfazer o pagamento de {{amount}} às {{time}}",
     "alreadyRefunded": "Este dinheiro já foi devolvido.",
-    "undoLaterFirst": "Há um pagamento mais recente desta sessão. Desfaz primeiro esse."
+    "undoLaterFirst": "Há um pagamento mais recente desta sessão. Desfaz primeiro esse.",
+    "line": "Pagamento desfeito. Motivo: {{reason}}"
   }
 }

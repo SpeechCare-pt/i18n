@@ -18,7 +18,9 @@
     "roles": "Papéis",
     "sites": "Unidades",
     "status": "Estado",
-    "actions": "Ações"
+    "actions": "Alterar",
+    "role": "Papel",
+    "worksAt": "Onde trabalha"
   },
   "status": {
     "active": "Ativo",
@@ -190,17 +192,17 @@
     }
   },
   "alsoSees": {
-    "label": "O que vê",
+    "label": "O que pode ver",
     "own": "Só os seus pacientes e a sua agenda.",
-    "edit": "Alterar o que vê",
-    "sites": "Ver também as agendas destas unidades",
+    "edit": "Alterar o que pode ver",
+    "sites": "Ver as agendas dos colegas em",
     "except": "Menos as agendas de",
     "exceptAdd": "Escolhe uma pessoa",
     "exceptRemove": "Voltar a mostrar {{name}}",
-    "patients": "Ver também as fichas dos pacientes destas unidades",
+    "patients": "Ver as fichas dos pacientes dessas unidades",
     "payments": "Ver o preço de cada sessão e se está paga",
-    "summary": "Também vê as agendas de {{sites}}.",
-    "summaryExcept": "Também vê as agendas de {{sites}}, menos {{names}}.",
+    "summary": "Vê também as agendas dos colegas em {{sites}}.",
+    "summaryExcept": "Vê também as agendas dos colegas em {{sites}}, menos {{names}}.",
     "summaryPatients": "Vê as fichas dessas unidades.",
     "summaryPayments": "Vê o preço e se está paga.",
     "save": "Guardar",

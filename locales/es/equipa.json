@@ -18,7 +18,9 @@
     "roles": "Roles",
     "sites": "Unidades",
     "status": "Estado",
-    "actions": "Acciones"
+    "actions": "Cambiar",
+    "role": "Rol",
+    "worksAt": "Dónde trabaja"
   },
   "status": {
     "active": "Activo",
@@ -190,17 +192,17 @@
     }
   },
   "alsoSees": {
-    "label": "Lo que ve",
+    "label": "Lo que puede ver",
     "own": "Solo sus pacientes y su agenda.",
-    "edit": "Cambiar lo que ve",
-    "sites": "Ver también las agendas de estas unidades",
+    "edit": "Cambiar lo que puede ver",
+    "sites": "Ver las agendas de los compañeros en",
     "except": "Menos las agendas de",
     "exceptAdd": "Elige una persona",
     "exceptRemove": "Volver a mostrar a {{name}}",
-    "patients": "Ver también las fichas de los pacientes de estas unidades",
+    "patients": "Ver las fichas de los pacientes de esas unidades",
     "payments": "Ver el precio de cada sesión y si está pagada",
-    "summary": "También ve las agendas de {{sites}}.",
-    "summaryExcept": "También ve las agendas de {{sites}}, menos {{names}}.",
+    "summary": "También ve las agendas de los compañeros en {{sites}}.",
+    "summaryExcept": "También ve las agendas de los compañeros en {{sites}}, menos {{names}}.",
     "summaryPatients": "Ve las fichas de esas unidades.",
     "summaryPayments": "Ve el precio y si está pagada.",
     "save": "Guardar",

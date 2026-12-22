@@ -113,7 +113,8 @@
     "difference": "Diferencia: {{note}}",
     "unpaidNote": "Quedó por cobrar: {{note}}",
     "showTill": "Ver la caja",
-    "hideTill": "Cerrar"
+    "hideTill": "Cerrar",
+    "from": "de {{name}}"
   },
   "methods": {
     "cash": "Efectivo",
@@ -290,7 +291,9 @@
       "transfer": "por transferencia",
       "credit": "con el crédito de la familia"
     },
-    "inAll": "En total, la familia debe {{total}}."
+    "inAll": "En total, la familia debe {{total}}.",
+    "rest": "La familia debe todavía {{amount}}.",
+    "seeRest": "Ver en Cobros"
   },
   "undo": {
     "open": "Deshacer",
@@ -311,6 +314,7 @@
     "failed": "No se ha podido deshacer. Inténtalo otra vez.",
     "openFor": "Deshacer el pago de {{amount}} de las {{time}}",
     "alreadyRefunded": "Este dinero ya se devolvió.",
-    "undoLaterFirst": "Hay un pago más reciente de esta sesión. Deshaz primero ese."
+    "undoLaterFirst": "Hay un pago más reciente de esta sesión. Deshaz primero ese.",
+    "line": "Pago deshecho. Motivo: {{reason}}"
   }
 }
