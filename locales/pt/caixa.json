@@ -74,6 +74,7 @@
   },
   "unit": "Unidade",
   "loading": "A carregar…",
+  "noTills": "Ainda não há caixas nesta unidade.",
   "noneOpen": "Não há caixa aberta nesta unidade. Sem caixa aberta não se registam recebimentos em numerário.",
   "open": {
     "action": "Abrir caixa",
@@ -92,6 +93,7 @@
     "otherLocation": "Essa caixa é de outra unidade."
   },
   "till": {
+    "stillOpen": "Ainda aberta",
     "openedBy": "Aberta por {{name}}",
     "closedBy": "Fechada por {{name}}",
     "shift": "Turno {{shift}}",

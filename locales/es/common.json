@@ -25,7 +25,9 @@
     "neuropediatrics": "Neuropediatría",
     "childPsychiatry": "Psiquiatría infantil",
     "psychology": "Psicología",
-    "occupationalTherapy": "Terapia Ocupacional"
+    "occupationalTherapy": "Terapia Ocupacional",
+    "psychomotricity": "Psicomotricidad",
+    "developmentalPediatrics": "Pediatría del Desarrollo"
   },
   "demoBanner": "Demostración con datos inventados",
   "howCounted": "Cómo se cuenta"
