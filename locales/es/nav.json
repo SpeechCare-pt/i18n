@@ -14,7 +14,7 @@
     "contactos": "Contactos",
     "tarefas": "Tareas",
     "sessoes": "Sesiones",
-    "cobranca": "Facturación",
+    "cobranca": "Cobros",
     "caixa": "Caja",
     "documentos": "Documentos",
     "clientes": "Clientes",
@@ -33,7 +33,8 @@
     "materiais": "Materiales",
     "pedidos": "Evaluaciones",
     "prazos": "Plazos",
-    "automacoes": "Automatizaciones"
+    "automacoes": "Automatizaciones",
+    "gestao": "Gestión"
   },
   "search": "Buscar…",
   "orgLabel": "Organización",
@@ -115,7 +116,9 @@
       "noRule": "una regla"
     },
     "prepayCancelled_one": "Cancelada por falta de pago: sesión online de {{patient}}, el {{when}}",
-    "prepayCancelled_other": "{{count}} sesiones online canceladas por falta de pago, la primera el {{when}}"
+    "prepayCancelled_other": "{{count}} sesiones online canceladas por falta de pago, la primera el {{when}}",
+    "technicianAway_one": "{{who}} estará ausente a partir de {{when}}",
+    "technicianAway_other": "{{who}} ha registrado {{count}} ausencias, la primera a partir de {{when}}"
   },
   "deadlines": {
     "title": "Plazos",
@@ -139,5 +142,39 @@
       "empty": "Ninguna sesión online con pago pendiente.",
       "row": "Sesión el {{start}}, con {{technician}}"
     }
-  }
+  },
+  "bar": {
+    "home": "SINAIA, ir a la agenda",
+    "label": "Atajos",
+    "pages": "Todas las páginas",
+    "todo": "Por hacer",
+    "management": "Gestión",
+    "book": "Reservar",
+    "backToAgenda": "Volver a la agenda",
+    "account": "{{name}}, abrir el menú",
+    "at": "{{name}}, {{unit}}",
+    "close": "Cerrar",
+    "more": "Más",
+    "showNames": "Mostrar nombres",
+    "showIcons": "Solo iconos"
+  },
+  "find": {
+    "label": "Buscar cliente",
+    "hint": "Nombre, teléfono o NIF",
+    "loading": "Buscando…",
+    "found_one": "{{count}} cliente encontrado",
+    "found_other": "{{count}} clientes encontrados",
+    "none": "No hemos encontrado a nadie con «{{term}}».",
+    "newClient": "Nuevo cliente",
+    "enter": "Enter abre la ficha",
+    "next": "{{when}} con {{technician}}",
+    "nextRoom": "{{when}} con {{technician}}, {{room}}",
+    "todayAt": "Hoy a las {{time}}",
+    "dayAt": "{{day}} a las {{time}}",
+    "owes": "por pagar {{amount}}",
+    "open": "Buscar"
+  },
+  "todoBadge_zero": "Nada por hacer hoy",
+  "todoBadge_one": "{{count}} cosa por hacer hoy",
+  "todoBadge_other": "{{count}} cosas por hacer hoy"
 }

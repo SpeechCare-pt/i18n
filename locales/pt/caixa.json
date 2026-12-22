@@ -1,5 +1,77 @@
 {
   "title": "Caixa",
+  "fecho": {
+    "title": "Fechar a caixa",
+    "openTitle": "Abrir a caixa",
+    "openedYou": "{{place}}, {{day}}. Abriste com {{amount}}.",
+    "openedOther": "{{place}}, {{day}}. {{name}} abriu com {{amount}}.",
+    "which": "Que caixa?",
+    "count": {
+      "title": "Conta o dinheiro",
+      "should": "Devia haver",
+      "counted": "Contaste",
+      "difference": "Diferença",
+      "why": "Porquê?",
+      "label": "Dinheiro contado",
+      "whyFor": "Porque há diferença, {{method}}",
+      "right": "Certo",
+      "short": "Faltam {{amount}}",
+      "over": "Sobram {{amount}}",
+      "opening": "{{amount}} da abertura",
+      "in": "mais {{amount}} recebidos",
+      "out": "menos {{amount}} que saíram",
+      "outFor": "menos {{amount}} ({{reason}})"
+    },
+    "see": "Ver o que entrou e saiu",
+    "takeOut": "Registar saída de dinheiro",
+    "terminals": {
+      "title": "Confirma os terminais",
+      "at": "No terminal",
+      "matches": "Bate certo",
+      "matchesFor": "Bate certo, {{method}}",
+      "other": "Outro valor",
+      "otherFor": "Outro valor, {{method}}",
+      "amount": "Valor no terminal, {{method}}",
+      "toConfirm": "Por confirmar",
+      "noTransfers": "Sem transferências hoje.",
+      "none": "Hoje não entrou nada por terminal nem por transferência."
+    },
+    "methods": {
+      "cash": "Dinheiro",
+      "card": "Multibanco",
+      "mbway": "MB WAY",
+      "multibanco": "Referência Multibanco",
+      "transfer": "Transferência"
+    },
+    "unpaid": {
+      "title": "Sessões de hoje por pagar",
+      "why": "Porque ficam por pagar?",
+      "whyFor": "Porque fica por pagar, {{name}}",
+      "row": "{{time}} com {{name}}",
+      "rowAmount": "{{time}} com {{name}}, {{amount}}",
+      "receive": "Receber",
+      "cancel": "Cancelar"
+    },
+    "missing": {
+      "count": "Falta contar o dinheiro.",
+      "why": "Falta dizer porque há diferença.",
+      "confirm": "Falta confirmar {{methods}}.",
+      "unpaid_one": "Falta dizer porque fica uma sessão por pagar.",
+      "unpaid_other": "Falta dizer porque ficam {{count}} sessões por pagar.",
+      "dayReason": "Falta dizer porque ficam sessões por pagar.",
+      "methods": {
+        "card": "o Multibanco",
+        "mbway": "o MB WAY",
+        "multibanco": "a Referência Multibanco",
+        "transfer": "as transferências"
+      }
+    },
+    "final": "Depois de fechada não se altera.",
+    "submit": "Fechar a caixa",
+    "done": "Caixa fechada.",
+    "earlier": "Caixas anteriores",
+    "another": "Abrir outra caixa"
+  },
   "unit": "Unidade",
   "loading": "A carregar…",
   "noneOpen": "Não há caixa aberta nesta unidade. Sem caixa aberta não se registam recebimentos em numerário.",
@@ -124,7 +196,9 @@
     "openTill": "Abrir a caixa",
     "invalid": "Escreve um valor acima de zero.",
     "tillClosed": "Essa caixa fechou entretanto. Escolhe outra ou abre uma nova.",
-    "failed": "Não foi possível cobrar. Tenta outra vez."
+    "failed": "Não foi possível cobrar. Tenta outra vez.",
+    "alreadyPaid": "Isto já foi pago. Fecha e abre outra vez para veres o que falta.",
+    "exceedsOutstanding": "Já falta pagar menos do que isto. Fecha e abre outra vez para veres o valor certo."
   },
   "deposit": {
     "title": "Depósitos no banco",
@@ -178,5 +252,25 @@
       "beforeClose": "A data do depósito não pode ser anterior ao fecho da caixa."
     },
     "truncatedList": "Só se mostram os 40 depósitos mais recentes."
+  },
+  "pay": {
+    "how": "Como paga?",
+    "other": "Outro valor",
+    "full": "Valor todo",
+    "amount": "Quanto paga?",
+    "receive": "Receber {{amount}}",
+    "receiveAndArrive": "Receber {{amount}} e marcar chegada",
+    "receiveUnknown": "Receber",
+    "choose": "Escolhe como paga",
+    "write": "Escreve quanto paga",
+    "alsoToday": "Receber também a sessão de hoje, {{amount}}",
+    "tooMuch": "Não pode ser mais do que {{amount}}.",
+    "stays": "Ficam {{amount}} por pagar.",
+    "methods": {
+      "card": "Multibanco",
+      "mbway": "MB WAY",
+      "cash": "Dinheiro",
+      "transfer": "Transferência"
+    }
   }
 }

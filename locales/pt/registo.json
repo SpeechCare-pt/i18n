@@ -175,6 +175,7 @@
       "specialtyNotYours": "Essa não é uma das tuas especialidades.",
       "markSeenFailed": "Não foi possível marcar as notas como lidas. Volta a abrir o paciente."
     },
-    "banner_zero": "Sem notas novas da equipa"
+    "banner_zero": "Sem notas novas da equipa",
+    "messages": "Mensagens da equipa"
   }
 }

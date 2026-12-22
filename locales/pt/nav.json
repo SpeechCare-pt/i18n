@@ -33,7 +33,8 @@
     "materiais": "Materiais",
     "pedidos": "Avaliações",
     "prazos": "Prazos",
-    "automacoes": "Automações"
+    "automacoes": "Automações",
+    "gestao": "Gestão"
   },
   "search": "Pesquisar…",
   "orgLabel": "Organização",
@@ -115,7 +116,9 @@
       "noRule": "uma regra"
     },
     "prepayCancelled_one": "Cancelada por falta de pagamento: sessão online de {{patient}}, a {{when}}",
-    "prepayCancelled_other": "{{count}} sessões online canceladas por falta de pagamento, a primeira a {{when}}"
+    "prepayCancelled_other": "{{count}} sessões online canceladas por falta de pagamento, a primeira a {{when}}",
+    "technicianAway_one": "{{who}} vai estar ausente a partir de {{when}}",
+    "technicianAway_other": "{{who}} registou {{count}} ausências, a primeira a partir de {{when}}"
   },
   "deadlines": {
     "title": "Prazos",
@@ -139,5 +142,39 @@
       "empty": "Nenhuma sessão online com pagamento por receber.",
       "row": "Sessão a {{start}}, com {{technician}}"
     }
-  }
+  },
+  "bar": {
+    "home": "SINAIA, ir para a agenda",
+    "label": "Atalhos",
+    "pages": "Todas as páginas",
+    "todo": "Por fazer",
+    "management": "Gestão",
+    "book": "Marcar",
+    "backToAgenda": "Voltar à agenda",
+    "account": "{{name}}, abrir o menu",
+    "at": "{{name}}, {{unit}}",
+    "close": "Fechar",
+    "more": "Mais",
+    "showNames": "Mostrar nomes",
+    "showIcons": "Só ícones"
+  },
+  "find": {
+    "label": "Procurar cliente",
+    "hint": "Nome, telefone ou NIF",
+    "loading": "A procurar…",
+    "found_one": "{{count}} cliente encontrado",
+    "found_other": "{{count}} clientes encontrados",
+    "none": "Não encontrámos ninguém com «{{term}}».",
+    "newClient": "Novo cliente",
+    "enter": "Enter abre a ficha",
+    "next": "{{when}} com {{technician}}",
+    "nextRoom": "{{when}} com {{technician}}, {{room}}",
+    "todayAt": "Hoje às {{time}}",
+    "dayAt": "{{day}} às {{time}}",
+    "owes": "por pagar {{amount}}",
+    "open": "Procurar"
+  },
+  "todoBadge_zero": "Nada por fazer hoje",
+  "todoBadge_one": "{{count}} coisa por fazer hoje",
+  "todoBadge_other": "{{count}} coisas por fazer hoje"
 }

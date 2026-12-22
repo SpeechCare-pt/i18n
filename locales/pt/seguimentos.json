@@ -239,5 +239,47 @@
       "notOnCareTeam": "Este paciente não está na tua lista.",
       "siteNotAllowed": "Essa consulta é de uma unidade a que não tens acesso."
     }
+  },
+  "calls": {
+    "title": "Ligar às famílias",
+    "toCall_one": "1 por ligar",
+    "toCall_other": "{{count}} por ligar",
+    "later_one": "1 para tentar mais tarde",
+    "later_other": "{{count}} para tentar mais tarde",
+    "otherDay_one": "1 pediu outro dia",
+    "otherDay_other": "{{count}} pediram outro dia",
+    "guardian": "{{relationship}}: {{name}}",
+    "asks": "{{name}} pede",
+    "book": "Marcar uma sessão com {{name}}.",
+    "bookIn": "Marcar uma sessão com {{name}} para {{month}}.",
+    "tried_one": "Já se tentou uma vez, a {{when}}.",
+    "tried_other": "Já se tentou {{count}} vezes, a última a {{when}}.",
+    "noPhone": "Sem telefone na ficha",
+    "what": "O que aconteceu?",
+    "outcomes": {
+      "booking": "Atendeu, marcar sessão",
+      "settled": "Atendeu, ficou tratado",
+      "noAnswer": "Não atendeu, tentar depois",
+      "otherDay": "Pediu para ligar noutro dia",
+      "refused": "Não quer marcar"
+    },
+    "day": "Em que dia?",
+    "reason": "Porquê? (opcional)",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "saved": {
+      "settled": "Guardado: ficou tratado com a família de {{name}}.",
+      "noAnswer": "Guardado: a família de {{name}} não atendeu.",
+      "otherDay": "Guardado: ligar à família de {{name}} a {{date}}.",
+      "refused": "Guardado: a família de {{name}} não quer marcar."
+    },
+    "undo": "Desfazer",
+    "undoTooLate": "Já passaram 10 minutos, já não dá para desfazer.",
+    "undoFailed": "Não foi possível desfazer.",
+    "badDay": "Escolhe um dia a partir de amanhã e dentro de um ano.",
+    "others_one": "Ver a outra família",
+    "others_other": "Ver as outras {{count}} famílias",
+    "done": "Não há mais famílias para ligar hoje.",
+    "all": "Ver todos os seguimentos"
   }
 }
