@@ -34,10 +34,10 @@
     "in": "Entrou",
     "inNote": "em {{month}}, até hoje",
     "owed": "Em dívida",
-    "owedNote_one": "{{count}} cliente",
-    "owedNote_other": "{{count}} clientes",
+    "owedNote_one": "{{count}} família",
+    "owedNote_other": "{{count}} famílias",
     "mixed": "Em várias moedas",
-    "owedNote_zero": "{{count}} clientes"
+    "owedNote_zero": "{{count}} famílias"
   },
   "rest": {
     "title": "Mais da gestão",

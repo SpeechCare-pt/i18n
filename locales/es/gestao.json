@@ -34,10 +34,10 @@
     "in": "Ha entrado",
     "inNote": "en {{month}}, hasta hoy",
     "owed": "Por cobrar",
-    "owedNote_one": "{{count}} cliente",
-    "owedNote_other": "{{count}} clientes",
+    "owedNote_one": "{{count}} familia",
+    "owedNote_other": "{{count}} familias",
     "mixed": "En varias monedas",
-    "owedNote_zero": "{{count}} clientes"
+    "owedNote_zero": "{{count}} familias"
   },
   "rest": {
     "title": "Más de gestión",
