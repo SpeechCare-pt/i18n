@@ -220,5 +220,29 @@
       "expired_one": "um pedido de pagamento expirado",
       "expired_other": "{{count}} pedidos de pagamento expirados"
     }
+  },
+  "mytodo": {
+    "nothing": "Está tudo em dia.",
+    "noNote": "Sessões sem nota",
+    "write": "Escrever",
+    "writeFor": "Escrever a nota de {{name}}",
+    "more_one": "Mais {{count}}, mais antiga",
+    "more_other": "Mais {{count}}, mais antigas",
+    "moreOlder_one": "E mais {{count}}, mais antiga.",
+    "moreOlder_other": "E mais {{count}}, mais antigas.",
+    "ahead": "Nos próximos dias",
+    "review": "Rever o plano de {{name}}",
+    "reviewFor": "Rever o plano de {{name}}",
+    "look": "Rever",
+    "wasDue": "Era para {{date}}",
+    "dueOn": "Até {{date}}",
+    "answered": "A receção respondeu-te",
+    "changed": "A receção mexeu num pedido teu",
+    "about": "Sobre: {{title}}",
+    "seen": "Já vi",
+    "reply": "Responder",
+    "replyLabel": "A tua resposta",
+    "send": "Enviar",
+    "requests": "Ver os meus pedidos"
   }
 }

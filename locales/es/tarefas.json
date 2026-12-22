@@ -220,5 +220,29 @@
       "expired_one": "una petición de pago caducada",
       "expired_other": "{{count}} peticiones de pago caducadas"
     }
+  },
+  "mytodo": {
+    "nothing": "Está todo al día.",
+    "noNote": "Sesiones sin nota",
+    "write": "Escribir",
+    "writeFor": "Escribir la nota de {{name}}",
+    "more_one": "{{count}} más, más antigua",
+    "more_other": "{{count}} más, más antiguas",
+    "moreOlder_one": "Y {{count}} más, más antigua.",
+    "moreOlder_other": "Y {{count}} más, más antiguas.",
+    "ahead": "En los próximos días",
+    "review": "Revisar el plan de {{name}}",
+    "reviewFor": "Revisar el plan de {{name}}",
+    "look": "Revisar",
+    "wasDue": "Era para el {{date}}",
+    "dueOn": "Hasta el {{date}}",
+    "answered": "Recepción te ha respondido",
+    "changed": "Recepción ha cambiado una petición tuya",
+    "about": "Sobre: {{title}}",
+    "seen": "Visto",
+    "reply": "Responder",
+    "replyLabel": "Tu respuesta",
+    "send": "Enviar",
+    "requests": "Ver mis peticiones"
   }
 }

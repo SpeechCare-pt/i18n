@@ -126,5 +126,21 @@
       "failed": "Não foi possível. Tenta outra vez.",
       "alreadyLinked": "Outra pessoa já ligou este calendário ao SINAIA. Confirma o endereço."
     }
+  },
+  "away": {
+    "open": "Pedir ausência",
+    "title": "Pedir ausência",
+    "why": "Motivo",
+    "rebook_zero": "Não tens sessões nestes dias.",
+    "rebook_one": "{{count}} sessão fica por remarcar",
+    "rebook_other": "{{count}} sessões ficam por remarcar",
+    "rebookMany": "Mais de {{count}} sessões ficam por remarcar",
+    "others": "e mais {{n}}",
+    "online": "{{name}}, online",
+    "waits": "A direção tem de aprovar. Até lá, a agenda não muda e as famílias não são avisadas.",
+    "soon": "A receção é avisada já.",
+    "ask": "Pedir {{when}}",
+    "asked": "Pedido enviado. A direção vai responder.",
+    "record": "Registar"
   }
 }

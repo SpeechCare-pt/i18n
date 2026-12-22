@@ -126,5 +126,21 @@
       "failed": "No ha sido posible. Inténtalo de nuevo.",
       "alreadyLinked": "Otra persona ya ha vinculado este calendario a SINAIA. Comprueba la dirección."
     }
+  },
+  "away": {
+    "open": "Pedir ausencia",
+    "title": "Pedir ausencia",
+    "why": "Motivo",
+    "rebook_zero": "No tienes sesiones estos días.",
+    "rebook_one": "{{count}} sesión queda por cambiar",
+    "rebook_other": "{{count}} sesiones quedan por cambiar",
+    "rebookMany": "Más de {{count}} sesiones quedan por cambiar",
+    "others": "y {{n}} más",
+    "online": "{{name}}, online",
+    "waits": "Dirección tiene que aprobarla. Hasta entonces la agenda no cambia y no se avisa a las familias.",
+    "soon": "Se avisa ya a recepción.",
+    "ask": "Pedir {{when}}",
+    "asked": "Petición enviada. Dirección responderá.",
+    "record": "Registrar"
   }
 }
