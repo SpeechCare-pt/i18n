@@ -757,6 +757,9 @@
     "choose": "Escolhe o motivo",
     "confirmFee": "Anular e cobrar {{amount}}",
     "confirmFree": "Anular sem cobrar",
-    "confirm": "Anular a sessão"
+    "confirm": "Anular a sessão",
+    "courtesy_zero": "Sem taxa: usa a cortesia deste mês.",
+    "courtesy_one": "Sem taxa: usa uma cortesia. Fica mais uma este mês.",
+    "courtesy_other": "Sem taxa: usa uma cortesia. Ficam mais {{count}} este mês."
   }
 }

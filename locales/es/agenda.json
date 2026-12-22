@@ -657,7 +657,7 @@
     "done": "hecha",
     "inSession": "en sesión",
     "seen": "atendida",
-    "waiting": "en espera desde hace {{wait}}",
+    "waiting": "esperando {{wait}}",
     "toConfirm": "por confirmar",
     "provisional": "por confirmar hasta {{when}}",
     "missed": "no vino",
@@ -757,6 +757,9 @@
     "choose": "Elige el motivo",
     "confirmFee": "Anular y cobrar {{amount}}",
     "confirmFree": "Anular sin cobrar",
-    "confirm": "Anular la sesión"
+    "confirm": "Anular la sesión",
+    "courtesy_zero": "Sin tasa: usa la cortesía de este mes.",
+    "courtesy_one": "Sin tasa: usa una cortesía. Queda una más este mes.",
+    "courtesy_other": "Sin tasa: usa una cortesía. Quedan {{count}} más este mes."
   }
 }
