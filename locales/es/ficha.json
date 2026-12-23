@@ -169,6 +169,8 @@
       "tooLong": "Las observaciones son demasiado largas. El límite es {{limit}} caracteres.",
       "tooMany": "Son demasiadas opciones. El límite es {{limit}}.",
       "gone": "Una de las opciones ya no está en la lista. Vuelve a elegir."
-    }
+    },
+    "final": "Una vez guardado no se cambia. Para corregirlo, añades otro.",
+    "open": "Elegir de la lista"
   }
 }
