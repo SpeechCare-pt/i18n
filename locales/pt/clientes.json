@@ -739,7 +739,40 @@
       "tooLarge": "Demasiado grande para descarregar aqui (mais de 100 MB)",
       "notFound": "Este ficheiro já não está disponível para ti.",
       "failed": "Não foi possível descarregar. Tenta outra vez.",
-      "truncated": "Mostram-se os primeiros {{count}} ficheiros."
+      "truncated": "Mostram-se os primeiros {{count}} ficheiros.",
+      "remove": "Remover",
+      "removing": "A remover…",
+      "removeConfirm": "Remover «{{name}}» desta ficha? Deixa de aparecer para toda a equipa.",
+      "removeCancel": "Cancelar",
+      "removeRefused": "Só quem adicionou o ficheiro ou a coordenação o pode remover.",
+      "removeFailed": "Não foi possível remover. Tenta outra vez.",
+      "add": {
+        "open": "Adicionar ficheiros",
+        "chosen": "Ficheiros a adicionar",
+        "drop": "Tirar",
+        "folder": "Pasta",
+        "newFolder": "Nova pasta…",
+        "folderName": "Nome da nova pasta",
+        "folderRequired": "Dá um nome à pasta.",
+        "submit_one": "Adicionar {{count}} ficheiro",
+        "submit_other": "Adicionar {{count}} ficheiros",
+        "sending": "A enviar {{done}} de {{total}}…",
+        "sendingRow": "A enviar…",
+        "waiting": "À espera",
+        "cancel": "Cancelar",
+        "done_one": "{{count}} ficheiro adicionado.",
+        "done_other": "{{count}} ficheiros adicionados.",
+        "errors": {
+          "badFileType": "Este tipo de ficheiro não é aceite. Usa PDF, imagem, Word, Excel, PowerPoint, áudio (MP3, M4A) ou vídeo (MP4, MOV).",
+          "badContent": "O ficheiro parece danificado, ou não é do tipo que o nome diz.",
+          "fileTooLarge": "Passa os 100 MB.",
+          "empty": "O ficheiro está vazio.",
+          "badName": "O nome do ficheiro é demasiado comprido.",
+          "badFolder": "Essa pasta já não existe. Escolhe outra.",
+          "notFound": "Já não tens acesso aos ficheiros deste paciente.",
+          "failed": "O envio falhou. Tenta outra vez."
+        }
+      }
     },
     "sections": {
       "label": "Secções da ficha",

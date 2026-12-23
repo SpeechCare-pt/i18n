@@ -739,7 +739,40 @@
       "tooLarge": "Demasiado grande para descargarlo aquí (más de 100 MB)",
       "notFound": "Este archivo ya no está disponible para ti.",
       "failed": "No se ha podido descargar. Inténtalo otra vez.",
-      "truncated": "Se muestran los primeros {{count}} archivos."
+      "truncated": "Se muestran los primeros {{count}} archivos.",
+      "remove": "Quitar",
+      "removing": "Quitando…",
+      "removeConfirm": "¿Quitar «{{name}}» de esta ficha? Deja de aparecer para todo el equipo.",
+      "removeCancel": "Cancelar",
+      "removeRefused": "Solo quien añadió el archivo o la coordinación puede quitarlo.",
+      "removeFailed": "No se ha podido quitar. Inténtalo otra vez.",
+      "add": {
+        "open": "Añadir archivos",
+        "chosen": "Archivos para añadir",
+        "drop": "Sacar",
+        "folder": "Carpeta",
+        "newFolder": "Nueva carpeta…",
+        "folderName": "Nombre de la nueva carpeta",
+        "folderRequired": "Ponle un nombre a la carpeta.",
+        "submit_one": "Añadir {{count}} archivo",
+        "submit_other": "Añadir {{count}} archivos",
+        "sending": "Enviando {{done}} de {{total}}…",
+        "sendingRow": "Enviando…",
+        "waiting": "En espera",
+        "cancel": "Cancelar",
+        "done_one": "{{count}} archivo añadido.",
+        "done_other": "{{count}} archivos añadidos.",
+        "errors": {
+          "badFileType": "Este tipo de archivo no se acepta. Usa PDF, imagen, Word, Excel, PowerPoint, audio (MP3, M4A) o vídeo (MP4, MOV).",
+          "badContent": "El archivo parece dañado, o no es del tipo que dice el nombre.",
+          "fileTooLarge": "Pasa de los 100 MB.",
+          "empty": "El archivo está vacío.",
+          "badName": "El nombre del archivo es demasiado largo.",
+          "badFolder": "Esa carpeta ya no existe. Elige otra.",
+          "notFound": "Ya no tienes acceso a los archivos de este paciente.",
+          "failed": "El envío ha fallado. Inténtalo otra vez."
+        }
+      }
     },
     "sections": {
       "label": "Secciones de la ficha",
