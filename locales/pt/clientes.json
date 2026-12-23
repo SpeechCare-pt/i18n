@@ -744,6 +744,7 @@
       "removing": "A remover…",
       "removeConfirm": "Remover «{{name}}» desta ficha? Deixa de aparecer para toda a equipa.",
       "removeCancel": "Cancelar",
+      "removed": "Ficheiro removido.",
       "removeRefused": "Só quem adicionou o ficheiro ou a coordenação o pode remover.",
       "removeFailed": "Não foi possível remover. Tenta outra vez.",
       "add": {
@@ -765,6 +766,7 @@
         "errors": {
           "badFileType": "Este tipo de ficheiro não é aceite. Usa PDF, imagem, Word, Excel, PowerPoint, áudio (MP3, M4A) ou vídeo (MP4, MOV).",
           "badContent": "O ficheiro parece danificado, ou não é do tipo que o nome diz.",
+          "failedLarge": "O envio falhou. Um ficheiro grande precisa de uma ligação rápida: tenta outra vez ou usa um mais pequeno.",
           "fileTooLarge": "Passa os 100 MB.",
           "empty": "O ficheiro está vazio.",
           "badName": "O nome do ficheiro é demasiado comprido.",
