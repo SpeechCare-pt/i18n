@@ -24,6 +24,7 @@
     "kindNote": "Nota",
     "kindAssessment": "Avaliação",
     "kindObjectives": "Objetivos",
+    "kindDiagnosis": "Diagnóstico",
     "filed": "Já guardado nesta sessão",
     "filedToday": "Já guardado hoje, fora de sessão"
   },
@@ -143,5 +144,31 @@
     "consentsManage": "Gerir consentimentos",
     "details": "Dados, contactos e equipa",
     "owes": "deve {{amount}}"
+  },
+  "diagnosis": {
+    "title": "Diagnóstico",
+    "none": "Ainda não há diagnóstico.",
+    "hidden": "Há partes deste registo que não podes ver.",
+    "add": "Adicionar diagnóstico",
+    "by": "{{date}}, por {{name}}",
+    "more_zero": "Ver mais {{count}}",
+    "more_one": "Ver mais {{count}}",
+    "more_other": "Ver mais {{count}}",
+    "less": "Ver menos",
+    "pick": "Podes escolher vários em cada lista.",
+    "diagnostic": "Diagnóstico",
+    "subDiagnostic": "Subdiagnóstico",
+    "comorbidity": "Comorbidade",
+    "comment": "Observações",
+    "save": "Guardar diagnóstico",
+    "saving": "A guardar…",
+    "saved": "Diagnóstico guardado.",
+    "noLists": "As listas de diagnósticos ainda não estão carregadas. Podes escrever nas observações.",
+    "errors": {
+      "empty": "Escolhe um diagnóstico ou escreve nas observações.",
+      "tooLong": "As observações são demasiado longas. O limite é {{limit}} caracteres.",
+      "tooMany": "São demasiadas escolhas. O limite é {{limit}}.",
+      "gone": "Uma das escolhas já não está na lista. Volta a escolher."
+    }
   }
 }
