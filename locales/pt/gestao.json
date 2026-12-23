@@ -43,11 +43,7 @@
   },
   "rest": {
     "title": "Mais da gestão",
-    "invoices": "Faturas",
-    "fees": "Honorários",
     "overview": "Resumo da clínica",
-    "free": "Horários livres",
-    "team": "Equipa",
-    "institutions": "Escolas e instituições"
+    "free": "Horários livres"
   }
 }

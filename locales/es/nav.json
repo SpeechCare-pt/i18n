@@ -1,13 +1,5 @@
 {
   "noPages": "Todavía no tienes páginas que ver en esta clínica. Habla con la dirección.",
-  "groups": {
-    "day": "Día a día",
-    "clinical": "Clínico",
-    "queues": "Pendientes",
-    "billing": "Facturación",
-    "setup": "Configuración",
-    "management": "Gestión"
-  },
   "items": {
     "inicio": "Inicio",
     "agenda": "Agenda",
@@ -30,7 +22,7 @@
     "chegadas": "Llegadas",
     "equipa": "Equipo",
     "materiais": "Materiales",
-    "pedidos": "Evaluaciones",
+    "pedidos": "Solicitudes de evaluación",
     "prazos": "Plazos",
     "automacoes": "Automatizaciones",
     "gestao": "Gestión",
@@ -103,7 +95,7 @@
     "offerLapsed_one": "La oferta para el hueco del {{when}} caducó",
     "offerLapsed_other": "{{count}} ofertas caducaron, la primera para el hueco del {{when}}",
     "paymentHold_one": "Pago pendiente: sesión online de {{patient}}, el {{when}}",
-    "paymentHold_other": "Pago pendiente en {{count}} sesiones online, la primera el {{when}}",
+    "paymentHold_other": "Hay sesiones online con el pago pendiente",
     "automation": {
       "sessionCancelled": "«{{rule}}»: sesión de {{patient}} del {{when}} anulada",
       "consentExpiring": "«{{rule}}»: el consentimiento de {{patient}} termina el {{when}}",
@@ -114,7 +106,8 @@
     "prepayCancelled_one": "Anulada por falta de pago: sesión online de {{patient}}, el {{when}}",
     "prepayCancelled_other": "{{count}} sesiones online anuladas por falta de pago, la primera el {{when}}",
     "technicianAway_one": "{{who}} estará ausente a partir de {{when}}",
-    "technicianAway_other": "{{who}} ha registrado {{count}} ausencias, la primera a partir de {{when}}"
+    "technicianAway_other": "{{who}} ha registrado {{count}} ausencias, la primera a partir de {{when}}",
+    "seeInDeadlines": "Ver en Plazos"
   },
   "deadlines": {
     "title": "Plazos",

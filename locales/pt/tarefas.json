@@ -77,7 +77,7 @@
     "owner": "Resp."
   },
   "conversations": {
-    "title": "Conversas",
+    "title": "Respostas",
     "empty": "Não há conversas por ler nem pedidos abertos.",
     "replyAbout": "Responder sobre",
     "changedRequest": "Aqui começa outro pedido: {{title}}"
@@ -222,7 +222,9 @@
       "expired_other": "{{count}} pedidos de pagamento expirados",
       "untold_one": "uma família por avisar de uma ausência",
       "untold_other": "{{count}} famílias por avisar de ausências"
-    }
+    },
+    "allTasks": "Ver todas as tarefas",
+    "dayOverview": "Ver o resumo do dia"
   },
   "mytodo": {
     "nothing": "Está tudo em dia.",
@@ -253,6 +255,8 @@
     "toBook_one": "Um paciente teu à espera de marcação",
     "toBook_other": "{{count}} pacientes teus à espera de marcação",
     "toBookSee": "Ver quem espera marcação",
-    "see": "Ver"
+    "see": "Ver",
+    "morePlans_one": "Mais {{count}} plano por rever",
+    "morePlans_other": "Mais {{count}} planos por rever"
   }
 }

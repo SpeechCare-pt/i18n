@@ -185,6 +185,6 @@
       "markSeenFailed": "No se pudieron marcar las notas como leídas. Vuelve a abrir al paciente."
     },
     "banner_zero": "Sin notas nuevas del equipo",
-    "messages": "Mensajes del equipo"
+    "messages": "Notas del equipo"
   }
 }

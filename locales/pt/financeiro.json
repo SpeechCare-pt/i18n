@@ -238,10 +238,10 @@
   "monthMoney": {
     "title": "Dinheiro do mês",
     "settled": "Cobranças fechadas",
-    "settledNote": "Pelo valor total, mesmo a parte paga antes. É o «Recebido» dos Indicadores",
+    "settledNote": "Pelo valor total, mesmo a parte paga antes",
     "partOnOpen": "Pago em parte",
     "partOnOpenNote": "Do que entrou, o que foi para cobranças ainda em aberto",
-    "explainSettled": "Cobranças fechadas conta cada cobrança fechada neste mês pelo valor total. É a regra dos Indicadores e da exportação para a contabilidade, onde se chama «Recebido». Se parte de uma cobrança foi paga num mês anterior, essa parte entrou nesse mês e volta a contar aqui quando a cobrança fecha.",
+    "explainSettled": "Cobranças fechadas conta cada cobrança fechada neste mês pelo valor total. É a regra da exportação para a contabilidade. Se parte de uma cobrança foi paga num mês anterior, essa parte entrou nesse mês e volta a contar aqui quando a cobrança fecha.",
     "explainPart": "Pago em parte é a parte do que entrou este mês que foi para cobranças que continuam em aberto. Quando uma delas fecha, sai desta linha e passa a contar nas Cobranças fechadas do mês em que fechou, por isso este valor pode descer num mês já terminado.",
     "truncated": "Este mês tem mais movimentos do que este ecrã consegue ler, por isso os valores são um mínimo.",
     "cashIn": "Entrou este mês",

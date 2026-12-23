@@ -43,8 +43,7 @@
     "charges_other": "{{count}} cobros",
     "noList": "La lista de cobros es de toda la organización y no se abre aquí.",
     "homeUnitNoList": "Solo cuenta las familias que pertenecen a las sedes que estás viendo, aunque hayan tenido sesiones en otra. La lista de cobros es de toda la organización y no se abre aquí.",
-    "listRaised": "Cobros emitidos",
-    "listSettled": "Cobros liquidados"
+    "listRaised": "Cobros emitidos"
   },
   "growth": {
     "up": "+{{percent}} % frente al mismo periodo de {{year}}",
@@ -86,7 +85,7 @@
   },
   "notes": {
     "catalogueValue": "El valor es el precio de catálogo de las sesiones hechas. No es facturación.",
-    "received": "Recibido: cobros liquidados en el periodo, sin los pagos parciales de cobros aún abiertos.",
+    "received": "Recibido: lo que entró en el período, también en pagos parciales. Es el mismo importe que aparece en Gestión y en Finanzas.",
     "holidays": "Los festivos no están descontados, así que la ocupación de un mes con festivo queda algo por debajo de la real.",
     "patients": "Pacientes con al menos una sesión hecha en el mes. En un trimestre, cada mes cuenta aparte."
   },

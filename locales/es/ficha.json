@@ -171,6 +171,7 @@
       "gone": "Una de las opciones ya no está en la lista. Vuelve a elegir."
     },
     "final": "Una vez guardado no se cambia. Para corregirlo, añades otro.",
-    "open": "Elegir de la lista"
+    "open": "Elegir de la lista",
+    "options": "Más opciones del diagnóstico"
   }
 }
