@@ -692,7 +692,8 @@
     "owes": "por pagar {{amount}}",
     "owesUnknown": "por pagar",
     "left": "el terapeuta ya no está",
-    "late": "por llegar"
+    "late": "por llegar",
+    "arrivedAt": "llegó a las {{time}}"
   },
   "sessionCard": {
     "when": "{{day}} a las {{time}} con {{name}}",

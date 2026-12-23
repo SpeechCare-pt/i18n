@@ -43,8 +43,7 @@
     "charges_other": "{{count}} cobranças",
     "noList": "A lista das cobranças é da organização inteira e não abre aqui.",
     "homeUnitNoList": "Conta só as famílias que pertencem às unidades que estás a ver, mesmo quando tiveram sessões noutra. A lista das cobranças é da organização inteira e não abre aqui.",
-    "listRaised": "Cobranças emitidas",
-    "listSettled": "Cobranças liquidadas"
+    "listRaised": "Cobranças emitidas"
   },
   "growth": {
     "up": "+{{percent}} % face ao mesmo período de {{year}}",
@@ -86,7 +85,7 @@
   },
   "notes": {
     "catalogueValue": "O valor é o preço de catálogo das sessões feitas. Não é faturação.",
-    "received": "Recebido: cobranças liquidadas no período, sem os pagamentos parciais de cobranças ainda abertas.",
+    "received": "Recebido: o que entrou no período, também em pagamentos parciais. É o mesmo valor que aparece na Gestão e no Financeiro.",
     "holidays": "Os feriados não estão descontados, por isso a ocupação de um mês com feriado fica um pouco abaixo do real.",
     "patients": "Pacientes com pelo menos uma sessão feita no mês. Num trimestre, cada mês conta à parte."
   },
