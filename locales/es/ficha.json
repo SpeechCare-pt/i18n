@@ -24,6 +24,7 @@
     "kindNote": "Nota",
     "kindAssessment": "Evaluación",
     "kindObjectives": "Objetivos",
+    "kindDiagnosis": "Diagnóstico",
     "filed": "Ya guardado en esta sesión",
     "filedToday": "Ya guardado hoy, fuera de sesión"
   },
@@ -143,5 +144,33 @@
     "consentsManage": "Gestionar consentimientos",
     "details": "Datos, contactos y equipo",
     "owes": "debe {{amount}}"
+  },
+  "diagnosis": {
+    "title": "Diagnóstico",
+    "none": "Todavía no hay diagnóstico.",
+    "hidden": "Hay partes de este registro que no puedes ver.",
+    "add": "Añadir diagnóstico",
+    "by": "{{date}}, por {{name}}",
+    "more_zero": "Ver {{count}} más",
+    "more_one": "Ver {{count}} más",
+    "more_other": "Ver {{count}} más",
+    "less": "Ver menos",
+    "pick": "Puedes elegir varios en cada lista.",
+    "diagnostic": "Diagnóstico",
+    "subDiagnostic": "Subdiagnóstico",
+    "comorbidity": "Comorbilidad",
+    "comment": "Observaciones",
+    "save": "Guardar diagnóstico",
+    "saving": "Guardando…",
+    "saved": "Diagnóstico guardado.",
+    "noLists": "Las listas de diagnósticos todavía no están cargadas. Puedes escribir en las observaciones.",
+    "errors": {
+      "empty": "Elige un diagnóstico o escribe en las observaciones.",
+      "tooLong": "Las observaciones son demasiado largas. El límite es {{limit}} caracteres.",
+      "tooMany": "Son demasiadas opciones. El límite es {{limit}}.",
+      "gone": "Una de las opciones ya no está en la lista. Vuelve a elegir."
+    },
+    "final": "Una vez guardado no se cambia. Para corregirlo, añades otro.",
+    "open": "Elegir de la lista"
   }
 }
