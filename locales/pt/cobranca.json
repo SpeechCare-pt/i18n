@@ -157,5 +157,39 @@
       "name": "Nome",
       "value": "Valor"
     }
+  },
+  "request": {
+    "ask": "Pedir pagamento",
+    "askFor": "Pedir pagamento de {{amount}} à família de {{name}}",
+    "creating": "A criar a ligação…",
+    "sent": "Pedido enviado por email a {{date}}.",
+    "waiting": "Pedido criado a {{date}}. O email ainda não saiu.",
+    "mailFailed": "Pedido criado a {{date}}, mas o email falhou. Envia tu a ligação.",
+    "noEmail": "Pedido criado a {{date}}. Não há email na ficha: envia tu a ligação.",
+    "copy": "Copiar ligação",
+    "copyFor": "Copiar a ligação de pagamento de {{name}}",
+    "copied": "Copiada",
+    "copyManual": "Ligação de pagamento, para copiar à mão",
+    "again": "Enviar outra vez",
+    "againFor": "Enviar outra vez o pedido de pagamento de {{name}}",
+    "failed": "Não foi possível criar a ligação.",
+    "retry": "Tentar outra vez"
+  },
+  "review": {
+    "title": "Pagamentos online por conferir",
+    "explain": "A família pagou, mas o valor não coube na cobrança. Devolve-o ou regista-o onde pertence, e escreve o que fizeste.",
+    "paidAt": "Pago a {{date}}",
+    "reason": {
+      "chargeNotOpen": "A cobrança já estava fechada.",
+      "exceedsOutstanding": "É mais do que faltava pagar.",
+      "paidTwice": "Pagou duas vezes pela mesma ligação.",
+      "unreadableAmount": "Não foi possível ler o valor. Vê quanto foi no site da ifthenpay.",
+      "other": "Não foi possível registar na cobrança."
+    },
+    "resolve": "Está tratado",
+    "resolveFor": "Marcar como tratado o pagamento de {{name}}",
+    "what": "O que fizeste?",
+    "tooShort": "Escreve pelo menos 4 letras.",
+    "confirm": "Guardar"
   }
 }

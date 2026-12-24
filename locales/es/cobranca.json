@@ -157,5 +157,39 @@
       "name": "Nombre",
       "value": "Importe"
     }
+  },
+  "request": {
+    "ask": "Pedir el pago",
+    "askFor": "Pedir el pago de {{amount}} a la familia de {{name}}",
+    "creating": "Creando el enlace…",
+    "sent": "Solicitud enviada por correo el {{date}}.",
+    "waiting": "Solicitud creada el {{date}}. El correo todavía no ha salido.",
+    "mailFailed": "Solicitud creada el {{date}}, pero el correo ha fallado. Envía tú el enlace.",
+    "noEmail": "Solicitud creada el {{date}}. No hay correo en la ficha: envía tú el enlace.",
+    "copy": "Copiar enlace",
+    "copyFor": "Copiar el enlace de pago de {{name}}",
+    "copied": "Copiado",
+    "copyManual": "Enlace de pago, para copiar a mano",
+    "again": "Enviar otra vez",
+    "againFor": "Enviar otra vez la solicitud de pago de {{name}}",
+    "failed": "No se ha podido crear el enlace.",
+    "retry": "Intentar otra vez"
+  },
+  "review": {
+    "title": "Pagos online por revisar",
+    "explain": "La familia ha pagado, pero el importe no cabía en el cobro. Devuélvelo o regístralo donde corresponda, y escribe qué has hecho.",
+    "paidAt": "Pagado el {{date}}",
+    "reason": {
+      "chargeNotOpen": "El cobro ya estaba cerrado.",
+      "exceedsOutstanding": "Es más de lo que faltaba por pagar.",
+      "paidTwice": "Ha pagado dos veces con el mismo enlace.",
+      "unreadableAmount": "No se ha podido leer el importe. Mira cuánto fue en la web de ifthenpay.",
+      "other": "No se ha podido registrar en el cobro."
+    },
+    "resolve": "Está resuelto",
+    "resolveFor": "Marcar como resuelto el pago de {{name}}",
+    "what": "¿Qué has hecho?",
+    "tooShort": "Escribe al menos 4 letras.",
+    "confirm": "Guardar"
   }
 }
