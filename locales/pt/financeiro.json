@@ -250,7 +250,7 @@
   },
   "review": {
     "title": "Faturas por rever",
-    "hint": "Documentos que não saíram sozinhos pelo programa de faturação. Os retidos e os por confirmar tratam-se no programa de faturação, e aqui fica o número com que lá ficaram, para não sair a mesma fatura duas vezes. Nos que falharam, vê primeiro no programa de faturação: se o documento lá estiver, guarda o número; se não, tenta outra vez.",
+    "hint": "Documentos que não saíram sozinhos para o programa de faturação. Os retidos e os por confirmar tratam-se no programa de faturação, e aqui fica o número com que lá ficaram, para não sair a mesma fatura duas vezes. Nos que falharam, vê primeiro no programa de faturação: se o documento lá estiver, guarda o número; se não, tenta outra vez.",
     "empty": "Nada por rever.",
     "retry": "Tentar outra vez",
     "handled": "Já tratei",
@@ -323,7 +323,7 @@
       "insertUnreadable": "Não deu para ler a resposta do programa de faturação ao emitir. Vê primeiro no programa de faturação se o documento chegou a sair. Se saiu, guarda o número com «Já tratei». Se não, emite-o no programa de faturação e guarda o número da mesma forma.",
       "insert": "O programa de faturação deu um erro ao emitir. Vê primeiro no programa de faturação se o documento chegou a sair. Se saiu, guarda o número com «Já tratei». Se não, emite-o no programa de faturação e guarda o número da mesma forma.",
       "lapsed": "A emissão ficou a meio. Vê primeiro no programa de faturação se o documento chegou a sair. Se saiu, guarda o número com «Já tratei». Se não, emite-o no programa de faturação e guarda o número da mesma forma.",
-      "noPaymentMethod": "Este pagamento não tem um modo de pagamento que o programa de faturação aceite, e nada foi enviado. Pede à direção para o acrescentar na ligação e carrega em «Tentar outra vez».",
+      "noPaymentMethod": "Este pagamento não tem um modo de pagamento que o programa de faturação aceite, e nada foi enviado. Pede à direção que o acrescente na ligação e carrega em «Tentar outra vez».",
       "unsupportedKind": "Este tipo de documento ainda não sai daqui, e nada foi enviado. Emite-o no programa de faturação e guarda o número com «Já tratei».",
       "totalDiffers": "O total no programa de faturação não bate certo com o da cobrança, e nada foi emitido. Emite o documento no programa de faturação com o valor certo e guarda o número com «Já tratei».",
       "other": "Não foi possível emitir este documento.",

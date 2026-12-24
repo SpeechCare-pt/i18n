@@ -323,7 +323,7 @@
       "insertUnreadable": "No se pudo leer la respuesta del programa de facturación al emitir. Mira primero en el programa de facturación si el documento llegó a emitirse. Si se emitió, guarda el número con «Ya lo resolví». Si no, emítelo en el programa de facturación y guarda el número igual.",
       "insert": "El programa de facturación dio un error al emitir. Mira primero en el programa de facturación si el documento llegó a emitirse. Si se emitió, guarda el número con «Ya lo resolví». Si no, emítelo en el programa de facturación y guarda el número igual.",
       "lapsed": "La emisión se quedó a medias. Mira primero en el programa de facturación si el documento llegó a emitirse. Si se emitió, guarda el número con «Ya lo resolví». Si no, emítelo en el programa de facturación y guarda el número igual.",
-      "noPaymentMethod": "Este pago no tiene una forma de pago que el programa de facturación acepte, y no se envió nada. Pide a dirección que la añada en la conexión y pulsa «Intentar otra vez».",
+      "noPaymentMethod": "Este pago no tiene una forma de pago que el programa de facturación acepte, y no se envió nada. Pide a la dirección que la añada en la conexión y pulsa «Intentar otra vez».",
       "unsupportedKind": "Este tipo de documento todavía no sale desde aquí, y no se envió nada. Emítelo en el programa de facturación y guarda el número con «Ya lo resolví».",
       "totalDiffers": "El total en el programa de facturación no coincide con el del cobro, y no se emitió nada. Emite el documento en el programa de facturación con el importe correcto y guarda el número con «Ya lo resolví».",
       "other": "No se pudo emitir este documento.",
