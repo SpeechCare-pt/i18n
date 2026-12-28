@@ -33,6 +33,33 @@
     "emptyWeek": "Um horário precisa de pelo menos um bloco. Para tirar alguém da agenda, fala com a direção.",
     "pastWeek": "Só a direção pode mudar horários com data no passado.",
     "tooManyHourRows": "Este horário tem demasiadas alterações para guardar de uma vez. Fala com a direção.",
+    "validFrom": "Vale a partir de",
+    "span": "{{from}} a {{to}}",
+    "addHours": "Adicionar horas",
+    "pick": "Carrega numas horas para as ver ou mudar.",
+    "home": "Voltar ao horário",
+    "sessionsStay": "As sessões já marcadas não mudam.",
+    "removeFrom": "Tirar estas horas a partir de dia {{day}}",
+    "removeThese": "Tirar estas horas",
+    "lastBlock": "Uma semana precisa de pelo menos um bloco.",
+    "saveDay": {
+      "0": "Guardar para todos os domingos",
+      "1": "Guardar para todas as segundas",
+      "2": "Guardar para todas as terças",
+      "3": "Guardar para todas as quartas",
+      "4": "Guardar para todas as quintas",
+      "5": "Guardar para todas as sextas",
+      "6": "Guardar para todos os sábados"
+    },
+    "blockTitle": {
+      "0": "Todos os domingos",
+      "1": "Todas as segundas",
+      "2": "Todas as terças",
+      "3": "Todas as quartas",
+      "4": "Todas as quintas",
+      "5": "Todas as sextas",
+      "6": "Todos os sábados"
+    },
     "offGrid": "As horas têm de ser de 5 em 5 minutos.",
     "failed": "Não foi possível guardar. Tenta outra vez."
   },
