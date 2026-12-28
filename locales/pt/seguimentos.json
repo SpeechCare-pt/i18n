@@ -175,7 +175,49 @@
     "overdue_other": "{{count}} atrasados",
     "open": "Abrir seguimentos"
   },
+  "state": {
+    "notContacted": "Ninguém ligou ainda",
+    "noAnswer_one": "Não atendeu, 1 vez",
+    "noAnswer_other": "Não atendeu, {{count}} vezes",
+    "answered": "Ficou de responder"
+  },
+  "panel": {
+    "home": "Voltar aos seguimentos",
+    "call": "Ligar, {{phone}}",
+    "callName": "Ligar a {{name}}, {{phone}}",
+    "callGuardian": "Ligar a {{name}} ({{relationship}}), {{phone}}",
+    "freeHours": "Ver as horas livres de {{name}}",
+    "choose": "Escolhe o que aconteceu",
+    "outcomes": {
+      "booked": "Marcou a consulta",
+      "noAnswer": "Não atendeu",
+      "answered": "Atendeu, ainda não marcou",
+      "nextReturn": "Próximo retorno",
+      "otherMonth": "Fica para outro mês",
+      "waitlist": "Vai para a lista de espera",
+      "unwaitlist": "Tirar da lista de espera",
+      "discharge": "Teve alta"
+    },
+    "submit": {
+      "booked": "Registar a consulta marcada",
+      "noAnswer": "Registar que não atendeu",
+      "answered": "Registar que atendeu",
+      "nextReturn": "Guardar o mês",
+      "waitlist": "Passar para a lista de espera",
+      "unwaitlist": "Tirar da lista de espera",
+      "discharge": "Dar alta"
+    },
+    "after": {
+      "stays_one": "{{name}} fica em {{list}}, com 1 tentativa.",
+      "stays_other": "{{name}} fica em {{list}}, com {{count}} tentativas.",
+      "booked": "{{name}} passa para Consultas marcadas.",
+      "nextReturn": "{{name}} aparece na lista A marcar a 1 do mês anterior ao que escolheres.",
+      "waitlist": "{{name}} fica na lista de espera até ter consulta marcada.",
+      "unwaitlist": "{{name}} sai da lista de espera."
+    }
+  },
   "tabs": {
+    "toCall": "Por ligar",
     "followUps": "Seguimentos",
     "reassessments": "Reavaliações"
   },

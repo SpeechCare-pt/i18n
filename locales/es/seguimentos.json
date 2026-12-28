@@ -175,7 +175,49 @@
     "overdue_other": "{{count}} atrasados",
     "open": "Abrir seguimientos"
   },
+  "state": {
+    "notContacted": "Aún no ha llamado nadie",
+    "noAnswer_one": "No contestó, 1 vez",
+    "noAnswer_other": "No contestó, {{count}} veces",
+    "answered": "Quedó en responder"
+  },
+  "panel": {
+    "home": "Volver a los seguimientos",
+    "call": "Llamar, {{phone}}",
+    "callName": "Llamar a {{name}}, {{phone}}",
+    "callGuardian": "Llamar a {{name}} ({{relationship}}), {{phone}}",
+    "freeHours": "Ver las horas libres de {{name}}",
+    "choose": "Elige qué ha pasado",
+    "outcomes": {
+      "booked": "Agendó la consulta",
+      "noAnswer": "No contestó",
+      "answered": "Contestó, aún no agendó",
+      "nextReturn": "Próximo retorno",
+      "otherMonth": "Queda para otro mes",
+      "waitlist": "Va a la lista de espera",
+      "unwaitlist": "Quitar de la lista de espera",
+      "discharge": "Tiene el alta"
+    },
+    "submit": {
+      "booked": "Registrar la consulta agendada",
+      "noAnswer": "Registrar que no contestó",
+      "answered": "Registrar que contestó",
+      "nextReturn": "Guardar el mes",
+      "waitlist": "Pasar a la lista de espera",
+      "unwaitlist": "Quitar de la lista de espera",
+      "discharge": "Dar el alta"
+    },
+    "after": {
+      "stays_one": "{{name}} sigue en {{list}}, con 1 intento.",
+      "stays_other": "{{name}} sigue en {{list}}, con {{count}} intentos.",
+      "booked": "{{name}} pasa a Consultas agendadas.",
+      "nextReturn": "{{name}} aparece en la lista Por agendar el día 1 del mes anterior al que elijas.",
+      "waitlist": "{{name}} queda en la lista de espera hasta tener consulta agendada.",
+      "unwaitlist": "{{name}} sale de la lista de espera."
+    }
+  },
   "tabs": {
+    "toCall": "Por llamar",
     "followUps": "Seguimientos",
     "reassessments": "Reevaluaciones"
   },
