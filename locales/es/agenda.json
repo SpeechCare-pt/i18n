@@ -44,6 +44,7 @@
   "therapists_other": "{{count}} terapeutas",
   "unbooked": "El espacio en blanco es lo que no está agendado. Puede no estar libre: la semana aún no muestra el horario de cada terapeuta.",
   "book": {
+    "day": "Día",
     "new": "Nueva cita",
     "title": "Nueva cita",
     "rescheduleTitle": "Reagendar",
@@ -660,6 +661,9 @@
     "title": "Sesión que se paga antes, sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
   },
   "board": {
+    "showAlso": "Mostrar también",
+    "freeAt": "Libre {{time}}, reservar, {{column}}",
+    "free": "Libre {{time}}",
     "more": "Más {{n}}",
     "back": "Volver",
     "absent": "Ausentes",
@@ -696,6 +700,8 @@
     "arrivedAt": "llegó a las {{time}}"
   },
   "sessionCard": {
+    "waiting": "En la sala de espera desde hace {{wait}}",
+    "notArrived": "Reservada, aún sin llegada",
     "when": "{{day}} a las {{time}} con {{name}}",
     "whenRoom": "{{day}} a las {{time}} con {{name}}, {{room}}",
     "payAtEnd": "{{amount}}, a pagar al final",
@@ -737,6 +743,11 @@
     "missedNo": "No registrar"
   },
   "booking": {
+    "family": "La familia",
+    "toConfirm": "Por confirmar",
+    "confirmed": "Ya ha confirmado",
+    "seriesSpan_one": "{{count}} consulta, del {{from}} al {{to}}.",
+    "seriesSpan_other": "{{count}} consultas, del {{from}} al {{to}}.",
     "at": "{{day}} a las {{time}}",
     "with": "Con {{name}}, hasta las {{end}}",
     "withRoom": "Con {{name}}, {{room}}, hasta las {{end}}",

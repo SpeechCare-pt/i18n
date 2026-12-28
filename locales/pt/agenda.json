@@ -44,6 +44,7 @@
   "therapists_other": "{{count}} terapeutas",
   "unbooked": "O espaço em branco é o que não está marcado. Pode não estar livre: a semana ainda não mostra o horário de cada terapeuta.",
   "book": {
+    "day": "Dia",
     "new": "Nova marcação",
     "title": "Nova marcação",
     "rescheduleTitle": "Remarcar",
@@ -660,6 +661,9 @@
     "title": "Sessão a pagar antes, sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
   },
   "board": {
+    "showAlso": "Mostrar também",
+    "freeAt": "Livre {{time}}, marcar, {{column}}",
+    "free": "Livre {{time}}",
     "more": "Mais {{n}}",
     "back": "Voltar",
     "absent": "Ausentes",
@@ -696,6 +700,8 @@
     "arrivedAt": "chegou às {{time}}"
   },
   "sessionCard": {
+    "waiting": "Na sala de espera há {{wait}}",
+    "notArrived": "Marcada, ainda sem chegada",
     "when": "{{day}} às {{time}} com {{name}}",
     "whenRoom": "{{day}} às {{time}} com {{name}}, {{room}}",
     "payAtEnd": "{{amount}}, a pagar no fim",
@@ -737,6 +743,11 @@
     "missedNo": "Não registar"
   },
   "booking": {
+    "family": "A família",
+    "toConfirm": "Por confirmar",
+    "confirmed": "Já confirmou",
+    "seriesSpan_one": "{{count}} consulta, de {{from}} a {{to}}.",
+    "seriesSpan_other": "{{count}} consultas, de {{from}} a {{to}}.",
     "at": "{{day}} às {{time}}",
     "with": "Com {{name}}, até às {{end}}",
     "withRoom": "Com {{name}}, {{room}}, até às {{end}}",
