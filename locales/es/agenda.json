@@ -723,7 +723,18 @@
     "noted": "Esta sesión ya tiene tu nota.",
     "seeNote": "Ver la nota",
     "missedEarly": "Esta sesión es {{when}}. ¿Registrar ya la falta?",
-    "thisNote": "Tu nota de esta sesión"
+    "thisNote": "Tu nota de esta sesión",
+    "arrive": "Marcar llegada",
+    "enterRoom": "Marcar entrada en la sala",
+    "startSession": "Empezar sesión",
+    "receive": "Cobrar",
+    "time": "{{day}}, {{start}} a {{end}}",
+    "visitReason": "Motivo de la consulta",
+    "series": "Serie",
+    "history": "Historial",
+    "replacement": "Sesión de sustitución",
+    "missedYes": "Registrar la falta",
+    "missedNo": "No registrar"
   },
   "booking": {
     "at": "{{day}} a las {{time}}",
