@@ -342,6 +342,7 @@
     "manual": "Outro calendário? Copia a ligação",
     "copy": "Copiar",
     "copied": "Copiado",
+    "keep": "Não, voltar",
     "regenerate": "Gerar nova ligação",
     "regenerateConfirm": "A ligação antiga deixa de funcionar e tens de subscrever outra vez. Continuar?",
     "revoke": "Desligar",

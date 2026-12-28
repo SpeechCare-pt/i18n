@@ -1,5 +1,6 @@
 {
   "title": "Automações",
+  "back": "Voltar às automações",
   "intro": "Avisam a equipa no sino. Nenhuma regra cria tarefas nem envia mensagens a famílias.",
   "loading": "A carregar…",
   "new": "Nova regra",

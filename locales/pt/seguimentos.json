@@ -321,6 +321,7 @@
     "badDay": "Escolhe um dia a partir de amanhã e dentro de um ano.",
     "others_one": "Ver a outra família",
     "others_other": "Ver as outras {{count}} famílias",
+    "othersTitle": "Outras famílias",
     "done": "Não há mais famílias para ligar hoje.",
     "all": "Ver todos os seguimentos"
   }

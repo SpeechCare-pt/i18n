@@ -342,6 +342,7 @@
     "manual": "¿Otro calendario? Copia el enlace",
     "copy": "Copiar",
     "copied": "Copiado",
+    "keep": "No, volver",
     "regenerate": "Generar un enlace nuevo",
     "regenerateConfirm": "El enlace anterior dejará de funcionar y tendrás que suscribirte otra vez. ¿Continuar?",
     "revoke": "Desconectar",

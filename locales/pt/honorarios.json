@@ -192,6 +192,7 @@
   },
   "month": {
     "back": "Gestão",
+    "backToMonth": "Voltar aos honorários",
     "title": "Honorários de {{month}}",
     "then": "Quando estiverem todos, podes descarregar o ficheiro para pagar.",
     "waiting": "Por aprovar",

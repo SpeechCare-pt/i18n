@@ -1,5 +1,6 @@
 {
   "title": "Automatizaciones",
+  "back": "Volver a las automatizaciones",
   "intro": "Avisan al equipo en la campana. Ninguna regla crea tareas ni envía mensajes a las familias.",
   "loading": "Cargando…",
   "new": "Nueva regla",

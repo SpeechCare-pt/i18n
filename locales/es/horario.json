@@ -141,6 +141,7 @@
     "syncNow": "Sincronizar ahora",
     "syncing": "Sincronizando…",
     "disconnect": "Desconectar",
+    "keep": "No, volver",
     "disconnectConfirm": "¿Desconectar el calendario personal? Las horas ocupadas dejarán de aparecer en la agenda.",
     "broken": "Google ha dejado de compartir este calendario con SINAIA, así que las horas ocupadas ya no aparecen en la agenda. Vuelve a compartirlo con la dirección de abajo, en \"Ver solo disponible/ocupado\", y pulsa Sincronizar ahora.",
     "lastError": "La última sincronización ha fallado, así que las horas ocupadas pueden no estar al día. SINAIA lo vuelve a intentar solo dentro de 15 minutos.",
