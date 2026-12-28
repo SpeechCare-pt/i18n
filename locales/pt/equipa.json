@@ -221,5 +221,16 @@
     "cancel": "Cancelar o convite",
     "justSent": "Já foi enviado há menos de um minuto.",
     "cancelled": "Convite cancelado."
+  },
+  "member": {
+    "home": "Voltar à equipa",
+    "save": "Guardar",
+    "unchanged": "Ainda não mudaste nada",
+    "saved": "Guardado",
+    "account": "Acesso à conta",
+    "atOnceBoth": "Estes dois acontecem logo, sem Guardar.",
+    "atOnce": "Acontece logo, sem Guardar.",
+    "resetHint": "{{name}} volta a configurar o código no próximo início de sessão.",
+    "leaveHint": "Deixa de entrar. O que escreveu fica."
   }
 }
