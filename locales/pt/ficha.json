@@ -22,6 +22,9 @@
     "nextLater": "Podes escrever outro mais tarde",
     "final": "Depois de guardada não se altera. Para corrigir, escreves outra.",
     "save": "Guardar nota",
+    "saveFinal": "Guardar nota final",
+    "end": "Terminar sessão",
+    "endDraft": "Se terminares sem guardar, a nota fica em rascunho.",
     "saving": "A guardar…",
     "options": "Mais opções da nota",
     "more": "Mais desta sessão",
@@ -34,6 +37,7 @@
     "kindAssessment": "Avaliação",
     "kindObjectives": "Objetivos",
     "kindDiagnosis": "Diagnóstico",
+    "kindReturn": "Próximo retorno",
     "filed": "Já guardado nesta sessão",
     "filedToday": "Já guardado hoje, fora de sessão"
   },
