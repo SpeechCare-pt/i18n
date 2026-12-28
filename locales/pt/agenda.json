@@ -3,6 +3,8 @@
   "today": "Hoje",
   "previousDay": "Dia anterior",
   "nextDay": "Dia seguinte",
+  "stepPrevious": "Anterior",
+  "stepNext": "Seguinte",
   "pickDay": "Escolher dia",
   "dayNav": "Mudar de dia",
   "empty": {
