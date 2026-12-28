@@ -53,6 +53,11 @@
   "vatTaken": "Otra institución ya tiene este NIF.",
   "invoices": "Facturas",
   "invoicesTitle": "Facturas · {{name}}",
+  "leave": {
+    "question": "Hay cambios sin guardar. ¿Quieres salir sin guardar?",
+    "yes": "Salir sin guardar",
+    "keep": "Seguir editando"
+  },
   "history": {
     "noVat": "Sin NIF no se pueden encontrar las facturas de esta institución.",
     "empty": "No hay facturas con este NIF.",

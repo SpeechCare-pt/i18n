@@ -30,6 +30,7 @@
     "overlap": "Dos horarios del mismo día no pueden solaparse.",
     "range": "La hora de fin tiene que ser posterior a la de inicio.",
     "nextFrom": "Ya hay un horario desde {{date}}. Guardar lo sustituye.",
+    "nextFromLater": "Ya hay un horario desde {{date}}. Esas horas terminan en la fecha que has elegido y se sustituyen por las que están en pantalla.",
     "emptyWeek": "Un horario necesita al menos un bloque. Para quitar a alguien de la agenda, habla con la dirección.",
     "pastWeek": "Solo la dirección puede cambiar horarios con fecha en el pasado.",
     "tooManyHourRows": "Este horario tiene demasiados cambios para guardarlos de una vez. Habla con la dirección.",
