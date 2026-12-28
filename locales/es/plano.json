@@ -50,6 +50,7 @@
     "sessionsHidden": "Hay sesiones registradas que no puedes ver"
   },
   "objectives": {
+    "keep": "Mantener en el plan",
     "title": "Objetivos",
     "empty": "Sin objetivos escritos.",
     "add": "Añadir objetivo",

@@ -1,4 +1,13 @@
 {
+  "head": {
+    "waiting": "Na sala de espera há {{wait}}",
+    "with": "{{what}} com {{name}}.",
+    "withOnly": "Com {{name}}."
+  },
+  "parts": {
+    "summary": "Resumo",
+    "label": "Partes da ficha"
+  },
   "note": {
     "write": "Escrever nota",
     "title": "Nota de hoje",
@@ -96,6 +105,27 @@
     "noTeam": "Ainda sem terapeuta."
   },
   "care": {
+    "nowTherapy": "Agora: em terapia",
+    "nowPaused": "Agora: em pausa",
+    "nowEnded": "Agora: a terapia terminou",
+    "nowNone": "Agora: sem plano aberto",
+    "nowDue": ", com reavaliação em {{month}}, com {{name}}",
+    "therapyOf": "A terapia de {{name}}",
+    "pauses": "Fica em pausa",
+    "nextReassessment": "Próxima reavaliação",
+    "inMonth": "Em {{month}}",
+    "inMonths": "Em {{count}} meses",
+    "inYear": "Em 1 ano",
+    "otherDate": "Outra data",
+    "footSame": "Nada muda.",
+    "footStep": "A seguir, dizes o motivo e as recomendações.",
+    "footNew": "Reavaliação em {{month}}. No mês anterior aparece na lista da receção, para ligar à família.",
+    "footMove": "A reavaliação passa de {{from}} para {{to}}. No mês anterior aparece na lista da receção, para ligar à família.",
+    "nextStep": "Continuar",
+    "backToRecord": "Voltar à ficha",
+    "dueWith": "Reavaliação com {{name}} em {{month}},",
+    "toBook": "ainda por marcar",
+    "bookReassessment": "Marcar a reavaliação",
     "title": "Acompanhamento",
     "changeAria": "Mudar o acompanhamento",
     "withYou": "Continua contigo.",
