@@ -590,10 +590,13 @@
     "title": "Agenda del {{date}}",
     "printedBy": "Impreso por {{name}} a las {{time}}",
     "empty": "No hay citas para imprimir este día.",
+    "only": "Solo: {{names}}",
     "unassigned": "Sin terapeuta",
     "columns": {
       "time": "Hora",
       "patient": "Paciente",
+      "type": "Tipo de sesión",
+      "room": "Sala",
       "place": "Lugar",
       "state": "Estado"
     }
@@ -611,6 +614,7 @@
     "reset": "Restablecer",
     "seriesMark": "Sesión repetida",
     "arrearsMark": "Mes anterior por regularizar",
+    "service": "Mostrar el tipo de sesión",
     "room": "Mostrar la sala",
     "specialty": "Mostrar la especialidad"
   },
@@ -665,13 +669,10 @@
     "title": "Sesión que se paga antes, sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
   },
   "board": {
-    "showAlso": "Mostrar también",
     "freeAt": "Libre {{time}}, reservar, {{column}}",
     "free": "Libre {{time}}",
     "more": "Más {{n}}",
     "back": "Volver",
-    "absent": "Ausentes",
-    "absentName": "{{name}}, ausente",
     "openWeek": "{{name}}, ver la semana",
     "seeDay": "Ver todos",
     "bookAt": "Agendar a las {{time}}, {{column}}",
@@ -682,8 +683,7 @@
     "moreTherapists_one": "terapeuta",
     "moreTherapists_other": "terapeutas",
     "moreDays_one": "día",
-    "moreDays_other": "días",
-    "earlier": "Anteriores"
+    "moreDays_other": "días"
   },
   "state": {
     "done": "hecha",
