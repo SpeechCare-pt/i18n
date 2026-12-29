@@ -122,6 +122,7 @@
   },
   "absentRefusal": "{{name}} está ausente en ese momento. ¿Quieres agendar igual?",
   "conflicts": {
+    "free": "{{name}} está libre a esta hora.",
     "therapist_one": "{{name}} ya tiene una sesión a esta hora",
     "therapist_other": "{{name}} ya tiene {{count}} sesiones a esta hora",
     "therapistHint": "Puedes agendar igual. Las sesiones de grupo comparten la hora.",
@@ -747,6 +748,16 @@
     "missedNo": "No registrar"
   },
   "booking": {
+    "when": "Cuándo",
+    "otherTime": "Otro día y hora",
+    "free": {
+      "title": "Primeras horas libres con {{name}}",
+      "pick": "Elige el terapeuta para ver las horas libres.",
+      "none": "No hay horas libres en estos 14 días.",
+      "failed": "No se han podido ver las horas libres. Elige el día y la hora abajo.",
+      "next": "Días siguientes",
+      "previous": "Días anteriores"
+    },
     "family": "La familia",
     "toConfirm": "Por confirmar",
     "confirmed": "Ya ha confirmado",
