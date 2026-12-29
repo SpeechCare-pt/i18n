@@ -1,11 +1,11 @@
 {
   "title": "Plano terapêutico",
-  "hint": "Um episódio por linha de cuidado. O que é da fala não se mistura com o que é da terapia ocupacional.",
-  "empty": "Ainda não há nenhum episódio aberto para este paciente.",
-  "truncated": "Só os {{count}} episódios mais recentes.",
+  "hint": "Um acompanhamento por linha de cuidado. O que é da fala não se mistura com o que é da terapia ocupacional.",
+  "empty": "Ainda não há nenhum acompanhamento aberto para este paciente.",
+  "truncated": "Só os {{count}} acompanhamentos mais recentes.",
   "episode": {
-    "open": "Abrir episódio",
-    "openTitle": "Novo episódio",
+    "open": "Abrir acompanhamento",
+    "openTitle": "Novo acompanhamento",
     "state": {
       "open": "Em curso",
       "closed": "Terminado"
@@ -22,9 +22,9 @@
     "startedAt": "Início",
     "responsibleField": "Responsável",
     "chooseResponsible": "Escolher responsável",
-    "save": "Abrir episódio",
+    "save": "Abrir acompanhamento",
     "saving": "A abrir…",
-    "saved": "Episódio aberto.",
+    "saved": "Acompanhamento aberto.",
     "cancel": "Cancelar",
     "sessions_zero": "Nenhuma sessão registada",
     "sessions_one": "{{count}} sessão registada",
@@ -50,6 +50,7 @@
     "sessionsHidden": "Há sessões registadas que não podes ver"
   },
   "objectives": {
+    "keep": "Manter no plano",
     "title": "Objetivos",
     "empty": "Sem objetivos escritos.",
     "add": "Adicionar objetivo",
@@ -89,9 +90,9 @@
     "mode": "Objetivos",
     "title": "Como correu cada objetivo",
     "hint": "Marca só os objetivos que trabalhaste nesta sessão.",
-    "noEpisode": "Este paciente ainda não tem nenhum episódio aberto.",
-    "noObjectives": "Este episódio ainda não tem objetivos escritos.",
-    "episode": "Episódio",
+    "noEpisode": "Este paciente ainda não tem nenhum acompanhamento aberto.",
+    "noObjectives": "Este acompanhamento ainda não tem objetivos escritos.",
+    "episode": "Acompanhamento",
     "notWorked": "Não trabalhado",
     "save": "Guardar",
     "saving": "A guardar…",
@@ -142,9 +143,9 @@
       "transfer": "Passar para outro"
     },
     "kindHints": {
-      "discharge": "O acompanhamento acaba. Se o paciente voltar, abre-se um episódio novo.",
-      "interruption": "Fica em pausa e pode ser retomado no mesmo episódio.",
-      "transfer": "Fecha este episódio. Quem recebe abre o seu."
+      "discharge": "O acompanhamento acaba. Se o paciente voltar, abre-se um acompanhamento novo.",
+      "interruption": "Fica em pausa e pode ser retomado no mesmo acompanhamento.",
+      "transfer": "Fecha este acompanhamento. Quem recebe abre o seu."
     },
     "closureNote": "Observações",
     "closureNoteRequired": "Observações (obrigatório)",
@@ -154,7 +155,7 @@
     "transferToService": "Serviço de destino",
     "transferToServicePlaceholder": "Nome do serviço ou da instituição",
     "savedInterruption": "Acompanhamento suspenso.",
-    "savedTransfer": "Acompanhamento passado. Quem recebe abre o seu episódio."
+    "savedTransfer": "Acompanhamento passado. Quem recebe abre o seu acompanhamento."
   },
   "review": {
     "due": "Rever até {{date}}",
@@ -179,19 +180,19 @@
     "last": "Última revisão a {{date}}",
     "history": "Histórico de revisões",
     "historyEmpty": "Ainda sem revisões registadas.",
-    "banner_one": "{{count}} episódio com a revisão do plano por fazer",
-    "banner_other": "{{count}} episódios com a revisão do plano por fazer"
+    "banner_one": "{{count}} acompanhamento com a revisão do plano por fazer",
+    "banner_other": "{{count}} acompanhamentos com a revisão do plano por fazer"
   },
   "errors": {
     "tooShort": "Falta preencher, ou está demasiado curto.",
     "tooLong": "Demasiado longo.",
     "startInTheFuture": "O início não pode ser numa data que ainda não chegou.",
-    "episodeAlreadyOpen": "Já existe um episódio aberto nesta área.",
-    "episodeAlreadyClosed": "Este episódio já está terminado.",
-    "episodeClosed": "O episódio está terminado e não aceita objetivos novos.",
-    "responsibleNotClinical": "Essa pessoa não pode ser responsável por um episódio.",
+    "episodeAlreadyOpen": "Já existe um acompanhamento aberto nesta área.",
+    "episodeAlreadyClosed": "Este acompanhamento já está terminado.",
+    "episodeClosed": "O acompanhamento está terminado e não aceita objetivos novos.",
+    "responsibleNotClinical": "Essa pessoa não pode ser responsável por um acompanhamento.",
     "nestingTooDeep": "Um sub-objetivo não pode ter sub-objetivos.",
-    "parentNotInEpisode": "Esse objetivo é de outro episódio.",
+    "parentNotInEpisode": "Esse objetivo é de outro acompanhamento.",
     "tooManyObjectives": "Este plano já tem objetivos a mais.",
     "noMarks": "Escolhe pelo menos um objetivo.",
     "repeatedObjective": "O mesmo objetivo está marcado duas vezes.",
@@ -199,10 +200,10 @@
     "failed": "Não foi possível guardar. Tenta outra vez.",
     "tooManyMarks": "Demasiados objetivos de uma vez.",
     "parentArchived": "Esse objetivo já foi retirado do plano.",
-    "tooManyOpenEpisodes": "Este paciente tem episódios abertos a mais para verificar.",
-    "notThisEpisodesClinician": "Só quem é responsável pelo episódio, ou a coordenação, pode alterá-lo.",
-    "episodeNotThisPatient": "Esse episódio é de outro paciente.",
-    "progressNeedsEpisode": "Falta escolher o episódio.",
+    "tooManyOpenEpisodes": "Este paciente tem acompanhamentos abertos a mais para verificar.",
+    "notThisEpisodesClinician": "Só quem é responsável pelo acompanhamento, ou a coordenação, pode alterá-lo.",
+    "episodeNotThisPatient": "Esse acompanhamento é de outro paciente.",
+    "progressNeedsEpisode": "Falta escolher o acompanhamento.",
     "motiveRequired": "Escolhe o motivo.",
     "returnMonthRequired": "Escolhe o mês do retorno.",
     "returnMonthNotExpected": "Só há mês de retorno quando o retorno está previsto.",
@@ -228,7 +229,7 @@
   "resume": {
     "open": "Retomar",
     "title": "Retomar o acompanhamento",
-    "body": "O episódio volta a abrir com o mesmo plano.",
+    "body": "O acompanhamento volta a abrir com o mesmo plano.",
     "reviewDue": "Próxima revisão do plano",
     "reviewDueHint": "Em branco, fica daqui a 90 dias.",
     "save": "Retomar",

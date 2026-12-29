@@ -139,6 +139,7 @@
     "todo": "Por fazer",
     "management": "Gestão",
     "book": "Marcar",
+    "bookNew": "Nova marcação",
     "backToAgenda": "Voltar à agenda",
     "account": "{{name}}, abrir o menu",
     "at": "{{name}}, {{unit}}",

@@ -221,5 +221,16 @@
     "cancel": "Cancelar la invitación",
     "justSent": "Ya se envió hace menos de un minuto.",
     "cancelled": "Invitación cancelada."
+  },
+  "member": {
+    "home": "Volver al equipo",
+    "save": "Guardar",
+    "unchanged": "Todavía no has cambiado nada",
+    "saved": "Guardado",
+    "account": "Acceso a la cuenta",
+    "atOnceBoth": "Estas dos cosas ocurren al momento, sin Guardar.",
+    "atOnce": "Ocurre al momento, sin Guardar.",
+    "resetHint": "{{name}} vuelve a configurar el código la próxima vez que inicie sesión.",
+    "leaveHint": "Ya no podrá entrar. Lo que escribió se queda."
   }
 }

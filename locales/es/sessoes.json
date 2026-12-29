@@ -1,5 +1,6 @@
 {
   "title": "Sesiones",
+  "back": "Volver a las sesiones",
   "subtitle": "{{date}}. Solo tu agenda.",
   "loading": "Cargando tu día…",
   "empty": "No tienes consultas para hoy.",

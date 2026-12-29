@@ -1,6 +1,17 @@
 {
   "title": "Cobrança",
+  "tabs": {"debts": "Dívidas"},
   "familias": {
+    "owes": "Deve {{total}}.",
+    "owesSessions_one": "Deve {{total}}, de {{count}} sessão.",
+    "owesSessions_other": "Deve {{total}}, de {{count}} sessões.",
+    "owesPartner": "Por pagar: {{total}}.",
+    "fix": "Corrigir",
+    "fixOf": "Corrigir: {{what}}",
+    "fixTitle": "Corrigir cobrança",
+    "fixHint": "Corrigir serve para anular uma cobrança, receber só uma parte ou marcá-la como já recebida.",
+    "fixHintPartner": "Corrigir serve para anular uma cobrança, passá-la para a instituição ou para a família, receber só uma parte ou marcá-la como já recebida.",
+    "noSchools": "Nenhuma escola ou instituição tem valores por pagar.",
     "summary_one": "{{total}} por pagar, de {{count}} família.",
     "summary_other": "{{total}} por pagar, de {{count}} famílias.",
     "summaryNoTotal_one": "{{count}} família com valores por pagar.",

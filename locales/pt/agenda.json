@@ -3,6 +3,8 @@
   "today": "Hoje",
   "previousDay": "Dia anterior",
   "nextDay": "Dia seguinte",
+  "stepPrevious": "Anterior",
+  "stepNext": "Seguinte",
   "pickDay": "Escolher dia",
   "dayNav": "Mudar de dia",
   "empty": {
@@ -44,6 +46,7 @@
   "therapists_other": "{{count}} terapeutas",
   "unbooked": "O espaço em branco é o que não está marcado. Pode não estar livre: a semana ainda não mostra o horário de cada terapeuta.",
   "book": {
+    "day": "Dia",
     "new": "Nova marcação",
     "title": "Nova marcação",
     "rescheduleTitle": "Remarcar",
@@ -339,6 +342,7 @@
     "manual": "Outro calendário? Copia a ligação",
     "copy": "Copiar",
     "copied": "Copiado",
+    "keep": "Não, voltar",
     "regenerate": "Gerar nova ligação",
     "regenerateConfirm": "A ligação antiga deixa de funcionar e tens de subscrever outra vez. Continuar?",
     "revoke": "Desligar",
@@ -468,6 +472,7 @@
   "history": {
     "title": "Histórico da marcação",
     "open": "Ver histórico",
+    "none": "Não há registos desta marcação.",
     "empty": "Ainda sem registos. O histórico desta marcação começa em {{date}}.",
     "truncated": "Só os últimos {{count}} registos.",
     "byWhen": "{{who}}, {{when}}",
@@ -660,6 +665,9 @@
     "title": "Sessão a pagar antes, sem pagamento a menos de 24 horas. A vaga mantém-se e a receção decide."
   },
   "board": {
+    "showAlso": "Mostrar também",
+    "freeAt": "Livre {{time}}, marcar, {{column}}",
+    "free": "Livre {{time}}",
     "more": "Mais {{n}}",
     "back": "Voltar",
     "absent": "Ausentes",
@@ -696,6 +704,8 @@
     "arrivedAt": "chegou às {{time}}"
   },
   "sessionCard": {
+    "waiting": "Na sala de espera há {{wait}}",
+    "notArrived": "Marcada, ainda sem chegada",
     "when": "{{day}} às {{time}} com {{name}}",
     "whenRoom": "{{day}} às {{time}} com {{name}}, {{room}}",
     "payAtEnd": "{{amount}}, a pagar no fim",
@@ -723,9 +733,25 @@
     "noted": "Esta sessão já tem a tua nota.",
     "seeNote": "Ver a nota",
     "missedEarly": "Esta sessão é só {{when}}. Registar já a falta?",
-    "thisNote": "A tua nota desta sessão"
+    "thisNote": "A tua nota desta sessão",
+    "arrive": "Marcar chegada",
+    "enterRoom": "Marcar entrada na sala",
+    "startSession": "Começar sessão",
+    "receive": "Receber",
+    "time": "{{day}}, {{start}} a {{end}}",
+    "visitReason": "Motivo da consulta",
+    "series": "Série",
+    "history": "Histórico",
+    "replacement": "Sessão de substituição",
+    "missedYes": "Registar a falta",
+    "missedNo": "Não registar"
   },
   "booking": {
+    "family": "A família",
+    "toConfirm": "Por confirmar",
+    "confirmed": "Já confirmou",
+    "seriesSpan_one": "{{count}} consulta, de {{from}} a {{to}}.",
+    "seriesSpan_other": "{{count}} consultas, de {{from}} a {{to}}.",
     "at": "{{day}} às {{time}}",
     "with": "Com {{name}}, até às {{end}}",
     "withRoom": "Com {{name}}, {{room}}, até às {{end}}",
@@ -756,7 +782,8 @@
       "reason": "Falta o motivo da consulta",
       "authorise": "Falta autorizar a marcação",
       "closure": "Falta confirmar que é um dia fechado",
-      "kind": "Falta escolher o tipo de sessão"
+      "kind": "Falta escolher o tipo de sessão",
+      "unchanged": "Ainda não mudaste nada"
     },
     "reasonTooShort": "Escreve o motivo da consulta, com 3 letras ou mais.",
     "reasonTooLong": "O motivo da consulta é demasiado longo.",

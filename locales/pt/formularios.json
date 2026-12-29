@@ -21,6 +21,7 @@
     "hideHistory": "Esconder versões",
     "newVersion": "Nova versão",
     "retire": "Retirar",
+    "keep": "Não, voltar",
     "confirmRetire": "Retirar este formulário? Deixa de ser oferecido e as respostas já dadas mantêm-se."
   },
   "form": {

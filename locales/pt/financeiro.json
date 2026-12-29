@@ -1,5 +1,6 @@
 {
   "title": "Financeiro",
+  "back": "Voltar ao financeiro",
   "intro": "O que está por receber, o que ficou por cobrar e o que está em caixa agora.",
   "orgWide": "Esta parte é da organização inteira e só a gestão sem unidades atribuídas a vê.",
   "now": {

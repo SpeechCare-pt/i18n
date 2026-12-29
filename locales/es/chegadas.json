@@ -21,6 +21,8 @@
   },
   "search": "Buscar paciente o terapeuta",
   "row": {
+    "owes": "Debe {{amount}} del {{date}}",
+    "owesSince": "Debe {{amount}} desde el {{date}}",
     "with": "con {{name}}",
     "arrivedAt": "llegó a las {{time}}",
     "waitingSince": "En espera desde las {{time}}",
@@ -40,6 +42,7 @@
     "noRoom": "Sin sala"
   },
   "actions": {
+    "online": "Marcar entrada en línea",
     "arrived": "Ha llegado",
     "undoArrival": "Deshacer llegada",
     "callIn": "Marcar atendido",
@@ -92,6 +95,10 @@
     "reasonTooLong": "El motivo tiene como máximo 300 caracteres."
   },
   "consent": {
+    "otherGuardian": "Otro representante legal",
+    "saveAndArrive": "Registrar consentimiento y marcar llegada",
+    "saveOnly": "Registrar solo el consentimiento",
+    "recorded": "Queda registrado en la ficha, en Consentimientos.",
     "title": "Consentimiento",
     "question": "¿El consentimiento de {{name}} ya está firmado?",
     "yes": "Sí, está firmado",
@@ -114,6 +121,12 @@
     "cancel": "Cancelar"
   },
   "panel": {
+    "waitingRoom": "En la sala de espera",
+    "home": "Volver a las llegadas",
+    "backToMissing": "Volver a lo que falta",
+    "missingConsent": "Falta el consentimiento",
+    "stepWhen": "Hoy a las {{time}}, con {{name}}",
+    "openSession": "Abrir la sesión en la agenda",
     "title": "Llegadas",
     "counter": "En el mostrador, por pagar",
     "here": "Ya ha llegado",
@@ -150,5 +163,12 @@
     "charge": "Cobro del {{date}}",
     "noPrice": "sin precio",
     "online": "online"
+  },
+  "tabs": {
+    "now": "Ahora",
+    "later": "Más tarde",
+    "inside": "Ya han entrado",
+    "past": "Hora pasada, sin llegada",
+    "pastCount": "Hora pasada, sin llegada ({{n}})"
   }
 }

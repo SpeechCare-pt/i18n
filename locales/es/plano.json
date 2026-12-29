@@ -1,11 +1,11 @@
 {
   "title": "Plan terapéutico",
-  "hint": "Un episodio por línea de cuidado. Lo que es del habla no se mezcla con lo que es de terapia ocupacional.",
-  "empty": "Todavía no hay ningún episodio abierto para este paciente.",
-  "truncated": "Solo los {{count}} episodios más recientes.",
+  "hint": "Un seguimiento por línea de cuidado. Lo que es del habla no se mezcla con lo que es de terapia ocupacional.",
+  "empty": "Todavía no hay ningún seguimiento abierto para este paciente.",
+  "truncated": "Solo los {{count}} seguimientos más recientes.",
   "episode": {
-    "open": "Abrir episodio",
-    "openTitle": "Nuevo episodio",
+    "open": "Abrir seguimiento",
+    "openTitle": "Nuevo seguimiento",
     "state": {
       "open": "En curso",
       "closed": "Terminado"
@@ -22,9 +22,9 @@
     "startedAt": "Inicio",
     "responsibleField": "Responsable",
     "chooseResponsible": "Elegir responsable",
-    "save": "Abrir episodio",
+    "save": "Abrir seguimiento",
     "saving": "Abriendo…",
-    "saved": "Episodio abierto.",
+    "saved": "Seguimiento abierto.",
     "cancel": "Cancelar",
     "sessions_zero": "Ninguna sesión registrada",
     "sessions_one": "{{count}} sesión registrada",
@@ -50,6 +50,7 @@
     "sessionsHidden": "Hay sesiones registradas que no puedes ver"
   },
   "objectives": {
+    "keep": "Mantener en el plan",
     "title": "Objetivos",
     "empty": "Sin objetivos escritos.",
     "add": "Añadir objetivo",
@@ -89,9 +90,9 @@
     "mode": "Objetivos",
     "title": "Cómo fue cada objetivo",
     "hint": "Marca solo los objetivos que trabajaste en esta sesión.",
-    "noEpisode": "Este paciente todavía no tiene ningún episodio abierto.",
-    "noObjectives": "Este episodio todavía no tiene objetivos escritos.",
-    "episode": "Episodio",
+    "noEpisode": "Este paciente todavía no tiene ningún seguimiento abierto.",
+    "noObjectives": "Este seguimiento todavía no tiene objetivos escritos.",
+    "episode": "Seguimiento",
     "notWorked": "No trabajado",
     "save": "Guardar",
     "saving": "Guardando…",
@@ -142,9 +143,9 @@
       "transfer": "Pasar a otro"
     },
     "kindHints": {
-      "discharge": "El seguimiento termina. Si el paciente vuelve, se abre un episodio nuevo.",
-      "interruption": "Queda en pausa y se puede retomar en el mismo episodio.",
-      "transfer": "Cierra este episodio. Quien lo recibe abre el suyo."
+      "discharge": "El seguimiento termina. Si el paciente vuelve, se abre un seguimiento nuevo.",
+      "interruption": "Queda en pausa y se puede retomar en el mismo seguimiento.",
+      "transfer": "Cierra este seguimiento. Quien lo recibe abre el suyo."
     },
     "closureNote": "Observaciones",
     "closureNoteRequired": "Observaciones (obligatorio)",
@@ -154,7 +155,7 @@
     "transferToService": "Servicio de destino",
     "transferToServicePlaceholder": "Nombre del servicio o de la institución",
     "savedInterruption": "Seguimiento suspendido.",
-    "savedTransfer": "Seguimiento pasado. Quien lo recibe abre su episodio."
+    "savedTransfer": "Seguimiento pasado. Quien lo recibe abre su seguimiento."
   },
   "review": {
     "due": "Revisar antes del {{date}}",
@@ -179,19 +180,19 @@
     "last": "Última revisión el {{date}}",
     "history": "Historial de revisiones",
     "historyEmpty": "Todavía sin revisiones registradas.",
-    "banner_one": "{{count}} episodio con la revisión del plan pendiente",
-    "banner_other": "{{count}} episodios con la revisión del plan pendiente"
+    "banner_one": "{{count}} seguimiento con la revisión del plan pendiente",
+    "banner_other": "{{count}} seguimientos con la revisión del plan pendiente"
   },
   "errors": {
     "tooShort": "Falta rellenar, o es demasiado corto.",
     "tooLong": "Demasiado largo.",
     "startInTheFuture": "El inicio no puede ser en una fecha que aún no ha llegado.",
-    "episodeAlreadyOpen": "Ya existe un episodio abierto en esta área.",
-    "episodeAlreadyClosed": "Este episodio ya está terminado.",
-    "episodeClosed": "El episodio está terminado y no acepta objetivos nuevos.",
-    "responsibleNotClinical": "Esa persona no puede ser responsable de un episodio.",
+    "episodeAlreadyOpen": "Ya existe un seguimiento abierto en esta área.",
+    "episodeAlreadyClosed": "Este seguimiento ya está terminado.",
+    "episodeClosed": "El seguimiento está terminado y no acepta objetivos nuevos.",
+    "responsibleNotClinical": "Esa persona no puede ser responsable de un seguimiento.",
     "nestingTooDeep": "Un subobjetivo no puede tener subobjetivos.",
-    "parentNotInEpisode": "Ese objetivo es de otro episodio.",
+    "parentNotInEpisode": "Ese objetivo es de otro seguimiento.",
     "tooManyObjectives": "Este plan ya tiene demasiados objetivos.",
     "noMarks": "Elige al menos un objetivo.",
     "repeatedObjective": "El mismo objetivo está marcado dos veces.",
@@ -199,10 +200,10 @@
     "failed": "No se pudo guardar. Inténtalo de nuevo.",
     "tooManyMarks": "Demasiados objetivos a la vez.",
     "parentArchived": "Ese objetivo ya se retiró del plan.",
-    "tooManyOpenEpisodes": "Este paciente tiene demasiados episodios abiertos para comprobar.",
-    "notThisEpisodesClinician": "Solo quien es responsable del episodio, o la coordinación, puede modificarlo.",
-    "episodeNotThisPatient": "Ese episodio es de otro paciente.",
-    "progressNeedsEpisode": "Falta elegir el episodio.",
+    "tooManyOpenEpisodes": "Este paciente tiene demasiados seguimientos abiertos para comprobar.",
+    "notThisEpisodesClinician": "Solo quien es responsable del seguimiento, o la coordinación, puede modificarlo.",
+    "episodeNotThisPatient": "Ese seguimiento es de otro paciente.",
+    "progressNeedsEpisode": "Falta elegir el seguimiento.",
     "motiveRequired": "Elige el motivo.",
     "returnMonthRequired": "Elige el mes del retorno.",
     "returnMonthNotExpected": "Solo hay mes de retorno cuando el retorno está previsto.",
@@ -228,7 +229,7 @@
   "resume": {
     "open": "Retomar",
     "title": "Retomar el seguimiento",
-    "body": "El episodio se vuelve a abrir con el mismo plan.",
+    "body": "El seguimiento se vuelve a abrir con el mismo plan.",
     "reviewDue": "Próxima revisión del plan",
     "reviewDueHint": "En blanco, queda a 90 días.",
     "save": "Retomar",
