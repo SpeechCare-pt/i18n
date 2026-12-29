@@ -588,7 +588,10 @@
   },
   "print": {
     "button": "Imprimir o dia",
+    "weekButton": "Imprimir a semana",
     "title": "Agenda de {{date}}",
+    "weekTitle": "Agenda de {{name}}, {{range}}",
+    "weekEmpty": "Não há consultas para imprimir nesta semana.",
     "printedBy": "Impresso por {{name}} às {{time}}",
     "empty": "Não há consultas para imprimir neste dia.",
     "only": "Só: {{names}}",
@@ -757,7 +760,17 @@
       "failed": "Não foi possível ver as horas livres. Escolhe o dia e a hora em baixo.",
       "dayNone": "{{day}}, sem horas livres",
       "dayHours_one": "{{day}}, {{count}} hora livre",
-      "dayHours_other": "{{day}}, {{count}} horas livres"
+      "dayHours_other": "{{day}}, {{count}} horas livres",
+      "unset": "{{name}} não tem horário definido neste dia. As horas mostradas vão das 08:00 às 19:00, por defeito. Confirma que trabalha a essa hora antes de marcares."
+    },
+    "usual": "Preenchido com o habitual: {{what}}.",
+    "anyone": {
+      "group": "Quem tiver vaga primeiro",
+      "title": "Primeiras horas livres de {{specialty}}",
+      "option": "Qualquer terapeuta de {{specialty}}",
+      "none": "Ninguém de {{specialty}} tem uma hora livre nos próximos 14 dias.",
+      "unset_one": "{{count}} terapeuta não tem horário definido e fica de fora.",
+      "unset_other": "{{count}} terapeutas não têm horário definido e ficam de fora."
     },
     "family": "A família",
     "toConfirm": "Por confirmar",
@@ -795,7 +808,8 @@
       "authorise": "Falta autorizar a marcação",
       "closure": "Falta confirmar que é um dia fechado",
       "kind": "Falta escolher o tipo de sessão",
-      "unchanged": "Ainda não mudaste nada"
+      "unchanged": "Ainda não mudaste nada",
+      "anyone": "Escolhe uma das horas acima ou um terapeuta"
     },
     "reasonTooShort": "Escreve o motivo da consulta, com 3 letras ou mais.",
     "reasonTooLong": "O motivo da consulta é demasiado longo.",
