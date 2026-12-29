@@ -751,12 +751,13 @@
     "when": "Cuándo",
     "otherTime": "Otro día y hora",
     "free": {
-      "title": "Primeras horas libres con {{name}}",
+      "title": "Horas libres con {{name}}",
       "pick": "Elige el terapeuta para ver las horas libres.",
-      "none": "No hay horas libres en estos 14 días.",
+      "none": "No hay horas libres este día.",
       "failed": "No se han podido ver las horas libres. Elige el día y la hora abajo.",
-      "next": "Días siguientes",
-      "previous": "Días anteriores"
+      "dayNone": "{{day}}, sin horas libres",
+      "dayHours_one": "{{day}}, {{count}} hora libre",
+      "dayHours_other": "{{day}}, {{count}} horas libres"
     },
     "family": "La familia",
     "toConfirm": "Por confirmar",
