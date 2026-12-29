@@ -75,7 +75,7 @@
     "nothingReassigned": "Nada é reatribuído: o que fica por fazer continua no nome da pessoa até alguém o mudar.",
     "lists": {
       "episodes": "Processos abertos",
-      "assignments": "Utentes atribuídos",
+      "assignments": "Pacientes atribuídos",
       "followUps": "Seguimentos abertos",
       "tasks": "Tarefas atribuídas",
       "futureSessions": "Sessões marcadas",

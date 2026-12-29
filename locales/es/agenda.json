@@ -472,6 +472,7 @@
   "history": {
     "title": "Historial de la cita",
     "open": "Ver historial",
+    "none": "No hay registros de esta cita.",
     "empty": "Todavía sin registros. El historial de esta cita empieza el {{date}}.",
     "truncated": "Solo los últimos {{count}} registros.",
     "byWhen": "{{who}}, {{when}}",
@@ -781,7 +782,8 @@
       "reason": "Falta el motivo de la consulta",
       "authorise": "Falta autorizar la cita",
       "closure": "Falta confirmar que es un día cerrado",
-      "kind": "Falta elegir el tipo de sesión"
+      "kind": "Falta elegir el tipo de sesión",
+      "unchanged": "Todavía no has cambiado nada"
     },
     "reasonTooShort": "Escribe el motivo de la consulta, con 3 letras o más.",
     "reasonTooLong": "El motivo de la consulta es demasiado largo.",

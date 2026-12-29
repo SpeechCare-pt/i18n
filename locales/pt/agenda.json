@@ -472,6 +472,7 @@
   "history": {
     "title": "Histórico da marcação",
     "open": "Ver histórico",
+    "none": "Não há registos desta marcação.",
     "empty": "Ainda sem registos. O histórico desta marcação começa em {{date}}.",
     "truncated": "Só os últimos {{count}} registos.",
     "byWhen": "{{who}}, {{when}}",
@@ -781,7 +782,8 @@
       "reason": "Falta o motivo da consulta",
       "authorise": "Falta autorizar a marcação",
       "closure": "Falta confirmar que é um dia fechado",
-      "kind": "Falta escolher o tipo de sessão"
+      "kind": "Falta escolher o tipo de sessão",
+      "unchanged": "Ainda não mudaste nada"
     },
     "reasonTooShort": "Escreve o motivo da consulta, com 3 letras ou mais.",
     "reasonTooLong": "O motivo da consulta é demasiado longo.",
