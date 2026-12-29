@@ -98,7 +98,7 @@
     "notOnCareTeam": "Este paciente no está en tu lista. Habla con recepción para reservar.",
     "mayNotHandOver": "Solo recepción reserva sesiones para otro terapeuta.",
     "arrearsNotAllowed": "Solo recepción o dirección pueden autorizar esta cita.",
-    "tooManyOccurrences": "Una serie no puede tener más de 52 consultas. Elige una fecha final más cercana.",
+    "tooManyOccurrences": "No se pueden reservar más de 52 consultas de una vez. Elige una fecha final más cercana.",
     "absent": "{{name}} está ausente a esta hora.",
     "absentConfirm": "Agendar igual",
     "closureConfirm": "Agendar igual, con la clínica cerrada",
@@ -122,6 +122,7 @@
   },
   "absentRefusal": "{{name}} está ausente en ese momento. ¿Quieres agendar igual?",
   "conflicts": {
+    "free": "{{name}} está libre a esta hora.",
     "therapist_one": "{{name}} ya tiene una sesión a esta hora",
     "therapist_other": "{{name}} ya tiene {{count}} sesiones a esta hora",
     "therapistHint": "Puedes agendar igual. Las sesiones de grupo comparten la hora.",
@@ -148,7 +149,7 @@
     "noShowTechnician": "Faltó el terapeuta",
     "close": "Cerrar",
     "failed": "No se pudo guardar. Inténtalo otra vez.",
-    "openSeries": "Ver la serie",
+    "openSeries": "Ver todas las citas",
     "offer": "Ofrecer el hueco",
     "record": "Registrar consulta",
     "arrived": "Ha llegado",
@@ -172,7 +173,7 @@
     "tooFewTicked": "Deja al menos dos semanas marcadas.",
     "checking": "Comprobando las semanas…",
     "loading": "Cargando…",
-    "summaryLabel": "Resumen de la serie",
+    "summaryLabel": "Resumen de las citas",
     "summary_one": "{{count}} consulta",
     "summary_other": "{{count}} consultas",
     "clashing_one": "{{count}} semana con solapamiento",
@@ -187,7 +188,7 @@
     "undoMove": "Restablecer",
     "submit_one": "Reservar {{count}} consulta",
     "submit_other": "Reservar {{count}} consultas",
-    "panelTitle": "Serie de consultas",
+    "panelTitle": "Citas repetidas",
     "from": "A partir de",
     "affectsLabel": "Consultas afectadas",
     "affects_one": "{{count}} consulta pendiente desde esta fecha",
@@ -195,8 +196,8 @@
     "moveTherapist": "Pasar a otro terapeuta",
     "keepTherapist": "Mantener el terapeuta",
     "confirmMove": "Pasar las futuras",
-    "confirmEnd": "Terminar la serie",
-    "endedOn": "Serie terminada a partir del {{date}}.",
+    "confirmEnd": "Terminar las citas",
+    "endedOn": "Citas terminadas a partir del {{date}}.",
     "done": {
       "ended_one": "{{count}} consulta anulada.",
       "ended_other": "{{count}} consultas anuladas.",
@@ -232,7 +233,7 @@
     "daysLeft_other": "Quedan {{count}} días para el fin de mes.",
     "none": "Nada por reprogramar este mes.",
     "with": "con {{name}}",
-    "fromSeries": "de una serie",
+    "fromSeries": "de citas repetidas",
     "find": "Ver huecos",
     "looking": "Consultando la agenda…",
     "noSlots": "Sin huecos de este terapeuta hasta fin de mes.",
@@ -247,9 +248,9 @@
   "closures": {
     "title": "Días de cierre",
     "summaryLabel": "Consultas afectadas",
-    "summary_one": "{{count}} consulta de serie cae en festivo en las próximas {{weeks}} semanas.",
-    "summary_other": "{{count}} consultas de series caen en festivos en las próximas {{weeks}} semanas.",
-    "none": "Ninguna consulta de serie cae en festivo en las próximas {{weeks}} semanas.",
+    "summary_one": "{{count}} consulta repetida cae en festivo en las próximas {{weeks}} semanas.",
+    "summary_other": "{{count}} consultas repetidas caen en festivos en las próximas {{weeks}} semanas.",
+    "none": "Ninguna consulta repetida cae en festivo en las próximas {{weeks}} semanas.",
     "noSlot": "Sin hueco de este terapeuta esa semana. Hay que hacerlo a mano.",
     "pickFor": "Nueva hora para {{name}}",
     "confirm_one": "Reprogramar {{count}} consulta",
@@ -484,7 +485,7 @@
     "legacyStatus": "El estado pasó de {{from}} a {{to}}",
     "created": "Agendada por {{who}}",
     "createdVia": {
-      "series": "Agendada en una serie por {{who}}",
+      "series": "Agendada con repetición por {{who}}",
       "rebook": "Agendada para recuperar una ausencia, por {{who}}",
       "waitlist": "Agendada desde la lista de espera, por {{who}}"
     },
@@ -540,7 +541,7 @@
       "billedElsewhere": "Esta sesión ya está cobrada en el mes de {{month}}.",
       "arrivalWillClear": "La llegada registrada hoy se anulará.",
       "callInWillClear": "La llegada y la llamada de hoy se anularán y la consulta vuelve a «{{status}}».",
-      "seriesOnlyThis": "Solo cambia esta sesión. Las demás de la serie quedan como están."
+      "seriesOnlyThis": "Solo cambia esta sesión. Las demás citas quedan como están."
     },
     "notice": {
       "title": "Avisar a la familia",
@@ -587,13 +588,19 @@
   },
   "print": {
     "button": "Imprimir el día",
+    "weekButton": "Imprimir la semana",
     "title": "Agenda del {{date}}",
+    "weekTitle": "Agenda de {{name}}, {{range}}",
+    "weekEmpty": "No hay citas para imprimir esta semana.",
     "printedBy": "Impreso por {{name}} a las {{time}}",
     "empty": "No hay citas para imprimir este día.",
+    "only": "Solo: {{names}}",
     "unassigned": "Sin terapeuta",
     "columns": {
       "time": "Hora",
       "patient": "Paciente",
+      "type": "Tipo de sesión",
+      "room": "Sala",
       "place": "Lugar",
       "state": "Estado"
     }
@@ -606,11 +613,12 @@
     "place": "Mostrar el lugar",
     "remote": "Mostrar la marca de en línea",
     "status": "Mostrar la marca de estado",
-    "series": "Mostrar la marca de serie",
+    "series": "Mostrar la marca de sesión repetida",
     "arrears": "Marcar las tarjetas con el mes anterior sin pagar",
     "reset": "Restablecer",
-    "seriesMark": "Sesión de serie",
+    "seriesMark": "Sesión repetida",
     "arrearsMark": "Mes anterior por regularizar",
+    "service": "Mostrar el tipo de sesión",
     "room": "Mostrar la sala",
     "specialty": "Mostrar la especialidad"
   },
@@ -665,13 +673,10 @@
     "title": "Sesión que se paga antes, sin pagar a menos de 24 horas. El hueco se mantiene y decide recepción."
   },
   "board": {
-    "showAlso": "Mostrar también",
     "freeAt": "Libre {{time}}, reservar, {{column}}",
     "free": "Libre {{time}}",
     "more": "Más {{n}}",
     "back": "Volver",
-    "absent": "Ausentes",
-    "absentName": "{{name}}, ausente",
     "openWeek": "{{name}}, ver la semana",
     "seeDay": "Ver todos",
     "bookAt": "Agendar a las {{time}}, {{column}}",
@@ -682,8 +687,7 @@
     "moreTherapists_one": "terapeuta",
     "moreTherapists_other": "terapeutas",
     "moreDays_one": "día",
-    "moreDays_other": "días",
-    "earlier": "Anteriores"
+    "moreDays_other": "días"
   },
   "state": {
     "done": "hecha",
@@ -740,13 +744,34 @@
     "receive": "Cobrar",
     "time": "{{day}}, {{start}} a {{end}}",
     "visitReason": "Motivo de la consulta",
-    "series": "Serie",
+    "series": "Citas",
     "history": "Historial",
     "replacement": "Sesión de sustitución",
     "missedYes": "Registrar la falta",
     "missedNo": "No registrar"
   },
   "booking": {
+    "when": "Cuándo",
+    "otherTime": "Otro día y hora",
+    "free": {
+      "title": "Horas libres con {{name}}",
+      "pick": "Elige el terapeuta para ver las horas libres.",
+      "none": "No hay horas libres este día.",
+      "failed": "No se han podido ver las horas libres. Elige el día y la hora abajo.",
+      "dayNone": "{{day}}, sin horas libres",
+      "dayHours_one": "{{day}}, {{count}} hora libre",
+      "dayHours_other": "{{day}}, {{count}} horas libres",
+      "unset": "{{name}} no tiene horario definido este día. Las horas que se muestran van de 08:00 a 19:00, por defecto. Confirma que trabaja a esa hora antes de reservar."
+    },
+    "usual": "Rellenado con lo habitual: {{what}}.",
+    "anyone": {
+      "group": "Quien tenga hueco antes",
+      "title": "Primeras horas libres de {{specialty}}",
+      "option": "Cualquier terapeuta de {{specialty}}",
+      "none": "Nadie de {{specialty}} tiene una hora libre en los próximos 14 días.",
+      "unset_one": "{{count}} terapeuta no tiene horario definido y queda fuera.",
+      "unset_other": "{{count}} terapeutas no tienen horario definido y quedan fuera."
+    },
     "family": "La familia",
     "toConfirm": "Por confirmar",
     "confirmed": "Ya ha confirmado",
@@ -783,7 +808,8 @@
       "authorise": "Falta autorizar la cita",
       "closure": "Falta confirmar que es un día cerrado",
       "kind": "Falta elegir el tipo de sesión",
-      "unchanged": "Todavía no has cambiado nada"
+      "unchanged": "Todavía no has cambiado nada",
+      "anyone": "Elige una de las horas de arriba o un terapeuta"
     },
     "reasonTooShort": "Escribe el motivo de la consulta, con 3 letras o más.",
     "reasonTooLong": "El motivo de la consulta es demasiado largo.",
